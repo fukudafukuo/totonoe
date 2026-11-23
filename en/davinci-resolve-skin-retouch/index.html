@@ -55,7 +55,7 @@
   .guide ol, .guide ul { padding-left: 1.4em; }
   .guide li { margin: .6em 0; }
   .guide-section { padding: 40px 0; }
-  .guide a:not(.btn) { text-decoration: underline; }
+  .guide a:not(.btn):not(.video) { text-decoration: underline; }
   .guide .note { border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin: 20px 0; }
   .guide .note p:last-child { margin-bottom: 0; }
 </style>
@@ -70,6 +70,16 @@
   <p>This guide shows how to smooth skin in DaVinci Resolve with Color page tools: a Qualifier to pick the skin, a Power Window to limit the area, and Mid-tone Detail or the Blur palette to soften it. It also explains which face effects are Studio-only, and where a plugin can help.</p>
   <p>The steps in section 1 use features that the DaVinci Resolve 21 Reference Manual does not mark as Studio-only. Features can differ between versions, so check each tool in your own copy of Resolve.</p>
   <div class="note"><p>Sources: the DaVinci Resolve 21 Reference Manual and the official Studio page, checked November 14, 2026 (links at the end). I have not used DaVinci Resolve Studio, so the Studio section is based on those documents only.</p></div>
+</div></section>
+
+<section class="guide-section"><div class="wrap guide">
+  <h2>Video walkthrough (3:59)</h2>
+  <p>The same steps on screen in the free version of DaVinci Resolve 20.3.2 on a Mac: a Qualifier with Highlight, a tracked Power Window, Mid-tone Detail at -50 and the Blur palette. The last part shows the same shot with the plugin from section 3.</p>
+  <a class="video" href="https://www.youtube.com/watch?v=5KdOIn5DFZw" data-youtube="5KdOIn5DFZw" data-title="How to Smooth Skin in DaVinci Resolve (Free Version)" rel="noopener" aria-label="Play the walkthrough video (YouTube, 3:59)" style="margin-top:20px">
+    <img src="../../assets/howto-resolve-en.webp" width="960" height="540" alt="" loading="lazy" decoding="async">
+    <span class="play" aria-hidden="true"></span>
+    <span class="vt">How to Smooth Skin in DaVinci Resolve<small>YouTube / 3:59</small></span>
+  </a>
 </div></section>
 
 <section class="guide-section"><div class="wrap guide">
@@ -130,6 +140,7 @@
   <p>DaVinci Resolve is a trademark of Blackmagic Design Pty. Ltd. This plugin is not provided or endorsed by Blackmagic Design.</p>
   <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
 </div></footer>
+<script>document.querySelectorAll('[data-youtube]').forEach(function(a){a.addEventListener('click',function(e){if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();if(a.querySelector('iframe'))return;var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+a.getAttribute('data-youtube')+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';f.title=a.getAttribute('data-title');f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';a.appendChild(f);f.focus();});});</script>
 <script src="../../assets/track.js" defer></script>
 </body>
 </html>
