@@ -1,0 +1,354 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)</title>
+<meta name="description" content="Premiere Pro 27 retired the Lumetri Color panel. Smooth skin with Color mode: HSL Mask, a second Adjust and a negative Texture, or use the Lumetri Color effect.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)">
+<meta property="og:description" content="Premiere Pro 27 retired the Lumetri Color panel. Smooth skin with Color mode: HSL Mask, a second Adjust and a negative Texture, or use the Lumetri Color effect.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Smooth Skin in Premiere Pro 27">
+<meta name="twitter:description" content="The Lumetri Color panel is retired. Smooth skin with Color mode (HSL Mask, Adjust, Texture) or the Lumetri Color effect.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+  .guide-fig { margin: 18px 0 0; max-width: 860px; }
+  .guide-fig img { border-radius: var(--radius); border: 1px solid var(--line); width: 100%; height: auto; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "@id": "https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/#faq",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Is the Lumetri Color panel gone in Premiere Pro 27?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, the panel was retired in Premiere Pro 27.0. The Lumetri Color effect is still available in the Color Correction bin of the Effects panel, and existing Lumetri edits open with every adjustment intact (Adobe Help, Changes to Lumetri Color)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Where is the Color mode in Premiere Pro 27?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Open the Color tab next to Edit in the top-left corner of the app. Color mode has its own Color Controls panel, Clip Grid and Color Monitor."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Premiere Pro have skin smoothing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not as a dedicated effect. In Premiere Pro 27 the built-in way is to select the skin with the HSL Mask tool, attach the mask to a second Adjust operation in Color mode, and lower Texture to a negative value. You can also apply the Lumetri Color effect and use HSL Secondary with a negative Sharpen."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I smooth skin in Premiere Pro 27 without the Lumetri panel?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "In Color mode, choose HSL Mask from the mask tool in the toolbar, click the skin, add a clip Adjust so the mask attaches to it, and lower Texture. Compare with the original in Comparison View (Cmd+3 on macOS, Ctrl+3 on Windows)."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I still use HSL Secondary in Premiere Pro 27?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Apply Effects > Video Effects > Color Correction > Lumetri Color to the clip and open HSL Secondary. On my copy of 27.0 the full Lumetri controls were in the Effect Controls panel."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Will my old Lumetri projects still work in Premiere Pro 27?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Adobe says previous projects that use Lumetri import correctly and appear as before, with total color fidelity. When I opened a project saved in 26.5, Premiere Pro 27.0 asked to convert it and left the original file unchanged."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/#article",
+ "headline": "How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)",
+ "description": "How to smooth skin in Premiere Pro 27 now that the Lumetri Color panel is retired: Color mode with HSL Mask and Texture, the Lumetri Color effect, and opening older projects.",
+ "url": "https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp.jpg",
+ "datePublished": "2026-11-27",
+ "dateModified": "2026-11-27",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Short answer</a>
+      <a href="#changed">What changed</a>
+      <a href="#color-mode">Color mode</a>
+      <a href="#lumetri-effect">Lumetri effect</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">&#26085;&#26412;&#35486;</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)</h1>
+    <p>Premiere Pro 27.0 (November 2026) retired the Lumetri Color panel, so the usual way to smooth skin with HSL Secondary has moved. This article shows how to smooth skin in Premiere Pro 27 with Color mode, how to keep using the Lumetri Color effect, and what happens to older projects.</p>
+    <p>I am a video editor in Japan (music videos, interviews and commercials) and I develop Totonoe Skin Retouch. I tried the steps below on Premiere Pro 27.0.0 on a Mac on November 23, 2026. A Japanese version is on <a href="https://note.com/studiomarimo/n/n9f094120596b" rel="noopener">note</a>.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Short answer</a></li>
+        <li><a href="#changed">What changed in Premiere Pro 27.0</a></li>
+        <li><a href="#color-mode">Smooth skin in Color mode</a></li>
+        <li><a href="#lumetri-effect">Keep using the Lumetri Color effect</a></li>
+        <li><a href="#old-projects">Opening older projects</a></li>
+        <li><a href="#weak-points">Weak points of the built-in method</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#sources">Sources</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Short answer</h2>
+    <ul>
+      <li>The Lumetri Color <strong>panel</strong> is retired in Premiere Pro 27.0. The Lumetri Color <strong>effect</strong> remains in the Effects panel.</li>
+      <li>The built-in way in 27 is <strong>Color mode</strong>: select skin with <strong>HSL Mask</strong>, attach the mask to a second <strong>Adjust</strong> operation, and lower <strong>Texture</strong> to a negative value.</li>
+      <li>The old Lumetri steps still work if you apply the Lumetri Color effect and use HSL Secondary in Effect Controls.</li>
+      <li>Older projects open in 27.0. Premiere asks to convert them, and the original file is not changed.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="changed">
+  <div class="wrap guide-body">
+    <h2>What changed in Premiere Pro 27.0</h2>
+    <p>Adobe's help says: "The Lumetri Color effect remains available, and the Lumetri Color panel has been retired. Your existing Lumetri effects still open exactly as they did before, with every adjustment intact." A new Color Management panel handles log and raw media. Color mode is a separate workspace, opened with the Color tab next to Edit in the top-left corner of the app.</p>
+    <p>In Color mode, every clip starts with a clip operation named Adjust 1. You add more operations with the "+" menu to the right of the last operation. The operation types are Adjust, Style and LUT. The Adjust controls include Color &amp; Contrast, Color Shift, and Texture controls (Texture and Sharpness).</p>
+    <figure class="guide-fig">
+      <img src="../../assets/p27-en-table-compare.webp" width="1080" height="1234" alt="Table comparing the 26.x Lumetri panel sections with Premiere Pro 27.0 Color mode controls and the Lumetri Color effect" loading="lazy" decoding="async">
+      <figcaption class="cap">Where the Lumetri panel sections went. "Closest" marks the nearest equivalent, not a one-to-one replacement.</figcaption>
+    </figure>
+    <p style="margin-top:18px">Settings are not converted automatically between the two. The panel menu of the new Video Scopes panel has "Show Legacy Scopes" if you prefer the older Lumetri Scopes.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="color-mode">
+  <div class="wrap guide-body">
+    <h2>Smooth skin in Color mode (HSL Mask and Texture)</h2>
+    <p>These steps are what I did on a close-up shot in Premiere Pro 27.0.0.</p>
+    <ol>
+      <li>Open the <strong>Color</strong> tab next to Edit.</li>
+      <li>Press and hold the mask tool in the toolbar and choose <strong>HSL Mask</strong>. Click a mid-tone area of the cheek in the Program Monitor. The mask appears. If part of the skin is missing, use the add-color eyedropper. I added the forehead and the other cheek.</li>
+      <li>Refine the range with the Hue, Saturation and Luminance controls if the mask picks up too much.</li>
+      <li>With the mask made, open the "+" menu and add a clip Adjust. Premiere created a second operation, <strong>Adjust 2</strong>, and attached the mask to it. Adobe recommends leaving the first clip operation unmasked and masking a second one.</li>
+      <li>On Adjust 2, lower <strong>Texture</strong>. I used about -70. The skin became smooth, and the eyes, lashes and eyebrows stayed nearly unchanged. Some reddish hair also entered the mask and softened slightly.</li>
+      <li>Compare with the original in Comparison View (Cmd+3 on macOS, Ctrl+3 on Windows), or switch the operation off and on.</li>
+    </ol>
+    <p>Two things to know:</p>
+    <ul>
+      <li>When I lowered Texture on Adjust 1, which has no mask, hair and lashes softened too. The mask is what limits the change to skin.</li>
+      <li>While you drag, the value appears at the top-left of the monitor. Adobe Help says to drag down from the default to soften, but in my test dragging up made the value negative. Go by the number.</li>
+    </ul>
+    <p>Adobe Help also describes raising Sharpness and dragging to the right to raise the threshold, so that only strong edges are sharpened again. This can bring back outlines after you soften. Adobe gives no recommended Texture number, and -70 is only the value I used on my footage. Masks can be tracked (right-click &gt; Track) when the person moves.</p>
+    <figure class="guide-fig">
+      <img src="../../assets/p27-en-flow.webp" width="1080" height="1098" alt="Flow diagram of six steps to smooth skin in Premiere Pro 27 Color mode, next to the matching 26.x Lumetri panel steps" loading="lazy" decoding="async">
+      <figcaption class="cap">The six steps in 27.0 Color mode, with the 26.x Lumetri panel equivalent on the right.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="lumetri-effect">
+  <div class="wrap guide-body">
+    <h2>Keep using the Lumetri Color effect (HSL Secondary)</h2>
+    <p>The old method still works in 27.0 if you apply the effect yourself.</p>
+    <ol>
+      <li>Apply <strong>Effects &gt; Video Effects &gt; Color Correction &gt; Lumetri Color</strong> to the clip.</li>
+      <li>In the Effect Controls panel, open <strong>HSL Secondary</strong>. Use the set-color eyedropper in <strong>Key</strong> on the cheek, and add or remove areas with the other eyedroppers and the H, S and L sliders. Check Color/Gray to see the selection.</li>
+      <li>In <strong>Refine</strong>, raise Denoise and Blur a little.</li>
+      <li>In <strong>Correction</strong>, set Sharpen to a negative value.</li>
+    </ol>
+    <p>Adobe's help mentions both the Properties panel and the Effect Controls panel for Lumetri controls. On my copy of 27.0, the full Lumetri controls were in Effect Controls: Basic Correction, Creative, Curves, Color Wheels, HSL Secondary and Vignette.</p>
+    <figure class="guide-fig">
+      <img src="../../assets/p27-en-lumetri-hsl-secondary.webp" width="860" height="1610" alt="The Lumetri Color panel in Premiere Pro 26.5 with HSL Secondary open, showing Key, Refine and Correction" loading="lazy" decoding="async" style="max-width:430px">
+      <figcaption class="cap">The old Lumetri Color panel with HSL Secondary open, from Premiere Pro 26.5. In 27.0 the same sections are in the Lumetri Color effect.</figcaption>
+    </figure>
+    <p style="margin-top:18px">For the full step-by-step with values, tips for a natural look and a video, see <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>. The <a href="https://youtu.be/VAHLG_F_V88" rel="noopener">walkthrough video</a> was recorded in Premiere Pro 26.5, so treat it as the steps in 26.x and earlier.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="old-projects">
+  <div class="wrap guide-body">
+    <h2>Opening older projects in Premiere Pro 27.0</h2>
+    <p>I opened a project saved in 26.5. Premiere Pro 27.0 showed a convert-project dialog, said the original file is not changed, and opened a converted copy. After it opened, a notice said the project contains Lumetri edits whose controls moved to the Properties panel, and that new Lumetri effects can be added from the Effects panel.</p>
+    <figure class="guide-fig">
+      <img src="../../assets/p27-en-table-oldproj.webp" width="1080" height="875" alt="Table of what happens when a 26.x project is opened in Premiere Pro 27.0, with a source for each row" loading="lazy" decoding="async">
+      <figcaption class="cap">Each row is marked as observed on my copy of 27.0 or taken from Adobe Help.</figcaption>
+    </figure>
+    <p style="margin-top:18px">Adobe Help says Clip Match and the Comparison Mode in Edit mode were removed. Comparison now lives in Color mode.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="weak-points">
+  <div class="wrap guide-body">
+    <h2>Weak points of the built-in method</h2>
+    <ul>
+      <li>An HSL Mask selects by color, so hair or background with a color close to skin can enter the mask and soften too.</li>
+      <li>At a strong setting, the edges of the eyes and lips can lose definition. Raising Sharpness as described above helps only partly.</li>
+      <li>Lighting and exposure change from shot to shot, so check the mask and the Texture value on each shot.</li>
+    </ul>
+    <p>For a single short interview this is enough. For many cuts, a plugin can take over the skin selection. <strong>Totonoe Skin Retouch</strong> is the plugin I make. It detects skin automatically, smooths it while keeping edges, and restores some texture. I confirmed that version 1.9 loads and works in Premiere Pro 27.0 on a Mac (Effects &gt; Video Effects &gt; Plugin &gt; Skin Retouch). I have not tested Windows with 27.0. It is a one-time purchase of US$65, and the free trial has every feature with a faint diagonal-stripe watermark.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="../">Product page</a>
+    </div>
+    <p style="margin-top:18px">If the result looks flat, see <a href="../keep-skin-texture-premiere-pro/">Skin Retouch Texture in Premiere Pro: Fix the Plastic Look</a>. If the effect flickers on moving footage, see <a href="../skin-retouch-flicker/">Fix flickering skin retouch</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <div class="faq">
+<details>
+<summary>Is the Lumetri Color panel gone in Premiere Pro 27?</summary>
+<div class="ans"><p>Yes, the panel was retired in Premiere Pro 27.0. The Lumetri Color effect is still available in the Color Correction bin of the Effects panel, and existing Lumetri edits open with every adjustment intact (Adobe Help, Changes to Lumetri Color).</p></div>
+</details>
+<details>
+<summary>Where is the Color mode in Premiere Pro 27?</summary>
+<div class="ans"><p>Open the Color tab next to Edit in the top-left corner of the app. Color mode has its own Color Controls panel, Clip Grid and Color Monitor.</p></div>
+</details>
+<details>
+<summary>Does Premiere Pro have skin smoothing?</summary>
+<div class="ans"><p>Not as a dedicated effect. In Premiere Pro 27 the built-in way is to select the skin with the HSL Mask tool, attach the mask to a second Adjust operation in Color mode, and lower Texture to a negative value. You can also apply the Lumetri Color effect and use HSL Secondary with a negative Sharpen.</p></div>
+</details>
+<details>
+<summary>How do I smooth skin in Premiere Pro 27 without the Lumetri panel?</summary>
+<div class="ans"><p>In Color mode, choose HSL Mask from the mask tool in the toolbar, click the skin, add a clip Adjust so the mask attaches to it, and lower Texture. Compare with the original in Comparison View (Cmd+3 on macOS, Ctrl+3 on Windows).</p></div>
+</details>
+<details>
+<summary>Can I still use HSL Secondary in Premiere Pro 27?</summary>
+<div class="ans"><p>Yes. Apply Effects > Video Effects > Color Correction > Lumetri Color to the clip and open HSL Secondary. On my copy of 27.0 the full Lumetri controls were in the Effect Controls panel.</p></div>
+</details>
+<details>
+<summary>Will my old Lumetri projects still work in Premiere Pro 27?</summary>
+<div class="ans"><p>Adobe says previous projects that use Lumetri import correctly and appear as before, with total color fidelity. When I opened a project saved in 26.5, Premiere Pro 27.0 asked to convert it and left the original file unchanged.</p></div>
+</details>
+    </div>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="sources">
+  <div class="wrap guide-body">
+    <h2>Sources</h2>
+    <p>Adobe Help pages, checked November 27, 2026:</p>
+    <ul>
+<li><a href="https://helpx.adobe.com/premiere/desktop/correct-color/color-mode-fundamentals/lumetri-color.html" rel="noopener">Adobe Help: Changes to Lumetri Color</a></li>
+<li><a href="https://helpx.adobe.com/premiere/desktop/correct-color/color-mode-fundamentals/color-mode-basics.html" rel="noopener">Adobe Help: Color Mode in Premiere</a></li>
+<li><a href="https://helpx.adobe.com/premiere/desktop/correct-color/color-mode-fundamentals/grading-clips-using-adjust.html" rel="noopener">Adobe Help: Grading clips using Adjust</a></li>
+<li><a href="https://helpx.adobe.com/premiere/desktop/correct-color/color-mode-fundamentals/isolated-adjustments-using-masks.html" rel="noopener">Adobe Help: Isolated adjustments using masks</a></li>
+<li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/create-masks-using-hsl-and-luminance.html" rel="noopener">Adobe Help: Create masks using HSL and Luminance</a></li>
+    </ul>
+    <p>Observations are from Premiere Pro 27.0.0 on a Mac (November 23, 2026). Figures in this article were made by the author. The 26.5 screenshot uses footage from Pexels (Tima Miroshnichenko).</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">&#26085;&#26412;&#35486;</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
