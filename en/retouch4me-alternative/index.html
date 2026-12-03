@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+Retouch4me facts, checked 2026-12-03 on Retouch4me's official pages (regular prices in USD; sale prices are not used here):
+- https://retouch4.me/products/video-retouch : the video plugin list. Products: Heal OFX, Dodge &amp; Burn OFX, Dust OFX, Lab OFX, Color Match OFX (DaVinci Resolve / OFX); Dodge &amp; Burn for Adobe Premiere, Color Match for Adobe Premiere (Premiere Pro); Dust, Dodge &amp; Burn and Color Match for Final Cut (Mac); free 3D LUT Creator plugins. No After Effects product is listed. Regular prices (data-regular-price on each product page, priceCurrency USD): Heal OFX 224, Dust OFX 224, Lab OFX 224, Dodge &amp; Burn OFX 349, Dodge &amp; Burn for Adobe Premiere 349, Color Match OFX 124, Color Match for Adobe Premiere 124.
+- https://retouch4.me/products/video-retouch/151 (Heal OFX): "Blemish and acne retouching can now be done automatically on video." OFX host: DaVinci Resolve 18 or newer; Mac plugin works only with the Resolve from the official site (App Store version does not support OFX). Windows 7/10/11, Mac OS X 10.15 or newer, OpenCL GPU with 4GB+ RAM. "One-time purchase of a perpetual license with free updates." 1 active key + 2 backup keys, bound to hardware, used on no more than 2 personal devices at once. Demo installers for Windows and Mac. No refund once a registration key has been generated.
+- https://retouch4.me/products/video-retouch/152 (Dodge &amp; Burn OFX): same host/OS text, OpenCL GPU with 6GB+ RAM.
+- https://retouch4.me/products/video-retouch/352 (Dodge &amp; Burn for Adobe Premiere): "Plug-in for Adobe Premiere Pro for Windows &amp; MacOS", Windows 10 or newer, 6GB+ GPU RAM, Mac OS X 10.15 or newer, perpetual license, demo installers.
+- https://retouch4.me/products/video-retouch/368 (Color Match for Adobe Premiere): Premiere Pro 2024+.
+- https://global.retouch4.me/ : "Video plugins ... Local retouching"; cloud retouching (Apex, Arams, MyShot) and the subscription (https://retouch4.me/subscription, credits, photos only) are photo services.
+- https://retouch4.me/products/retouch-plugins/101 (Heal for Photoshop): photo plugin, one-time perpetual license.
+Not written: sale prices, image quality, speed, watermark status of the demos (not stated on the pages read today), refund terms beyond what is above.
+Totonoe facts: site/lp/en/index.html and docs/USER_GUIDE_en.md (v1.9.1).
+-->
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>Retouch4me Alternative for Premiere Pro &amp; After Effects</title>
+<meta name="description" content="A Retouch4me alternative for video: Totonoe Skin Retouch for Premiere Pro and After Effects compared on price, hosts, OS, demo and trial, and who each suits.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/retouch4me-alternative/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="Retouch4me Alternative for Video: Premiere Pro and After Effects (2026)">
+<meta property="og:description" content="A lower-priced Retouch4me alternative for video in Premiere Pro and After Effects, compared with regular prices checked on Dec 3, 2026.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/retouch4me-alternative/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Retouch4me Alternative for Premiere Pro and After Effects">
+<meta name="twitter:description" content="Price, hosts, OS, demo and trial compared, and when each one is the better fit.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+  .guide-fig { margin: 18px 0 0; max-width: 860px; }
+  .guide-fig img { border-radius: var(--radius); border: 1px solid var(--line); width: 100%; height: auto; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/retouch4me-alternative/#article",
+ "headline": "Retouch4me Alternative for Video: Premiere Pro and After Effects (2026)",
+ "description": "A Retouch4me alternative for video editors using Premiere Pro and After Effects: price, host apps, OS, demo and trial compared using Retouch4me's published information checked on December 3, 2026, and when each is the better fit. For still photos in Photoshop, Retouch4me's photo plugins are the better fit.",
+ "url": "https://totonoe.designstudiomarimo.com/en/retouch4me-alternative/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/retouch4me-alternative/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp.jpg",
+ "datePublished": "2026-12-03",
+ "dateModified": "2026-12-03",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "What is a Retouch4me alternative for Premiere Pro and After Effects?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Totonoe Skin Retouch is a skin retouch plugin for video in Premiere Pro and After Effects, a one-time purchase of US$65. Retouch4me's video plugins are sold one tool at a time, for example Dodge & Burn for Adobe Premiere at a regular price of $349 and Heal OFX at $224, and Retouch4me's video plugin list does not include an After Effects version. Prices checked on December 3, 2026."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free Retouch4me alternative?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Totonoe Skin Retouch is not free. Its free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video, so you can test it on your own footage. To retouch skin in Premiere Pro with no plugin at all, you can use the built-in Lumetri Color HSL Secondary method, which is covered step by step in the article How to Retouch Skin in Premiere Pro."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a Retouch4me Heal alternative?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Retouch4me Heal OFX is an OFX plugin for blemish and acne retouching on video, and its listed host is DaVinci Resolve 18 or newer. Totonoe's DaVinci Resolve version is a separate US$65 product for Mac only, and its Blemish control reduces small dark spots. The two are different tools, so try each trial on your own footage. Moles larger than about 7 px across are not removed by Totonoe."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Retouch4me work in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Retouch4me lists Dodge & Burn for Adobe Premiere ($349 regular price) and Color Match for Adobe Premiere ($124) as video plugins for Premiere Pro on Windows and Mac. Heal is listed as an OFX plugin, and its host is DaVinci Resolve. Totonoe Skin Retouch is a separate plugin for Premiere Pro and After Effects."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Retouch4me work in DaVinci Resolve?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Retouch4me sells OFX plugins for DaVinci Resolve 18 or newer, including Heal OFX ($224) and Dodge & Burn OFX ($349), for Windows and Mac. On Mac, the plugin works only with the Resolve downloaded from Blackmagic Design's site, not the App Store version. Totonoe's Resolve version is a separate product, Mac only."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does Retouch4me cost for video?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "On December 3, 2026, Retouch4me's regular prices in USD were $224 for Heal OFX, $349 for Dodge & Burn OFX and for Dodge & Burn for Adobe Premiere, $224 for Dust OFX and Lab OFX, and $124 for Color Match. Each is a one-time purchase of a perpetual license with free updates. Totonoe Skin Retouch is US$65, one-time."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I try Totonoe Skin Retouch before buying?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. The free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video. Retouch4me offers a downloadable demo for each of its video plugins."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is Totonoe Skin Retouch the same quality as Retouch4me?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "I have not tested Retouch4me on the same footage, so I cannot say. The two work differently, so the best check is to run each demo or trial on your own footage."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Short answer</a>
+      <a href="#compare">Comparison</a>
+      <a href="#choose">Which to choose</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>Retouch4me Alternative for Video: Premiere Pro and After Effects (2026)</h1>
+    <p>This page is about video. Totonoe Skin Retouch is a lower-priced alternative to Retouch4me's video plugins for editors who work in Premiere Pro and After Effects. It is a one-time purchase of US$65. Retouch4me sells its video tools one at a time: Dodge &amp; Burn for Adobe Premiere has a regular price of $349, and Heal OFX, for DaVinci Resolve and other OFX editors, is $224. If you are looking for a plugin for still photos in Photoshop, Retouch4me's photo plugins are the better fit, and this page does not cover them.</p>
+    <p>I am a video editor in Japan (music videos, interviews and commercials) and the developer of Totonoe Skin Retouch. I have not tried Retouch4me in my own environment, so the Retouch4me side of this page is based on what Retouch4me publishes. Retouch4me's pages were checked on December 3, 2026.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Short answer</a></li>
+        <li><a href="#compare">Comparison table</a></li>
+        <li><a href="#same-diff">What is the same and what is different</a></li>
+        <li><a href="#choose">When to choose which</a></li>
+        <li><a href="#free">Free alternative, and the Heal alternative</a></li>
+        <li><a href="#switch">Moving from Retouch4me to Totonoe</a></li>
+        <li><a href="#try">Try it</a></li>
+        <li><a href="#sources">Sources and limits of this comparison</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Short answer</h2>
+    <ul>
+      <li>If you edit video in Premiere Pro or After Effects and want to spend less, Totonoe Skin Retouch (US$65) costs about one fifth of Retouch4me's Dodge &amp; Burn for Adobe Premiere ($349 regular price). Both are one-time purchases. Retouch4me's video plugin list has no After Effects version.</li>
+      <li>If you use DaVinci Resolve on Windows or Linux, edit in Final Cut Pro, want Retouch4me's separate blemish (Heal) and dodge and burn tools, or retouch photos in Photoshop, Retouch4me is the better fit. Totonoe has no face detection and does not run in Final Cut Pro.</li>
+      <li>Totonoe is not free. It has a free trial with every feature and a faint watermark. Retouch4me also offers a demo of each video plugin.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="compare">
+  <div class="wrap guide-body">
+    <h2>Comparison table</h2>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th scope="col"></th><th scope="col">Totonoe Skin Retouch</th><th scope="col">Retouch4me video plugins</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Price (regular, USD)</th><td>US$65, one-time purchase</td><td>Sold one tool at a time: Heal OFX $224, Dust OFX $224, Lab OFX $224, Dodge &amp; Burn OFX $349, Dodge &amp; Burn for Adobe Premiere $349, Color Match $124</td></tr>
+          <tr><th scope="row">License</th><td>One purchase includes the Mac and Windows installers</td><td>One-time purchase of a perpetual license with free updates. 1 active key and 2 backup keys, used on no more than 2 personal devices at once</td></tr>
+          <tr><th scope="row">Premiere Pro</th><td>Yes (2025 or later)</td><td>Dodge &amp; Burn for Adobe Premiere and Color Match for Adobe Premiere. Heal is sold as an OFX plugin</td></tr>
+          <tr><th scope="row">After Effects</th><td>Yes (2025 or later), with the same purchase</td><td>Not in the video plugin list</td></tr>
+          <tr><th scope="row">DaVinci Resolve</th><td>A separate US$65 product, Mac only</td><td>OFX plugins for DaVinci Resolve 18 or newer, for Windows and Mac. On Mac, only the Resolve from Blackmagic Design's site</td></tr>
+          <tr><th scope="row">Final Cut Pro</th><td>No</td><td>Dust, Dodge &amp; Burn and Color Match for Final Cut (Mac)</td></tr>
+          <tr><th scope="row">OS</th><td>macOS 13 or later; Windows 10 / 11 (64-bit)</td><td>Windows 10 or newer (Heal OFX also lists Windows 7); Mac OS X 10.15 or newer; the OFX plugins also have Linux installers</td></tr>
+          <tr><th scope="row">GPU</th><td>Metal on Mac. Windows uses the CPU only</td><td>OpenCL GPU with 4GB or more of GPU RAM (Heal) or 6GB or more (Dodge &amp; Burn)</td></tr>
+          <tr><th scope="row">Trial</th><td>Every feature, with a faint diagonal-stripe watermark</td><td>A downloadable demo for each video plugin</td></tr>
+          <tr><th scope="row">What it does</th><td>One plugin: smoothing, texture, De-Shine, Blemish, Redness and Paleness, with skin detected by color</td><td>Separate tools. Heal does blemish and acne retouching on video. Dodge &amp; Burn lightens and darkens skin to even it out. Both are described as AI plugins</td></tr>
+          <tr><th scope="row">Photos</th><td>Video only</td><td>Photo plugins for Photoshop, and a cloud retouching subscription for photos</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">Retouch4me information comes from Retouch4me's official pages, checked on December 3, 2026. Prices are regular prices in US dollars. Prices change, and a store can show a discount, so check Retouch4me's store for the current price.</p>
+  </div>
+</section>
+<section class="guide-sec" id="same-diff">
+  <div class="wrap guide-body">
+    <h2>What is the same and what is different</h2>
+    <h3>The same</h3>
+    <ul>
+      <li>Both are plugins that retouch skin in video and run on your own computer.</li>
+      <li>Both are one-time purchases, and both offer a way to try the plugin before paying.</li>
+      <li>Both work in Premiere Pro on Windows and Mac.</li>
+    </ul>
+    <h3>Different</h3>
+    <ul>
+      <li><strong>One plugin or several tools.</strong> Retouch4me splits the work into separate products, each with its own price. Totonoe puts smoothing, De-Shine, Blemish, Redness and Paleness in one effect.</li>
+      <li><strong>Price.</strong> US$65 for Totonoe, against $349 for Dodge &amp; Burn for Adobe Premiere and $224 for Heal OFX.</li>
+      <li><strong>After Effects.</strong> Totonoe works in After Effects with the same purchase. Retouch4me's video plugin list does not include After Effects.</li>
+      <li><strong>How the skin is found.</strong> Totonoe detects skin by color on every frame and has no face detection. Retouch4me describes its video plugins as AI plugins.</li>
+      <li><strong>GPU.</strong> Retouch4me lists an OpenCL GPU with 4GB or 6GB of GPU RAM. Totonoe uses Metal on Mac, and its Windows version uses the CPU only, so it is slower than the Mac version.</li>
+      <li><strong>System requirements.</strong> Totonoe runs on macOS 13 or later and Windows 10 / 11. Retouch4me lists Mac OS X 10.15 or newer and Windows 10 or newer for its Premiere Pro plugin.</li>
+    </ul>
+    <figure class="guide-fig">
+      <img src="../../assets/detail-pores.webp" width="1600" height="900" alt="Before and after on a close-up of a cheek with the Natural preset. The pores remain and the skin is lightly evened out" loading="lazy" decoding="async">
+      <figcaption class="cap">Totonoe Skin Retouch, Natural preset, cropped at 1:1 from the original resolution. The output is not touched up. (The labels inside this image are in Japanese: the top line says the crop is at original resolution and is the plugin's output as is, and the headline says that Natural keeps the pores and evens the skin out lightly.)</figcaption>
+    </figure>
+    <figure class="guide-fig">
+      <a class="zoom" href="../../assets/presets.webp" target="_blank" rel="noopener"><img src="../../assets/presets.webp" width="1024" height="621" alt="Comparison of the original, Natural, Standard and Strong, with a cheek close-up in the bottom row" loading="lazy" decoding="async"></a>
+      <figcaption class="cap">From left: original, Natural, Standard, Strong. The bottom row is a cheek close-up. (The labels inside this image are in Japanese.)</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="guide-sec" id="choose">
+  <div class="wrap guide-body">
+    <h2>When to choose which</h2>
+    <h3>Retouch4me is the better fit if</h3>
+    <ul>
+      <li>You want separate tools for blemish retouching (Heal) and dodge and burn, and you are willing to buy each one.</li>
+      <li>You use DaVinci Resolve on Windows or Linux. Totonoe's Resolve version is Mac only.</li>
+      <li>You edit in Final Cut Pro. Retouch4me has Final Cut versions of some video plugins, and Totonoe does not run there.</li>
+      <li>You retouch still photos in Photoshop. Retouch4me's photo plugins are made for that, and Totonoe is for video.</li>
+      <li>You have a GPU with 4GB or more of GPU RAM and want a GPU-based tool on Windows.</li>
+    </ul>
+    <h3>Totonoe Skin Retouch is the better fit if</h3>
+    <ul>
+      <li>You work in Premiere Pro or After Effects and want to keep the cost low.</li>
+      <li>You want one effect that handles smoothing, shine, blemishes and color, with presets and one Amount control.</li>
+      <li>You want one purchase to cover both the Mac and the Windows installers.</li>
+    </ul>
+    <h3>Limits of Totonoe Skin Retouch</h3>
+    <ul>
+      <li>It detects skin by color. There is no face detection and no way to set a different amount for each person, so everyone with a similar skin tone in the shot is retouched. To treat one person, add a mask in Premiere Pro or After Effects.</li>
+      <li>Moles larger than about 7 px across are not removed. This is by design, to protect eyebrows and eyelashes.</li>
+      <li>The Windows version uses the CPU only, so it is slower than the Mac version.</li>
+      <li>Log footage needs a Rec.709 conversion before the effect.</li>
+      <li>It does not run in Final Cut Pro or Avid. The DaVinci Resolve version is a separate product, and it is Mac only.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="free">
+  <div class="wrap guide-body">
+    <h2>Free alternative, and the Heal alternative</h2>
+    <h3>Is there a free Retouch4me alternative?</h3>
+    <p>Totonoe Skin Retouch is not a free product. What is free is the trial: it has every feature of the full version, and the only difference is a faint diagonal-stripe watermark on the video. If you want to retouch skin in Premiere Pro with no plugin at all, the built-in Lumetri Color method works. It selects skin with HSL Secondary and adjusts it by hand, and the steps are in <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>.</p>
+    <h3>Is there a Retouch4me Heal alternative?</h3>
+    <p>Retouch4me Heal OFX is an OFX plugin that retouches blemishes and acne on video. Its listed host is DaVinci Resolve 18 or newer, and the regular price is $224. Totonoe's DaVinci Resolve version is a separate US$65 product, Mac only. Its Blemish control reduces small dark spots such as acne, and it sits next to smoothing, De-Shine, Redness and Paleness in one effect. These are different tools, not the same feature, so compare them on your own footage. Moles larger than about 7 px across are not removed by Totonoe. For the Resolve options side by side, see <a href="../davinci-resolve-skin-smoothing-plugins/">DaVinci Resolve Skin Smoothing Plugins Compared</a>.</p>
+  </div>
+</section>
+<section class="guide-sec" id="switch">
+  <div class="wrap guide-body">
+    <h2>Moving from Retouch4me to Totonoe</h2>
+    <ol>
+      <li>Apply <strong>Skin Retouch</strong> to the clip from the Effects panel. Skin is detected as soon as the effect is on, so there is nothing to set up before the first result.</li>
+      <li>Pick a preset: <strong>Natural</strong> (light, keeps texture), <strong>Standard</strong> (the default) or <strong>Strong</strong> (firmer). If you are unsure, start with Standard.</li>
+      <li>Set the overall strength with <strong>Amount</strong>. Turn <strong>Compare</strong> on and off to check against the original.</li>
+      <li>If small blemishes remain, raise <strong>Blemish</strong>. If the forehead or nose is shiny, raise <strong>De-Shine</strong>.</li>
+      <li>Turn on <strong>Show Mask</strong> to see what was detected as skin. If a skin-colored background is included, narrow <strong>Hue Range</strong>.</li>
+      <li>If the result looks flat, raise <strong>Texture</strong> to bring pore detail back.</li>
+    </ol>
+    <p>If your shot has several people and you only want to treat one, add a mask to the clip in Premiere Pro or After Effects and apply Skin Retouch inside it, because Totonoe cannot separate people by itself.</p>
+  </div>
+</section>
+<section class="guide-sec alt" id="try">
+  <div class="wrap guide-body">
+    <h2>Try it</h2>
+    <p>The free trial has every feature of the full version. The only difference is a faint diagonal-stripe watermark on the video. One full-version purchase (US$65, one-time) includes both the Mac and the Windows installers.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <p style="margin-top:18px">The <a href="../">product page</a> has the overview and FAQ, and the <a href="../guide/">user guide</a> covers every parameter. Other comparisons: <a href="../portraiture-alternative/">Portraiture Alternative</a> and <a href="../beauty-box-alternative/">Beauty Box Alternative</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="sources">
+  <div class="wrap guide-body">
+    <h2>Sources and limits of this comparison</h2>
+    <p>Retouch4me information was checked on December 3, 2026 on Retouch4me's official pages: the <a href="https://retouch4.me/products/video-retouch" rel="noopener">video plugin list</a>, <a href="https://retouch4.me/products/video-retouch/151" rel="noopener">Heal OFX</a>, <a href="https://retouch4.me/products/video-retouch/152" rel="noopener">Dodge &amp; Burn OFX</a> and <a href="https://retouch4.me/products/video-retouch/352" rel="noopener">Dodge &amp; Burn for Adobe Premiere</a>. Prices are regular prices in US dollars. I have not tried Retouch4me on the same footage, so this page does not compare image quality or speed. The author of this page develops Totonoe Skin Retouch.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>What is a Retouch4me alternative for Premiere Pro and After Effects?</summary>
+        <div class="ans"><p>Totonoe Skin Retouch is a skin retouch plugin for video in Premiere Pro and After Effects, a one-time purchase of US$65. Retouch4me's video plugins are sold one tool at a time, for example Dodge &amp; Burn for Adobe Premiere at a regular price of $349 and Heal OFX at $224, and Retouch4me's video plugin list does not include an After Effects version. Prices checked on December 3, 2026.</p></div>
+      </details>
+      <details>
+        <summary>Is there a free Retouch4me alternative?</summary>
+        <div class="ans"><p>Totonoe Skin Retouch is not free. Its free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video, so you can test it on your own footage. To retouch skin in Premiere Pro with no plugin at all, you can use the built-in Lumetri Color HSL Secondary method, which is covered step by step in the article <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>.</p></div>
+      </details>
+      <details>
+        <summary>Is there a Retouch4me Heal alternative?</summary>
+        <div class="ans"><p>Retouch4me Heal OFX is an OFX plugin for blemish and acne retouching on video, and its listed host is DaVinci Resolve 18 or newer. Totonoe's DaVinci Resolve version is a separate US$65 product for Mac only, and its Blemish control reduces small dark spots. The two are different tools, so try each trial on your own footage. Moles larger than about 7 px across are not removed by Totonoe.</p></div>
+      </details>
+      <details>
+        <summary>Does Retouch4me work in Premiere Pro?</summary>
+        <div class="ans"><p>Retouch4me lists Dodge &amp; Burn for Adobe Premiere ($349 regular price) and Color Match for Adobe Premiere ($124) as video plugins for Premiere Pro on Windows and Mac. Heal is listed as an OFX plugin, and its host is DaVinci Resolve. Totonoe Skin Retouch is a separate plugin for Premiere Pro and After Effects.</p></div>
+      </details>
+      <details>
+        <summary>Does Retouch4me work in DaVinci Resolve?</summary>
+        <div class="ans"><p>Yes. Retouch4me sells OFX plugins for DaVinci Resolve 18 or newer, including Heal OFX ($224) and Dodge &amp; Burn OFX ($349), for Windows and Mac. On Mac, the plugin works only with the Resolve downloaded from Blackmagic Design's site, not the App Store version. Totonoe's Resolve version is a separate product, Mac only.</p></div>
+      </details>
+      <details>
+        <summary>How much does Retouch4me cost for video?</summary>
+        <div class="ans"><p>On December 3, 2026, Retouch4me's regular prices in USD were $224 for Heal OFX, $349 for Dodge &amp; Burn OFX and for Dodge &amp; Burn for Adobe Premiere, $224 for Dust OFX and Lab OFX, and $124 for Color Match. Each is a one-time purchase of a perpetual license with free updates. Totonoe Skin Retouch is US$65, one-time.</p></div>
+      </details>
+      <details>
+        <summary>Can I try Totonoe Skin Retouch before buying?</summary>
+        <div class="ans"><p>Yes. The free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video. Retouch4me offers a downloadable demo for each of its video plugins.</p></div>
+      </details>
+      <details>
+        <summary>Is Totonoe Skin Retouch the same quality as Retouch4me?</summary>
+        <div class="ans"><p>I have not tested Retouch4me on the same footage, so I cannot say. The two work differently, so the best check is to run each demo or trial on your own footage.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
