@@ -122,7 +122,7 @@
  "inLanguage": "en",
  "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
  "datePublished": "2026-11-27",
- "dateModified": "2026-11-27",
+ "dateModified": "2026-12-04",
  "about": {
   "@type": "SoftwareApplication",
   "@id": "https://totonoe.designstudiomarimo.com/en/#software",
@@ -139,6 +139,22 @@
   "name": "design studio marimo",
   "url": "https://totonoe-plugin.booth.pm/"
  }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "VideoObject",
+ "@id": "https://totonoe.designstudiomarimo.com/en/premiere-pro-27-skin-retouch/#howto-video",
+ "name": "How to Smooth Skin in Premiere Pro 27 | No Lumetri Panel? (Color Mode, HSL Mask)",
+ "description": "Three ways to smooth skin in Premiere Pro 27.0, which retired the Lumetri Color panel: the HSL Mask and Texture in Color mode, the Lumetri Color effect (HSL Secondary), and Totonoe Skin Retouch, a skin retouch plugin. Recorded in Premiere Pro 27.0.0 on a Mac.",
+ "thumbnailUrl": "https://i.ytimg.com/vi/mH35vdNjpBE/maxresdefault.jpg",
+ "uploadDate": "2026-12-04T11:40:00+09:00",
+ "duration": "PT4M15S",
+ "inLanguage": "en",
+ "embedUrl": "https://www.youtube.com/embed/mH35vdNjpBE",
+ "contentUrl": "https://www.youtube.com/watch?v=mH35vdNjpBE",
+ "about": {"@id": "https://totonoe.designstudiomarimo.com/en/#software"}
 }
 </script>
 </head>
@@ -166,12 +182,13 @@
   <div class="wrap guide-body">
     <h1>How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)</h1>
     <p>Premiere Pro 27.0 (November 2026) retired the Lumetri Color panel, so the usual way to smooth skin with HSL Secondary has moved. This article shows how to smooth skin in Premiere Pro 27 with Color mode, how to keep using the Lumetri Color effect, and what happens to older projects.</p>
-    <p>I am a video editor in Japan (music videos, interviews and commercials) and I develop Totonoe Skin Retouch. I tried the steps below on Premiere Pro 27.0.0 on a Mac on November 23, 2026. A Japanese version is on <a href="https://note.com/studiomarimo/n/n9f094120596b" rel="noopener">note</a>.</p>
+    <p>I am a video editor in Japan (music videos, interviews and commercials) and I develop Totonoe Skin Retouch. I tried the steps below on Premiere Pro 27.0.0 on a Mac on November 23, 2026, and recorded them in the English interface on December 4, 2026. A Japanese version is on <a href="https://note.com/studiomarimo/n/n9f094120596b" rel="noopener">note</a>.</p>
 
     <nav class="toc" aria-label="Contents">
       <h2>Contents</h2>
       <ol>
         <li><a href="#answer">Short answer</a></li>
+        <li><a href="#video">Video walkthrough</a></li>
         <li><a href="#changed">What changed in Premiere Pro 27.0</a></li>
         <li><a href="#color-mode">Smooth skin in Color mode</a></li>
         <li><a href="#lumetri-effect">Keep using the Lumetri Color effect</a></li>
@@ -196,6 +213,18 @@
   </div>
 </section>
 
+<section class="guide-sec" id="video">
+  <div class="wrap guide-body">
+    <h2>Video walkthrough (4:15)</h2>
+    <p>The three methods on screen in Premiere Pro 27.0.0 on a Mac: HSL Mask and Texture in Color mode, the Lumetri Color effect, and the plugin, with before and after comparisons. The video loads from YouTube only when you press play.</p>
+    <a class="video" href="https://www.youtube.com/watch?v=mH35vdNjpBE" data-youtube="mH35vdNjpBE" data-title="How to Smooth Skin in Premiere Pro 27" rel="noopener" aria-label="Play the walkthrough video (YouTube, 4:15)" style="margin-top:20px">
+      <img src="../../assets/howto-p27-en.webp" width="960" height="540" alt="" loading="lazy" decoding="async">
+      <span class="play" aria-hidden="true"></span>
+      <span class="vt">How to Smooth Skin in Premiere Pro 27<small>YouTube / 4:15</small></span>
+    </a>
+  </div>
+</section>
+
 <section class="guide-sec alt" id="changed">
   <div class="wrap guide-body">
     <h2>What changed in Premiere Pro 27.0</h2>
@@ -215,10 +244,10 @@
     <p>These steps are what I did on a close-up shot in Premiere Pro 27.0.0.</p>
     <ol>
       <li>Open the <strong>Color</strong> tab next to Edit.</li>
-      <li>Press and hold the mask tool in the toolbar and choose <strong>HSL Mask</strong>. Click a mid-tone area of the cheek in the Program Monitor. The mask appears. If part of the skin is missing, use the add-color eyedropper. I added the forehead and the other cheek.</li>
+      <li>Press and hold the mask tool in the toolbar and choose <strong>HSL Mask Tool</strong>. Click a mid-tone area of the cheek in the Program Monitor. The mask appears. If part of the skin is missing, use the <strong>Add Color</strong> eyedropper in the Properties panel. I added the forehead and the other cheek.</li>
       <li>Refine the range with the Hue, Saturation and Luminance controls if the mask picks up too much.</li>
-      <li>With the mask made, open the "+" menu and add a clip Adjust. Premiere created a second operation, <strong>Adjust 2</strong>, and attached the mask to it. Adobe recommends leaving the first clip operation unmasked and masking a second one.</li>
-      <li>On Adjust 2, lower <strong>Texture</strong>. I used about -70. The skin became smooth, and the eyes, lashes and eyebrows stayed nearly unchanged. Some reddish hair also entered the mask and softened slightly.</li>
+      <li>With the mask made, open the "+" menu next to Adjust 1 and choose <strong>Add Clip Adjustment</strong>. Premiere created a second operation, <strong>Adjust 2</strong>, and attached the mask to it. Adobe recommends leaving the first clip operation unmasked and masking a second one.</li>
+      <li>On Adjust 2, lower <strong>Texture</strong> (under Detail). I used about -70. The skin became smooth, and the eyes, lashes and eyebrows stayed nearly unchanged. Some reddish hair also entered the mask and softened slightly.</li>
       <li>Compare with the original in Comparison View (Cmd+3 on macOS, Ctrl+3 on Windows), or switch the operation off and on.</li>
     </ol>
     <p>Two things to know:</p>
@@ -273,7 +302,7 @@
       <li>At a strong setting, the edges of the eyes and lips can lose definition. Raising Sharpness as described above helps only partly.</li>
       <li>Lighting and exposure change from shot to shot, so check the mask and the Texture value on each shot.</li>
     </ul>
-    <p>For a single short interview this is enough. For many cuts, a plugin can take over the skin selection. <strong>Totonoe Skin Retouch</strong> is the plugin I make. It detects skin automatically, smooths it while keeping edges, and restores some texture. I confirmed that version 1.9 loads and works in Premiere Pro 27.0 on a Mac (Effects &gt; Video Effects &gt; Plugin &gt; Skin Retouch). I have not tested Windows with 27.0. It is a one-time purchase of US$65, and the free trial has every feature with a faint diagonal-stripe watermark.</p>
+    <p>For a single short interview this is enough. For many cuts, a plugin can take over the skin selection. <strong>Totonoe Skin Retouch</strong> is the plugin I make. It detects skin automatically, smooths it while keeping edges, and restores some texture. I confirmed that version 1.9 loads and works in Premiere Pro 27.0 on a Mac (Effects &gt; Video Effects &gt; Plugins &gt; Skin Retouch). I have not tested Windows with 27.0. It is a one-time purchase of US$65, and the free trial has every feature with a faint diagonal-stripe watermark.</p>
     <div class="btn-row">
       <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
       <a class="btn btn-ghost" href="../">Product page</a>
@@ -325,7 +354,7 @@
 <li><a href="https://helpx.adobe.com/premiere/desktop/correct-color/color-mode-fundamentals/isolated-adjustments-using-masks.html" rel="noopener">Adobe Help: Isolated adjustments using masks</a></li>
 <li><a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/work-with-masks/create-masks-using-hsl-and-luminance.html" rel="noopener">Adobe Help: Create masks using HSL and Luminance</a></li>
     </ul>
-    <p>Observations are from Premiere Pro 27.0.0 on a Mac (November 23, 2026). Figures in this article were made by the author. The 26.5 screenshot uses footage from Pexels (Tima Miroshnichenko).</p>
+    <p>Observations are from Premiere Pro 27.0.0 on a Mac (November 23 and December 4, 2026). Figures in this article were made by the author. The 26.5 screenshot uses footage from Pexels (Tima Miroshnichenko).</p>
     <div class="btn-row">
       <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
       <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
