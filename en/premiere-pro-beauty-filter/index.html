@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+Facts checked on 2026-12-04. Nothing else is stated on this page. Only the regular price of Totonoe is used; no sale prices.
+- Premiere Pro has no beauty filter; Lumetri Color HSL Secondary + negative Sharpen; adjustment layer for many clips; log footage first; Premiere Pro 27.0 retired the Lumetri Color panel but the effect remains: see /en/premiere-pro-skin-retouch/ and /en/premiere-pro-27-skin-retouch/ (own pages, from Premiere Pro 26.5 and 27.0 checks) and the FAQ in /en/index.html. Adobe Help (helpx.adobe.com) returned 403 on 2026-12-04, so no Adobe Help URL is cited and nothing about saving effect presets is written.
+- Beauty Box Video trial: https://digitalanarchy.com/beauty-box-video/ ("Beauty Box Video will run in a fully functional watermarked trial", checked 2026-12-04; teeth and eye whitening and AI detection of eyes, mouth and teeth checked 2026-12-03)
+- Portraiture Video: https://www.imagenomic.com/Download ("Try everything free for 15 days", a general line on the download page; watermark not stated, checked 2026-12-04)
+- Retouch4me Dodge & Burn for Adobe Premiere: https://retouch4.me/products/video-retouch/352 ("Try Demo" button; watermark not stated; Premiere Pro, Windows and Mac, checked 2026-12-04)
+- Continuum: https://borisfx.com/products/continuum/ ("Download Free Trial" button; BCC Beauty Studio listed; watermark not stated, checked 2026-12-04)
+- Totonoe Skin Retouch: site/lp/en/index.html and docs/USER_GUIDE_en.md (v1.9.1): US$65 one-time on Gumroad, Mac and Windows installers in one purchase, macOS 13 or later, Windows 10/11 64-bit (CPU only), Premiere Pro / After Effects 2025 or later, moles over 7 px not removed, no face detection, log footage to Rec.709 first, trial has every feature with a faint diagonal-stripe watermark.
+Not written: other apps' beauty filters (CapCut etc.), plugin prices other than Totonoe, image quality or speed comparisons, saving effect presets, claims that I tested products other than my own.
+-->
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>Premiere Pro Beauty Filter: Does It Exist? Free and Paid Ways</title>
+<meta name="description" content="Premiere Pro has no beauty filter. See what Lumetri Color can do for free, what a plugin adds, and how to apply either to many clips.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="Premiere Pro Beauty Filter: Does It Exist? Free and Paid Ways">
+<meta property="og:description" content="Premiere Pro has no beauty filter. See what Lumetri Color can do for free, what a plugin adds, and how to apply either to many clips.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Premiere Pro Beauty Filter: Does It Exist? Free and Paid Ways">
+<meta name="twitter:description" content="Premiere Pro has no beauty filter. See what Lumetri Color can do for free, what a plugin adds, and how to apply either to many clips.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+  .compare-wide { min-width: 720px; font-size: 14px; }
+  .guide-fig { margin: 18px 0; }
+  .guide-fig img { border-radius: 12px; border: 1px solid var(--line); width: 100%; height: auto; }
+  .guide-body a { overflow-wrap: anywhere; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/#article",
+ "headline": "Premiere Pro Beauty Filter: Does It Exist? Free and Paid Ways",
+ "description": "Premiere Pro has no beauty filter. What the built-in Lumetri Color method can and cannot do, which plugins have trials, and how to apply a beauty effect to many clips. Checked on December 4, 2026.",
+ "url": "https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-04",
+ "dateModified": "2026-12-04",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Does Premiere Pro have a beauty filter?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. Premiere Pro has no beauty filter and no effect made for skin smoothing. The free built-in method is Lumetri Color HSL Secondary: select the skin color, then set Sharpen to a negative value. A skin retouch plugin does the same job with fewer steps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free beauty filter for Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not as a one-click filter. For free, you can use Lumetri Color HSL Secondary with a negative Sharpen value, and put it on an adjustment layer to cover many clips. Plugins have trials, such as the Totonoe Skin Retouch free trial, but the trials are not free to keep and some add a watermark."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free beauty plugin for Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No plugin on this page is free to keep. Totonoe Skin Retouch and Beauty Box Video have free trials with a watermark. Portraiture Video, Retouch4me and Boris FX Continuum also offer a trial or demo."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I make eyes bigger or a face slimmer in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Premiere Pro has no beauty filter, so it has no one-click setting for that. Totonoe Skin Retouch cannot do it either: it does not change the shape of a face. It works on skin only: roughness, redness, shine and small blemishes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I apply a beauty effect to many clips in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "For the built-in method, put Lumetri Color on an adjustment layer above the clips. With Totonoe Skin Retouch, the skin color is estimated on every frame, so you do not pick the color again for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for each shot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How much does Totonoe Skin Retouch cost, and does it work in After Effects?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "It is US$65 as a one-time purchase on Gumroad, and one purchase includes the Mac and Windows installers. It works in Premiere Pro and After Effects 2025 or later. The free trial has every feature and adds a faint diagonal-stripe watermark."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Totonoe Skin Retouch detect faces?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It finds skin by color, so it cannot set a different range for each person, and a background close to skin color can be picked up. Moles larger than about 7 px across are not removed. The Windows version uses the CPU only and is slower than the Mac version."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I keep the result from looking fake?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Keep some skin texture, check at 100% zoom, and compare with the footage before correction, because your eyes get used to the result and you tend to apply more. Start with a light setting such as the Natural preset or a lower Amount."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Quick answer</a>
+      <a href="#free">Free ways</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=website&amp;utm_medium=article&amp;utm_campaign=beauty_filter_en" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>Premiere Pro Beauty Filter: Is There One, and How Do You Get the Effect?</h1>
+    <p><strong>No, Premiere Pro does not have a beauty filter.</strong> For free, you can get close to the smoothing and skin tone part with Lumetri Color: select the skin with HSL Secondary and set Sharpen to a negative value. For a one-click result, a skin retouch plugin does it with a Preset and an Amount. Both work on skin color and texture. Totonoe does not change the shape of a face.</p>
+    <ul>
+      <li>I am a video editor in Japan (music videos, interviews and commercials), and I make Totonoe Skin Retouch, the plugin in the Totonoe section below. It is one option, not a ranking, and I describe its limits too.</li>
+      <li>This page was checked on December 4, 2026. For plugin prices and a side-by-side comparison, see <a href="../premiere-pro-skin-smoothing-plugins/">Best Skin Smoothing Plugins for Premiere Pro Compared</a> and <a href="../after-effects-skin-smoothing-plugins/">After Effects Skin Smoothing Plugins Compared</a>.</li>
+    </ul>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Quick answer</a></li>
+        <li><a href="#what">What a beauty filter does, and what Premiere Pro can do</a></li>
+        <li><a href="#free">Free: the built-in method</a></li>
+        <li><a href="#trials">Plugins you can try for free</a></li>
+        <li><a href="#plugin">Using a plugin: Totonoe Skin Retouch</a></li>
+        <li><a href="#many">Applying it to many clips</a></li>
+        <li><a href="#natural">Keeping it natural</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Quick answer</h2>
+    <ul>
+      <li>Premiere Pro has no beauty filter and no effect made for skin smoothing.</li>
+      <li>The free way is Lumetri Color HSL Secondary with a negative Sharpen value. It takes several steps on each clip, or once on an adjustment layer.</li>
+      <li>The paid way is a skin retouch plugin. Totonoe Skin Retouch, which I make, is US$65 as a one-time purchase and has a free trial with a watermark.</li>
+      <li>Totonoe works on skin only. It does not make eyes bigger or a jaw slimmer.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="what">
+  <div class="wrap guide-body" style="max-width:1080px">
+    <h2>What a beauty filter does, and what Premiere Pro can do</h2>
+    <p>Filters on phone apps bundle several jobs. Here they are one by one, with what you can do in Premiere Pro by hand and what Totonoe Skin Retouch does.</p>
+    <div class="table-wrap">
+      <table class="compare compare-wide">
+        <thead><tr><th scope="col">What a beauty filter does</th><th scope="col">Premiere Pro built-in</th><th scope="col">Totonoe Skin Retouch</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Smooth skin roughness</th><td>Yes, by hand: HSL Secondary and a negative Sharpen</td><td>Yes: Smoothing and Texture, set by a Preset</td></tr>
+          <tr><th scope="row">Even out redness and skin tone</th><td>By hand, with Lumetri Color&rsquo;s color controls</td><td>Yes: Redness and Paleness sliders</td></tr>
+          <tr><th scope="row">Reduce shine</th><td>By hand. See <a href="../reduce-skin-shine-premiere-pro/">How to Reduce Skin Shine in Premiere Pro</a></td><td>Yes: De-Shine slider</td></tr>
+          <tr><th scope="row">Reduce small blemishes</th><td>No dedicated control</td><td>Yes: Blemish slider. Moles over about 7 px stay</td></tr>
+          <tr><th scope="row">Find the face automatically</th><td>Not in Lumetri Color</td><td>No. It finds skin by color</td></tr>
+          <tr><th scope="row">Reshape the face (bigger eyes, slimmer jaw)</th><td>Not in Lumetri Color</td><td>No</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">&ldquo;By hand&rdquo; means you build the effect yourself from Lumetri Color. Totonoe Skin Retouch works on skin only.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="free">
+  <div class="wrap guide-body">
+    <h2>Free: the built-in method (Lumetri Color)</h2>
+    <p>This uses only what comes with Premiere Pro. In short:</p>
+    <ol>
+      <li>Apply Lumetri Color to the clip and open HSL Secondary.</li>
+      <li>Click the Set color eyedropper on a mid-tone area of the cheek. Add the forehead and other bright skin with the + eyedropper, and remove clothing or background with the &minus; eyedropper.</li>
+      <li>In Refine, raise Denoise and Blur a little to blend the edge of the selection.</li>
+      <li>Set Sharpen under Correction to a negative value. Start around -30 to -50 and compare with the original.</li>
+    </ol>
+    <p>Premiere Pro 27.0 retired the Lumetri Color panel, but the Lumetri Color effect is still in Video Effects under Color Correction. The full steps with screenshots and a video are in <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>. The 27.0 Color mode version is in <a href="../premiere-pro-27-skin-retouch/">How to Smooth Skin in Premiere Pro 27</a>.</p>
+    <p>What to expect from this method: it costs nothing and you control every step. Backgrounds, clothing and hair close to skin color can be selected too, and the selection can flicker when the shot or the lighting changes. A negative Sharpen blurs the whole selection evenly, so at a strong setting the outlines of the eyes and lips also soften.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="trials">
+  <div class="wrap guide-body">
+    <h2>Plugins you can try for free</h2>
+    <p>People search for a free beauty plugin for Premiere Pro. No plugin here is free to keep, but these official pages offer a trial or demo. I checked them on December 4, 2026.</p>
+    <ul>
+      <li><strong>Beauty Box Video (Digital Anarchy).</strong> The product page says it runs in a fully functional watermarked trial. It also lists teeth and eye whitening and AI detection of the eyes, mouth and teeth, which Totonoe does not have.</li>
+      <li><strong>Portraiture Video (Imagenomic).</strong> The download page says &ldquo;Try everything free for 15 days.&rdquo;</li>
+      <li><strong>Dodge &amp; Burn for Adobe Premiere (Retouch4me).</strong> The page has a Try Demo button, for Premiere Pro on Windows and Mac.</li>
+      <li><strong>Continuum (Boris FX).</strong> The page has a Download Free Trial button and lists BCC Beauty Studio.</li>
+      <li><strong>Totonoe Skin Retouch (mine).</strong> The free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video.</li>
+    </ul>
+    <p>Prices, licenses and requirements are in the <a href="../premiere-pro-skin-smoothing-plugins/">plugin comparison</a>. Official pages: <a href="https://digitalanarchy.com/beauty-box-video/" rel="noopener">Beauty Box Video</a>, <a href="https://www.imagenomic.com/Download" rel="noopener">Imagenomic downloads</a>, <a href="https://retouch4.me/products/video-retouch/352" rel="noopener">Retouch4me</a>, <a href="https://borisfx.com/products/continuum/" rel="noopener">Boris FX Continuum</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="plugin">
+  <div class="wrap guide-body">
+    <h2>Using a plugin: Totonoe Skin Retouch</h2>
+    <p>I make this plugin, so read this section with that in mind. It is US$65 as a one-time purchase on Gumroad, and one purchase includes the Mac and Windows installers. It works in Premiere Pro and After Effects 2025 or later. It finds skin by color, smooths roughness and redness while keeping edges and texture, and has De-Shine, Blemish, Redness and Paleness controls.</p>
+    <h3>Three steps</h3>
+    <ol>
+      <li>Apply the effect Skin Retouch to a clip. Skin is detected the moment you apply it.</li>
+      <li>Choose a Preset: Natural, Standard or Strong.</li>
+      <li>Adjust the overall strength with Amount.</li>
+    </ol>
+    <figure class="guide-fig">
+      <img src="../../assets/premiere-ui-en.webp" width="1600" height="598" alt="The Skin Retouch effect in the Premiere Pro Effect Controls panel, showing Preset, Auto Detect, Temporal Stability and Amount" loading="lazy" decoding="async">
+      <figcaption class="cap">The Skin Retouch effect in Premiere Pro&rsquo;s Effect Controls panel.</figcaption>
+    </figure>
+    <figure class="guide-fig">
+      <img src="../../assets/presets-en.webp" width="1600" height="900" alt="Totonoe Skin Retouch presets: original, Natural, Standard and Strong, with a cheek close-up in the bottom row" loading="lazy" decoding="async">
+      <figcaption class="cap">From left: original, Natural, Standard, Strong. The bottom row is a cheek close-up.</figcaption>
+    </figure>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=website&amp;utm_medium=article&amp;utm_campaign=beauty_filter_en" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=website&amp;utm_medium=article&amp;utm_campaign=beauty_filter_en" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <h3>What it cannot do</h3>
+    <ul>
+      <li>It does not change the shape of a face. There is no eye enlarging or jaw slimming.</li>
+      <li>It finds skin by color. It has no face detection and cannot set a different range for each person in the shot.</li>
+      <li>Moles larger than about 7 px across are not removed. This is by design, to protect eyebrows and eyelashes.</li>
+      <li>The Windows version uses the CPU only and is slower than the Mac version.</li>
+      <li>For log footage, convert to Rec.709 first and place Skin Retouch after the conversion.</li>
+    </ul>
+    <p>Every parameter is in the <a href="../guide/">user guide</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="many">
+  <div class="wrap guide-body">
+    <h2>Applying it to many clips</h2>
+    <ul>
+      <li><strong>Built-in method:</strong> put Lumetri Color on an adjustment layer above the clips, so one HSL Secondary selection covers all of them. If the lighting differs between shots, the selection may need to be picked again.</li>
+      <li><strong>Totonoe Skin Retouch:</strong> the skin color is estimated on every frame with Auto Detect, so you do not pick the color again for each cut. Temporal Stability refers to neighboring frames to steady the detection, which reduces flicker. A Preset sets six sliders at once, so using the same Preset on each clip gives the same starting point.</li>
+      <li><strong>When shots differ a lot:</strong> turn Auto Detect off, pick the skin with the Skin Color eyedropper, and pick again for each shot whose lighting differs.</li>
+      <li><strong>Several people in one shot:</strong> the effect applies to everyone with a similar skin tone. To retouch one person, turn Auto Detect off and pick that person, or combine it with a mask in Premiere Pro.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="guide-sec" id="natural">
+  <div class="wrap guide-body">
+    <h2>Keeping it natural</h2>
+    <figure class="guide-fig">
+      <img src="../../assets/ba-eye.webp" width="1580" height="585" alt="Before and after of the eye area with Totonoe Skin Retouch: fine lines are reduced while the eyelashes and eyebrows stay sharp" loading="lazy" decoding="async">
+      <figcaption class="cap">Before (left) and after (right) around the eyes. Lashes and brows keep their outlines.</figcaption>
+    </figure>
+    <ul>
+      <li>Do not remove all of the pores and skin texture. Skin looks more natural when some texture remains. The Texture slider restores fine detail after smoothing.</li>
+      <li>Check at 100% zoom. At a reduced zoom it is hard to notice when you have gone too far.</li>
+      <li>Compare with the footage before correction. As your eyes get used to the result, you tend to apply more and more.</li>
+      <li>Start with the Natural preset or a lower Amount, then raise it only if the shot needs it.</li>
+      <li>For log footage, apply the color conversion first, then retouch the skin. Skin color is not captured correctly in log, so the selection does not work well.</li>
+    </ul>
+    <p>If the result looks flat, see <a href="../keep-skin-texture-premiere-pro/">Skin Retouch Texture in Premiere Pro: Fix the Plastic Look</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>Does Premiere Pro have a beauty filter?</summary>
+        <div class="ans"><p>No. Premiere Pro has no beauty filter and no effect made for skin smoothing. The free built-in method is Lumetri Color HSL Secondary: select the skin color, then set Sharpen to a negative value. A skin retouch plugin does the same job with fewer steps.</p></div>
+      </details>
+      <details>
+        <summary>Is there a free beauty filter for Premiere Pro?</summary>
+        <div class="ans"><p>Not as a one-click filter. For free, you can use Lumetri Color HSL Secondary with a negative Sharpen value, and put it on an adjustment layer to cover many clips. Plugins have trials, such as the Totonoe Skin Retouch free trial, but the trials are not free to keep and some add a watermark.</p></div>
+      </details>
+      <details>
+        <summary>Is there a free beauty plugin for Premiere Pro?</summary>
+        <div class="ans"><p>No plugin on this page is free to keep. Totonoe Skin Retouch and Beauty Box Video have free trials with a watermark. Portraiture Video, Retouch4me and Boris FX Continuum also offer a trial or demo.</p></div>
+      </details>
+      <details>
+        <summary>Can I make eyes bigger or a face slimmer in Premiere Pro?</summary>
+        <div class="ans"><p>Premiere Pro has no beauty filter, so it has no one-click setting for that. Totonoe Skin Retouch cannot do it either: it does not change the shape of a face. It works on skin only: roughness, redness, shine and small blemishes.</p></div>
+      </details>
+      <details>
+        <summary>How do I apply a beauty effect to many clips in Premiere Pro?</summary>
+        <div class="ans"><p>For the built-in method, put Lumetri Color on an adjustment layer above the clips. With Totonoe Skin Retouch, the skin color is estimated on every frame, so you do not pick the color again for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for each shot.</p></div>
+      </details>
+      <details>
+        <summary>How much does Totonoe Skin Retouch cost, and does it work in After Effects?</summary>
+        <div class="ans"><p>It is US$65 as a one-time purchase on Gumroad, and one purchase includes the Mac and Windows installers. It works in Premiere Pro and After Effects 2025 or later. The free trial has every feature and adds a faint diagonal-stripe watermark.</p></div>
+      </details>
+      <details>
+        <summary>Does Totonoe Skin Retouch detect faces?</summary>
+        <div class="ans"><p>No. It finds skin by color, so it cannot set a different range for each person, and a background close to skin color can be picked up. Moles larger than about 7 px across are not removed. The Windows version uses the CPU only and is slower than the Mac version.</p></div>
+      </details>
+      <details>
+        <summary>How do I keep the result from looking fake?</summary>
+        <div class="ans"><p>Keep some skin texture, check at 100% zoom, and compare with the footage before correction, because your eyes get used to the result and you tend to apply more. Start with a light setting such as the Natural preset or a lower Amount.</p></div>
+      </details>
+    </div>
+    <p style="margin-top:22px">More: <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>, <a href="../premiere-pro-27-skin-retouch/">Premiere Pro 27</a>, <a href="../premiere-pro-skin-smoothing-plugins/">plugin comparison</a>, <a href="../">Totonoe Skin Retouch product page</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="../resolve/">DaVinci Resolve version</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro, After Effects and DaVinci Resolve.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. DaVinci Resolve is a trademark of Blackmagic Design Pty. Ltd. Other product names are trademarks of their owners. This plugin is not provided or endorsed by any of these companies.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
