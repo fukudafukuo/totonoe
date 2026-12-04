@@ -1,4 +1,4 @@
-/* GA4 click tracking for BOOTH / Gumroad links (delegated, no personal data). */
+/* GA4 click tracking for BOOTH / Gumroad links (delegated, no personal data), and the visit source on Gumroad links. */
 (function () {
   'use strict';
   function eventFor(href) {
@@ -18,6 +18,53 @@
     }
     return null;
   }
+  /* Where this visit came from (a site name only, e.g. chatgpt / google) and the first page seen.
+     Kept for this tab only (sessionStorage) and passed to Gumroad as utm_content / utm_term. */
+  var KEY = 'totonoe_from';
+  function clean(v) { return String(v || '').toLowerCase().replace(/[^a-z0-9_-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 40); }
+  function nameFor(host) {
+    host = String(host || '').toLowerCase().replace(/^www\./, '');
+    var map = [
+      [/(^|\.)chatgpt\.com$|(^|\.)openai\.com$/, 'chatgpt'], [/(^|\.)gemini\.google\.com$/, 'gemini'],
+      [/(^|\.)perplexity\.ai$/, 'perplexity'], [/(^|\.)claude\.ai$/, 'claude'], [/(^|\.)copilot\.microsoft\.com$/, 'copilot'],
+      [/(^|\.)google\.[a-z.]+$/, 'google'], [/(^|\.)bing\.com$/, 'bing'], [/(^|\.)duckduckgo\.com$/, 'duckduckgo'],
+      [/(^|\.)yahoo\.[a-z.]+$/, 'yahoo'], [/(^|\.)yandex\.[a-z.]+$/, 'yandex'], [/(^|\.)naver\.com$/, 'naver'], [/(^|\.)baidu\.com$/, 'baidu'],
+      [/(^|\.)youtube\.com$|^youtu\.be$/, 'youtube'], [/^t\.co$|(^|\.)x\.com$|(^|\.)twitter\.com$/, 'x'],
+      [/(^|\.)reddit\.com$/, 'reddit'], [/(^|\.)note\.com$/, 'note'], [/(^|\.)substack\.com$/, 'substack'],
+      [/(^|\.)gumroad\.com$/, 'gumroad'], [/(^|\.)booth\.pm$/, 'booth'], [/(^|\.)instagram\.com$/, 'instagram'], [/(^|\.)facebook\.com$/, 'facebook']
+    ];
+    for (var i = 0; i < map.length; i++) if (map[i][0].test(host)) return map[i][1];
+    return clean(host);
+  }
+  function firstTouch() {
+    var saved = null;
+    try { saved = JSON.parse(window.sessionStorage.getItem(KEY)); } catch (err) { /* storage blocked */ }
+    if (saved && saved.s) return saved;
+    var src = '', ref = '', q = new URLSearchParams(window.location.search).get('utm_source');
+    if (q) { src = q.indexOf('.') !== -1 ? nameFor(q) : clean(q); }
+    if (!src && document.referrer) {
+      try { ref = new URL(document.referrer).hostname; } catch (err) { ref = ''; }
+      if (ref && ref === window.location.hostname) src = 'unknown';
+      else if (ref) src = nameFor(ref);
+    }
+    var path = clean(window.location.pathname.replace(/index\.html$/, '').replace(/\/+/g, '-')) || 'top';
+    var touch = { s: src || 'direct', p: path };
+    try { window.sessionStorage.setItem(KEY, JSON.stringify(touch)); } catch (err) { /* storage blocked */ }
+    return touch;
+  }
+  function mark(a, touch) {
+    var u = new URL(a.href);
+    if (!/(^|\.)gumroad\.com$/.test(u.hostname) || !u.searchParams.get('utm_source')) return;
+    u.searchParams.set('utm_content', touch.s);
+    u.searchParams.set('utm_term', touch.p);
+    a.href = u.toString();
+  }
+  try {
+    var touch = firstTouch();
+    var links = document.querySelectorAll('a[href*="gumroad.com"]');
+    for (var i = 0; i < links.length; i++) mark(links[i], touch);
+  } catch (err) { /* never break the page */ }
+
   document.addEventListener('click', function (e) {
     try {
       if (typeof window.gtag !== 'function') return;
