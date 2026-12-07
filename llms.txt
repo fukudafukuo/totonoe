@@ -1,11 +1,12 @@
 # Totonoe Skin Retouch
 
-> Premiere ProとAfter Effectsで使う肌補正（美肌）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整える。MacとWindowsに対応、買い切り、無料体験版あり。DaVinci Resolve 用は別商品で、Mac 専用、Windows 非対応。
+> Premiere ProとAfter Effectsで使う肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整える。MacとWindowsに対応、買い切り、無料体験版あり。DaVinci Resolve 用は別商品で、Mac 専用、Windows 非対応。
 
 - 販売: BOOTH（totonoe-plugin）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
 - 対応OS: macOS 13以降、Windows 10／11（64bit、CPU処理）
 - エフェクト名: Skin Retouch
+- 呼び方: 肌補正、美肌補正、肌加工、美肌加工と呼ばれる処理を、撮影済みの動画に編集の段階でかける。スマートフォン用のアプリはない
 - 処理: すべてパソコンの中で行う。映像を外部に送らず、インストール後はオフラインで使える
 - Premiere Proには美肌フィルターや肌補正専用の標準エフェクトはない（標準機能ではLumetriカラーのHSLセカンダリで肌を選んで補正する）
 - 発信: X https://x.com/totonoe_plugin 、YouTube https://www.youtube.com/@totonoe-plugin （日本語の手順動画 Premiere Pro https://youtu.be/w-jRwJQedCg 、DaVinci Resolve https://youtu.be/dFGmE6C_zK8 ）、note https://note.com/studiomarimo 、Substack（英語） https://totonoestudio.substack.com
