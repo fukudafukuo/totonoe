@@ -55,11 +55,11 @@
 - [How to reduce skin shine in Premiere Pro](https://totonoe.designstudiomarimo.com/en/reduce-skin-shine-premiere-pro/): Lumetri Color HSL Secondary for shine across the face, a tracked mask for one hot spot, and the plugin's De-Shine control
 - [Skin retouch texture in Premiere Pro](https://totonoe.designstudiomarimo.com/en/keep-skin-texture-premiere-pro/): why smoothing makes skin flat, easing a negative Sharpen in Lumetri HSL Secondary, and raising Texture along with Smoothing in the plugin
 - [Full version (Gumroad, US$65, one-time purchase, Mac and Windows; no Gumroad account needed)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
-- [Free trial (BOOTH, English)](https://booth.pm/en/items/8892910): every feature of the full version, with a faint diagonal-stripe watermark on the video
+- [Free trial (Gumroad, Mac and Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): every feature of the full version, with a faint diagonal-stripe watermark on the video. Enter an email address to download; no payment needed
 - [DaVinci Resolve version (separate product, Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve): OpenFX plugin for DaVinci Resolve. Mac only; Windows is not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio and DaVinci Resolve 21 are not checked. It does not run in Premiere Pro or After Effects. One-time purchase, US$65; the license is sold separately from the Premiere Pro / After Effects version
 - [DaVinci Resolve version, free trial (BOOTH English)](https://booth.pm/en/items/9143931): adds a watermark to the video
 - Processing: everything runs on your computer. Footage is never uploaded, and it works offline once installed
-- Support: send a message through BOOTH in English or Japanese
+- Support: if you bought on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
 
 - [DaVinci Resolve用の肌補正プラグインと無料体験版](https://totonoe.designstudiomarimo.com/resolve/): Mac用、Premiere Pro／After Effects版とは別売り。
 
