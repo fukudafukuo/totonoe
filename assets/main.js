@@ -90,10 +90,13 @@ var PERIODS = [
       pos = Math.max(0, Math.min(100, v));
       root.style.setProperty('--pos', pos + '%');
       handle.setAttribute('aria-valuenow', String(Math.round(pos)));
-      var en = document.documentElement.lang === 'en';
-      handle.setAttribute('aria-valuetext', en
-        ? 'Before on the left, After on the right. The divider is ' + Math.round(pos) + '% from the left'
-        : '左側がBefore、右側がAfter。境界は左から' + Math.round(pos) + '%の位置');
+      var lang = document.documentElement.lang || '';
+      var p = Math.round(pos);
+      handle.setAttribute('aria-valuetext', lang === 'en'
+        ? 'Before on the left, After on the right. The divider is ' + p + '% from the left'
+        : lang === 'zh-Hans' ? '左侧是 Before，右侧是 After。分界线在距左侧 ' + p + '% 的位置'
+        : lang === 'zh-Hant' ? '左側是 Before，右側是 After。分界線在距左側 ' + p + '% 的位置'
+        : '左側がBefore、右側がAfter。境界は左から' + p + '%の位置');
     }
     function fromEvent(e) {
       var r = root.getBoundingClientRect();
@@ -185,7 +188,7 @@ var PERIODS = [
         f.allow = 'autoplay; fullscreen; picture-in-picture';
       }
       f.title = a.getAttribute('data-title') ||
-        (document.documentElement.lang === 'en' ? 'Totonoe Skin Retouch demo video' : 'Totonoe Skin Retouch デモ動画');
+        (/^(en|zh)/.test(document.documentElement.lang) ? 'Totonoe Skin Retouch demo video' : 'Totonoe Skin Retouch デモ動画');
       f.allowFullscreen = true;
       f.referrerPolicy = 'strict-origin-when-cross-origin';
       a.appendChild(f);

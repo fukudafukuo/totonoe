@@ -5,12 +5,16 @@
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/en/</loc>
     <lastmod>2026-12-04</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/en/guide/</loc>
@@ -74,5 +78,27 @@
   <url>
     <loc>https://totonoe.designstudiomarimo.com/en/premiere-pro-beauty-filter/</loc>
     <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/zh-hans/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/zh-hant/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/zh-hans/premiere-pro-skin-retouch/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/premiere-pro-skin-retouch/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/premiere-pro-skin-retouch/"/>
   </url>
 </urlset>

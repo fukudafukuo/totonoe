@@ -31,7 +31,10 @@
       [/(^|\.)yahoo\.[a-z.]+$/, 'yahoo'], [/(^|\.)yandex\.[a-z.]+$/, 'yandex'], [/(^|\.)naver\.com$/, 'naver'], [/(^|\.)baidu\.com$/, 'baidu'],
       [/(^|\.)youtube\.com$|^youtu\.be$/, 'youtube'], [/^t\.co$|(^|\.)x\.com$|(^|\.)twitter\.com$/, 'x'],
       [/(^|\.)reddit\.com$/, 'reddit'], [/(^|\.)note\.com$/, 'note'], [/(^|\.)substack\.com$/, 'substack'],
-      [/(^|\.)gumroad\.com$/, 'gumroad'], [/(^|\.)booth\.pm$/, 'booth'], [/(^|\.)instagram\.com$/, 'instagram'], [/(^|\.)facebook\.com$/, 'facebook']
+      [/(^|\.)gumroad\.com$/, 'gumroad'], [/(^|\.)booth\.pm$/, 'booth'], [/(^|\.)instagram\.com$/, 'instagram'], [/(^|\.)facebook\.com$/, 'facebook'],
+      [/(^|\.)deepseek\.com$/, 'deepseek'], [/(^|\.)doubao\.com$/, 'doubao'], [/(^|\.)kimi\.com$|(^|\.)kimi\.moonshot\.cn$/, 'kimi'],
+      [/(^|\.)yuanbao\.tencent\.com$/, 'yuanbao'], [/(^|\.)tongyi\.aliyun\.com$|(^|\.)qianwen\.com$/, 'qwen'],
+      [/(^|\.)bilibili\.com$/, 'bilibili'], [/(^|\.)zhihu\.com$/, 'zhihu'], [/(^|\.)xiaohongshu\.com$/, 'xiaohongshu']
     ];
     for (var i = 0; i < map.length; i++) if (map[i][0].test(host)) return map[i][1];
     return clean(host);
