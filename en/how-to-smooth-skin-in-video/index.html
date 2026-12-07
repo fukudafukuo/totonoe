@@ -1,0 +1,381 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+Facts checked on 2026-12-07. Nothing else is stated on this page. Only the regular price of Totonoe is used; no sale prices.
+Sources are the existing English pages in site/lp/en/ plus docs/press/note_seo_pc_soft.md.
+- Phone camera beauty modes: only the logical point that an effect baked into the saved file cannot be removed afterwards (docs/press/note_seo_skin_kakou.md). No claim about any specific app or phone.
+- Premiere Pro 26.x and 27.0 steps: /en/premiere-pro-skin-retouch/ and /en/premiere-pro-27-skin-retouch/ (Adobe Help checked Nov 27, 2026; author's own run on 27.0.0 Mac).
+- After Effects: /en/after-effects-skin-retouch/. DaVinci Resolve: /en/davinci-resolve-skin-retouch/ (manual and Studio page checked Nov 14, 2026; Studio not used by the author).
+- CapCut desktop and Filmora: docs/press/note_seo_pc_soft.md header (official pages checked 2026-11-11): CapCut article on its site describes a "Retouch" sidebar with skin smoothing in the desktop version; Filmora guides describe AI retouch under Body effects. Whether these are free or which plan is needed was not found on any official page.
+- Totonoe Skin Retouch: /en/ and /en/premiere-pro-beauty-filter/ (US$65 one-time on Gumroad, Mac and Windows installers in one purchase, Premiere Pro / After Effects 2025 or later, moles over about 7 px not removed, no face detection, Windows CPU only, trial has every feature with a faint diagonal-stripe watermark). Resolve version: separate, Mac only.
+Not written: other plugins' names and prices, Studio price, iPhone or any phone footage, image quality or speed comparisons, claims that I tested products other than my own.
+-->
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve</title>
+<meta name="description" content="Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/how-to-smooth-skin-in-video/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve">
+<meta property="og:description" content="Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/how-to-smooth-skin-in-video/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve">
+<meta name="twitter:description" content="Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+  .compare-wide { min-width: 720px; font-size: 14px; }
+  .guide-fig { margin: 18px 0; }
+  .guide-fig img { border-radius: 12px; border: 1px solid var(--line); width: 100%; height: auto; }
+  .guide-body a { overflow-wrap: anywhere; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/how-to-smooth-skin-in-video/#article",
+ "headline": "How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve",
+ "description": "How to smooth skin in video you have already shot: the built-in methods in Premiere Pro, After Effects and DaVinci Resolve, what CapCut desktop and Filmora list on their official pages (checked Nov 11, 2026), where manual methods fall short, and a plugin for many cuts.",
+ "url": "https://totonoe.designstudiomarimo.com/en/how-to-smooth-skin-in-video/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/how-to-smooth-skin-in-video/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-07",
+ "dateModified": "2026-12-07",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "Can I smooth skin in a video after recording it?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes, if you edit the video on a computer. Phone camera beauty modes are applied while recording, so once the effect is baked into the file you cannot turn it off later. In an editor you add the effect to footage that has no effect on it, and you can change the strength until you export."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Premiere Pro have a skin smoothing filter?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not as a dedicated effect. The built-in way is to select the skin color and soften only that selection: Lumetri Color HSL Secondary with a negative Sharpen value in 26.x, or the HSL Mask tool in Color mode with a negative Texture value in 27.0. A skin retouch plugin does the same job with fewer steps."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Is there a free way to smooth skin in video?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Yes. Premiere Pro, After Effects and DaVinci Resolve each have a built-in method: Lumetri Color HSL Secondary or Color mode in Premiere Pro, Bilateral Blur on a duplicated layer in After Effects, and a Qualifier with Mid-tone Detail in DaVinci Resolve. They cost nothing extra, but you pick the skin again whenever the shot or the lighting changes."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I smooth skin on many clips without redoing it for each cut?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With the built-in methods you can put the effect on an adjustment layer in Premiere Pro, but the selection may need to be picked again when the lighting differs. With Totonoe Skin Retouch the skin color is estimated on every frame, so you do not pick it again for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for each shot."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Can I make eyes bigger or a face slimmer?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not with the methods on this page. Totonoe Skin Retouch does not change the shape of a face and has no face detection. It works on skin only: roughness, redness, shine and small blemishes."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#premiere">Premiere Pro</a>
+      <a href="#aftereffects">After Effects</a>
+      <a href="#resolve">DaVinci Resolve</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve</h1>
+    <p><strong>You can smooth skin in video you have already shot by adding an effect in a video editor on your computer.</strong> Phone camera beauty modes are applied while recording, so once the effect is baked into the saved file, you cannot turn it off later. In an editor, you add the effect to footage that has none, and you can change the strength until you export.</p>
+    <p>This page covers the free built-in methods in Premiere Pro, After Effects and DaVinci Resolve, where they fall short, and a plugin for projects with many cuts.</p>
+    <ul>
+      <li>I am a video editor in Japan (music videos, interviews and commercials), and I make Totonoe Skin Retouch, the plugin in the plugin section below. That section is about my own product, so read it with that in mind, and I describe its limits too.</li>
+    </ul>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Quick answer</a></li>
+        <li><a href="#premiere">Premiere Pro</a></li>
+        <li><a href="#aftereffects">After Effects</a></li>
+        <li><a href="#resolve">DaVinci Resolve</a></li>
+        <li><a href="#others">Other editors (CapCut desktop, Filmora)</a></li>
+        <li><a href="#weak">Weak points of the manual methods</a></li>
+        <li><a href="#plugin">Using a plugin: Totonoe Skin Retouch</a></li>
+        <li><a href="#natural">Keeping it natural</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Quick answer</h2>
+    <ul>
+      <li>Premiere Pro and After Effects have no dedicated skin smoothing effect, and the free version of DaVinci Resolve does not have one either (DaVinci Resolve Studio adds face effects such as Beauty). The built-in way is to select the skin and soften only that selection.</li>
+      <li>In Premiere Pro, use Lumetri Color HSL Secondary with a negative Sharpen value (26.x), or the HSL Mask tool in Color mode with a negative Texture value (27.0).</li>
+      <li>In After Effects, apply Bilateral Blur to a duplicated layer and limit it to the face with a tracked mask.</li>
+      <li>In DaVinci Resolve, use a Qualifier and a Power Window, then a small negative Mid-tone Detail.</li>
+      <li>These methods cost nothing extra, but you pick the skin again when the shot or the lighting changes. A skin retouch plugin removes much of that work. Totonoe Skin Retouch, which I make, is US$65 as a one-time purchase and has a free trial with a watermark.</li>
+    </ul>
+    <figure class="guide-fig">
+      <img src="../../assets/ba-man2.webp" width="1580" height="585" alt="Before and after on the face of a man wearing glasses, with skin smoothed while the glasses frame and eyes stay sharp" loading="lazy" decoding="async">
+      <figcaption class="cap">Before (left) and after (right) with Totonoe Skin Retouch.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="premiere">
+  <div class="wrap guide-body">
+    <h2>Premiere Pro</h2>
+    <p>Premiere Pro has no effect made for skin smoothing. The steps depend on the version.</p>
+    <h3>Premiere Pro 26.x</h3>
+    <ol>
+      <li>Apply Lumetri Color to the clip and open HSL Secondary.</li>
+      <li>In Key, click the Set color eyedropper on a mid-tone area of the cheek. Add brighter skin such as the forehead with the + eyedropper, and remove clothing or background with the &minus; eyedropper.</li>
+      <li>In Refine, raise Denoise and Blur a little to blend the edge of the selection.</li>
+      <li>Set Sharpen under Correction to a negative value. Start around -30 to -50 and compare with the original.</li>
+    </ol>
+    <p>The full steps with a video are in <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>.</p>
+    <h3>Premiere Pro 27.0</h3>
+    <p>Premiere Pro 27.0 (November 2026) retired the Lumetri Color panel. The Lumetri Color effect is still available in Video Effects under Color Correction, so the 26.x steps above still work if you apply the effect and edit HSL Secondary in Effect Controls. The built-in route in 27.0 is Color mode:</p>
+    <ol>
+      <li>Open the Color tab next to Edit.</li>
+      <li>Choose the HSL Mask Tool from the mask tool in the toolbar and click a mid-tone area of the cheek in the Program Monitor.</li>
+      <li>Attach the mask to a second Adjust operation (Add Clip Adjustment) and lower Texture under Detail to a negative value.</li>
+    </ol>
+    <p>The steps, screenshots and what happens to older projects are in <a href="../premiere-pro-27-skin-retouch/">How to Smooth Skin in Premiere Pro 27</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="aftereffects">
+  <div class="wrap guide-body">
+    <h2>After Effects</h2>
+    <p>Use Bilateral Blur instead of Gaussian Blur. Gaussian Blur softens outlines and skin equally, while Bilateral Blur blurs high-contrast areas less, so edges such as the eyes are preserved.</p>
+    <ol>
+      <li>Duplicate the layer. The top copy is the retouch layer.</li>
+      <li>Draw a mask around the face on the top layer, subtract masks around the eyes and mouth, and track the face mask with Animation &gt; Track Mask. Raise the feather until the border disappears.</li>
+      <li>Apply Effect &gt; Blur &amp; Sharpen &gt; Bilateral Blur to the top layer and adjust Radius and Threshold.</li>
+      <li>Lower the opacity of the top layer so the texture of the layer below shows through. Try 50 to 70% first.</li>
+    </ol>
+    <p>The details and the values I used are in <a href="../after-effects-skin-retouch/">How to Retouch Skin in After Effects</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="resolve">
+  <div class="wrap guide-body">
+    <h2>DaVinci Resolve</h2>
+    <ol>
+      <li>On the Color page, add a node for the skin adjustment so you can switch it off to compare.</li>
+      <li>Sample the skin with the Qualifier and adjust the Hue, Saturation and Luminance ranges. Turn on Highlight to check what is selected.</li>
+      <li>If other areas are still selected, draw a Power Window around the face. Track the window if the person or the camera moves.</li>
+      <li>Soften the skin with a small negative Mid-tone Detail, or with a small amount of the Blur palette.</li>
+    </ol>
+    <p>These steps use features that the DaVinci Resolve 21 Reference Manual does not mark as Studio-only. Features can differ between versions, so check each tool in your own copy. DaVinci Resolve Studio adds face tools such as Face Refinement and Beauty, which detect faces and build skin masks automatically. I have not used Studio, so what I wrote about it comes from the official manual and site, checked on November 14, 2026. More in <a href="../davinci-resolve-skin-retouch/">How to Smooth Skin in DaVinci Resolve</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="others">
+  <div class="wrap guide-body">
+    <h2>Other editors: CapCut desktop and Filmora</h2>
+    <p>I have not tested these editors. On November 11, 2026, I read their official pages. An article on CapCut&rsquo;s site describes the desktop version as having a Retouch item in the sidebar with skin smoothing. Filmora&rsquo;s guides describe an AI retouch feature under Body effects, with skin texture, tone and smoothing controls. I could not confirm on those pages whether these features are free or which plan they need, so check the current pricing and availability on each site.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="weak">
+  <div class="wrap guide-body">
+    <h2>Weak points of the manual methods</h2>
+    <ul>
+      <li><strong>Picking the skin again.</strong> You pick the skin color again whenever the shot or the lighting changes, and the selection can fluctuate when the subject moves. On a project with many cuts, this takes time. In After Effects, each cut also needs its own duplicate layer, masks and tracking.</li>
+      <li><strong>Backgrounds near skin color.</strong> Backgrounds, clothing and hair with a color close to skin can be selected too, and they are blurred as well.</li>
+      <li><strong>Uniform blur.</strong> A negative Sharpen blurs the whole selection evenly. At a strong setting, the outlines of the eyes and lips also become soft, and the skin can look flat and painted.</li>
+    </ul>
+    <p>For one short interview, the built-in methods are enough. These points become a burden on projects with many cuts, or when one person stays in a close-up for a long time.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="plugin">
+  <div class="wrap guide-body">
+    <h2>Using a plugin: Totonoe Skin Retouch</h2>
+    <p>I made this plugin for my own projects, so read this section with that in mind. It is US$65 as a one-time purchase on Gumroad, and one purchase includes the Mac and Windows installers. It works in Premiere Pro and After Effects 2025 or later. It finds skin by color on every frame, smooths roughness and redness while keeping edges and texture, and has De-Shine, Blemish, Redness and Paleness controls.</p>
+    <h3>Three steps</h3>
+    <ol>
+      <li>Apply the effect Skin Retouch to a clip. Skin is detected the moment you apply it.</li>
+      <li>Choose a Preset: Natural, Standard or Strong.</li>
+      <li>Adjust the overall strength with Amount. Turn on Show Mask to see the detected area.</li>
+    </ol>
+    <figure class="guide-fig">
+      <img src="../../assets/premiere-ui-en.webp" width="1600" height="598" alt="The Skin Retouch effect in the Premiere Pro Effect Controls panel, showing Preset, Auto Detect, Temporal Stability and Amount" loading="lazy" decoding="async">
+      <figcaption class="cap">The Skin Retouch effect in Premiere Pro&rsquo;s Effect Controls panel.</figcaption>
+    </figure>
+    <figure class="guide-fig">
+      <img src="../../assets/presets-en.webp" width="1600" height="900" alt="Totonoe Skin Retouch presets: original, Natural, Standard and Strong, with a cheek close-up in the bottom row" loading="lazy" decoding="async">
+      <figcaption class="cap">From left: original, Natural, Standard, Strong. The bottom row is a cheek close-up.</figcaption>
+    </figure>
+    <p>The free trial has every feature of the full version and adds a faint diagonal-stripe watermark to the video, so you can test it on your own footage.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <h3>What it cannot do</h3>
+    <ul>
+      <li>It does not change the shape of a face. There is no eye enlarging or jaw slimming.</li>
+      <li>It finds skin by color. It has no face detection and cannot set a different range for each person, so everyone in the shot with a similar skin tone is smoothed. To retouch one person, turn Auto Detect off and pick that person with the eyedropper, or combine the plugin with a mask in your editor.</li>
+      <li>A background close to skin color can be picked up. Turn on Show Mask and narrow Hue Range.</li>
+      <li>Moles larger than about 7 px across are not removed. This is by design, to protect eyebrows and eyelashes.</li>
+      <li>The Windows version uses the CPU only and is slower than the Mac version.</li>
+    </ul>
+    <p>There is a separate version for DaVinci Resolve. It is a different product and it is Mac only; see the <a href="../resolve/">DaVinci Resolve version</a>. Every parameter of the Premiere Pro and After Effects version is in the <a href="../guide/">user guide</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="natural">
+  <div class="wrap guide-body">
+    <h2>Keeping it natural</h2>
+    <figure class="guide-fig">
+      <img src="../../assets/ba-eye.webp" width="1580" height="585" alt="Before and after of the eye area with Totonoe Skin Retouch: fine lines are reduced while the eyelashes and eyebrows stay sharp" loading="lazy" decoding="async">
+      <figcaption class="cap">Before (left) and after (right) around the eyes. Lashes and brows keep their outlines.</figcaption>
+    </figure>
+    <ul>
+      <li>Do not remove all of the pores and skin texture. Skin looks more natural when some texture remains.</li>
+      <li>Check at 100% zoom. At a reduced zoom it is hard to notice when you have gone too far.</li>
+      <li>Compare with the footage before correction. As your eyes get used to the result, you tend to apply more and more.</li>
+      <li>For log footage, apply the color conversion to Rec.709 first, then retouch the skin. Skin color is not captured correctly in log, so the selection does not work well.</li>
+      <li>Do the final check on the exported video.</li>
+    </ul>
+    <p>If the result looks flat, see <a href="../keep-skin-texture-premiere-pro/">Skin Retouch Texture in Premiere Pro: Fix the Plastic Look</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>Can I smooth skin in a video after recording it?</summary>
+        <div class="ans"><p>Yes, if you edit the video on a computer. Phone camera beauty modes are applied while recording, so once the effect is baked into the file you cannot turn it off later. In an editor you add the effect to footage that has no effect on it, and you can change the strength until you export.</p></div>
+      </details>
+      <details>
+        <summary>Does Premiere Pro have a skin smoothing filter?</summary>
+        <div class="ans"><p>Not as a dedicated effect. The built-in way is to select the skin color and soften only that selection: Lumetri Color HSL Secondary with a negative Sharpen value in 26.x, or the HSL Mask tool in Color mode with a negative Texture value in 27.0. A skin retouch plugin does the same job with fewer steps.</p></div>
+      </details>
+      <details>
+        <summary>Is there a free way to smooth skin in video?</summary>
+        <div class="ans"><p>Yes. Premiere Pro, After Effects and DaVinci Resolve each have a built-in method: Lumetri Color HSL Secondary or Color mode in Premiere Pro, Bilateral Blur on a duplicated layer in After Effects, and a Qualifier with Mid-tone Detail in DaVinci Resolve. They cost nothing extra, but you pick the skin again whenever the shot or the lighting changes.</p></div>
+      </details>
+      <details>
+        <summary>Can I smooth skin on many clips without redoing it for each cut?</summary>
+        <div class="ans"><p>With the built-in methods you can put the effect on an adjustment layer in Premiere Pro, but the selection may need to be picked again when the lighting differs. With Totonoe Skin Retouch the skin color is estimated on every frame, so you do not pick it again for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for each shot.</p></div>
+      </details>
+      <details>
+        <summary>Can I make eyes bigger or a face slimmer?</summary>
+        <div class="ans"><p>Not with the methods on this page. Totonoe Skin Retouch does not change the shape of a face and has no face detection. It works on skin only: roughness, redness, shine and small blemishes.</p></div>
+      </details>
+    </div>
+    <p style="margin-top:22px">More: <a href="../premiere-pro-beauty-filter/">Premiere Pro beauty filter</a>, <a href="../premiere-pro-skin-smoothing-plugins/">plugin comparison for Premiere Pro</a>, <a href="../after-effects-skin-smoothing-plugins/">plugin comparison for After Effects</a>, <a href="../davinci-resolve-skin-smoothing-plugins/">plugin comparison for DaVinci Resolve</a>, <a href="../">Totonoe Skin Retouch product page</a>.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="../resolve/">DaVinci Resolve version</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro, After Effects and DaVinci Resolve.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. DaVinci Resolve is a trademark of Blackmagic Design Pty. Ltd. Other product names are trademarks of their owners. This plugin is not provided or endorsed by any of these companies.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
