@@ -80,3 +80,30 @@
 - [完整版（Gumroad，US$65，一次性买断，支持 Mac 和 Windows，不需要 Gumroad 账号）](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
 - [免费试用版（Gumroad，支持 Mac 和 Windows）](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): 具备完整版的所有功能，视频上会有淡淡的斜条纹水印。输入电子邮件地址即可下载，无需付费
 - 支持: 在 Gumroad 购买的用户请回复收据邮件，在 BOOTH 购买的用户请通过 BOOTH 发送消息。可以用英语或日语联系
+
+## Deutsch
+
+> Totonoe Skin Retouch ist ein Hautretusche-Plugin für Adobe Premiere Pro und After Effects (2025 oder neuer). Es erkennt die Hautfarbe automatisch und gleicht Hautunebenheiten, Rötungen und Glanz aus, während Kanten und Textur erhalten bleiben. Einmalkauf (US$65), kostenlose Testversion, macOS 13 oder neuer und Windows 10/11 (64 Bit, nur CPU). Die DaVinci-Resolve-Version ist ein eigenes Produkt, nur für den Mac.
+
+- [Produktseite auf Deutsch](https://totonoe.designstudiomarimo.com/de/): Überblick, Vorher-nachher-Vergleich, Systemanforderungen, Preis (Einmalkauf, US$65), häufige Fragen
+- [Vollversion (Gumroad, US$65, Einmalkauf, Mac und Windows, kein Gumroad-Konto nötig)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Kostenlose Testversion (Gumroad, Mac und Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): Alle Funktionen der Vollversion, mit einem blassen Wasserzeichen aus diagonalen Streifen auf dem Video
+- Support: Wer bei Gumroad gekauft hat, antwortet auf die Kaufbestätigung per E-Mail, wer bei BOOTH gekauft hat, schreibt über BOOTH. Auf Englisch oder Japanisch
+
+## Español
+
+> Totonoe Skin Retouch es un plugin de retoque de piel para Adobe Premiere Pro y After Effects (2025 o posterior). Detecta el color de la piel automáticamente y uniformiza la aspereza, el enrojecimiento y el brillo, conservando los bordes y la textura. Pago único (US$65), versión de prueba gratuita, macOS 13 o posterior y Windows 10/11 (64 bits, solo CPU). La versión para DaVinci Resolve es un producto aparte, solo para Mac.
+
+- [Página del producto en español](https://totonoe.designstudiomarimo.com/es/): resumen, comparación antes y después, requisitos del sistema, precio (pago único, US$65), preguntas frecuentes
+- [Versión completa (Gumroad, US$65, pago único, Mac y Windows, sin necesidad de cuenta de Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Versión de prueba gratuita (Gumroad, Mac y Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): todas las funciones de la versión completa, con una marca de agua de franjas diagonales tenues sobre el vídeo
+- Soporte: quien compró en Gumroad responde al correo del recibo; quien compró en BOOTH envía un mensaje a través de BOOTH. En inglés o en japonés
+
+## Português (Brasil)
+
+> O Totonoe Skin Retouch é um plugin de retoque de pele para Adobe Premiere Pro e After Effects (2025 ou posterior). Ele detecta a cor da pele automaticamente e uniformiza aspereza, vermelhidão e brilho, mantendo as bordas e a textura. Compra única (US$65), versão de teste gratuita, macOS 13 ou posterior e Windows 10/11 (64 bits, somente CPU). A versão para DaVinci Resolve é um produto separado, só para Mac.
+
+- [Página do produto em português](https://totonoe.designstudiomarimo.com/pt-br/): visão geral, comparação antes e depois, requisitos do sistema, preço (compra única, US$65), perguntas frequentes
+- [Versão completa (Gumroad, US$65, compra única, Mac e Windows, sem necessidade de conta do Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Versão de teste gratuita (Gumroad, Mac e Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): todos os recursos da versão completa, com uma marca-d'água de listras diagonais discretas sobre o vídeo
+- Suporte: quem comprou no Gumroad responde ao e-mail do recibo; quem comprou na BOOTH envia uma mensagem pela BOOTH. Em inglês ou japonês

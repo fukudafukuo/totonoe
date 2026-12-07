@@ -96,6 +96,9 @@ var PERIODS = [
         ? 'Before on the left, After on the right. The divider is ' + p + '% from the left'
         : lang === 'zh-Hans' ? '左侧是 Before，右侧是 After。分界线在距左侧 ' + p + '% 的位置'
         : lang === 'zh-Hant' ? '左側是 Before，右側是 After。分界線在距左側 ' + p + '% 的位置'
+        : lang === 'de' ? 'Links Before, rechts After. Die Trennlinie liegt ' + p + ' % vom linken Rand entfernt'
+        : lang === 'es' ? 'Before a la izquierda, After a la derecha. El divisor está al ' + p + ' % desde la izquierda'
+        : lang === 'pt-BR' ? 'Before à esquerda, After à direita. O divisor está a ' + p + '% da esquerda'
         : '左側がBefore、右側がAfter。境界は左から' + p + '%の位置');
     }
     function fromEvent(e) {
@@ -188,7 +191,7 @@ var PERIODS = [
         f.allow = 'autoplay; fullscreen; picture-in-picture';
       }
       f.title = a.getAttribute('data-title') ||
-        (/^(en|zh)/.test(document.documentElement.lang) ? 'Totonoe Skin Retouch demo video' : 'Totonoe Skin Retouch デモ動画');
+        (/^(en|zh|de|es|pt)/.test(document.documentElement.lang) ? 'Totonoe Skin Retouch demo video' : 'Totonoe Skin Retouch デモ動画');
       f.allowFullscreen = true;
       f.referrerPolicy = 'strict-origin-when-cross-origin';
       a.appendChild(f);

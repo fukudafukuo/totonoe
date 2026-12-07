@@ -7,6 +7,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/en/</loc>
@@ -15,6 +18,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/en/guide/</loc>
@@ -90,6 +96,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/zh-hant/</loc>
@@ -98,6 +107,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/de/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/es/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
+  </url>
+  <url>
+    <loc>https://totonoe.designstudiomarimo.com/pt-br/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://totonoe.designstudiomarimo.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://totonoe.designstudiomarimo.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://totonoe.designstudiomarimo.com/zh-hans/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://totonoe.designstudiomarimo.com/zh-hant/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://totonoe.designstudiomarimo.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://totonoe.designstudiomarimo.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://totonoe.designstudiomarimo.com/pt-br/"/>
   </url>
   <url>
     <loc>https://totonoe.designstudiomarimo.com/zh-hans/premiere-pro-skin-retouch/</loc>
