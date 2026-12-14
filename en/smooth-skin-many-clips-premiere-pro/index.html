@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+Sources (checked 2026-12-14):
+- Source clip effects: https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-effects/apply-effects-to-source-clips.html (last updated Aug 18, 2026): Project panel > select the source clip > Effect Controls > Source tab > drag the effect; every sequence clip from that source inherits it.
+- Copy and paste: https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-effects/copy-and-paste-clip-effects.html (last updated Jan 7, 2026): Edit > Copy, Edit > Paste Attributes; existing effects are retained and new effects are added.
+- Adjustment layers and mask tracking: see /en/track-mask-face-premiere-pro/ and /en/premiere-pro-beauty-filter/ (own pages).
+- Totonoe facts: docs/USER_GUIDE_en.md (Auto Detect, Temporal Stability, Amount, Skin Color, Show Mask). Skin Retouch as a Source clip effect has not been confirmed, and the page says so.
+-->
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>How to Smooth Skin Across Many Clips in Premiere Pro</title>
+<meta name="description" content="Smooth skin on many clips in Premiere Pro: Source clip effects, Paste Attributes or an adjustment layer, and how to avoid picking the skin again per cut.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/smooth-skin-many-clips-premiere-pro/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="How to Smooth Skin Across Many Clips in Premiere Pro">
+<meta property="og:description" content="Source clip effects, Paste Attributes or an adjustment layer, and how to avoid picking the skin again for each cut.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/smooth-skin-many-clips-premiere-pro/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Smooth Skin Across Many Clips in Premiere Pro">
+<meta name="twitter:description" content="Source clip effects, Paste Attributes or an adjustment layer, and how to avoid picking the skin again for each cut.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+  .guide-fig { margin: 18px 0 0; max-width: 860px; }
+  .guide-fig img { border-radius: var(--radius); border: 1px solid var(--line); width: 100%; height: auto; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/smooth-skin-many-clips-premiere-pro/#article",
+ "headline": "How to Smooth Skin Across Many Clips in Premiere Pro (Interviews and Jump Cuts)",
+ "description": "Smooth skin on many clips in Premiere Pro: Source clip effects, Paste Attributes or an adjustment layer, and how to avoid picking the skin again per cut.",
+ "url": "https://totonoe.designstudiomarimo.com/en/smooth-skin-many-clips-premiere-pro/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/smooth-skin-many-clips-premiere-pro/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-14",
+ "dateModified": "2026-12-14",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I smooth skin on many clips at once in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Set up the effect on one clip, choose Edit > Copy, select the other clips and choose Edit > Paste Attributes. If all the cuts come from the same recording, apply the effect to the Source clip instead, and every cut made from it inherits the effect. If the cuts sit next to each other in the same lighting, one adjustment layer above them also works."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What is the fastest way to retouch skin in an interview with jump cuts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "When the interview was cut from one or two long recordings, put the effect on the Source clip. Cuts you have already made inherit it too, and a two-camera interview needs one setup per camera file."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I have to pick the skin color again for every cut?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "With Lumetri Color HSL Secondary, you pick it again when the lighting or exposure changes, because the selection is a fixed color range. Totonoe Skin Retouch estimates the skin color on every frame, so you do not pick it for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for those shots."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I use an adjustment layer for skin smoothing?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Only where the same person fills the section in the same light. An adjustment layer affects everything on the tracks below it, so end it before B-roll, graphics or a wide shot with a warm background. Mask tracking is not available on adjustment layers, so a tracked face mask has to go on the clip."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should skin smoothing go before or after color correction?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "After it. Convert log footage to Rec.709, match exposure and white balance between the shots, and then smooth the skin. If you change the color afterwards, a color-based skin selection can move and you have to check it again."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#which">Which method</a>
+      <a href="#paste">Paste Attributes</a>
+      <a href="#plugin">With a plugin</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=website&amp;utm_medium=article&amp;utm_campaign=many_clips_en" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>How to Smooth Skin Across Many Clips in Premiere Pro (Interviews and Jump Cuts)</h1>
+    <p>Set the effect up on one clip, then copy it to the rest with <strong>Edit &gt; Paste Attributes</strong>. If every cut comes from the same recording, apply the effect to the <strong>Source clip</strong> and all the cuts inherit it. If the cuts sit side by side in the same light, use one <strong>adjustment layer</strong>.</p>
+    <p>The copying is quick. What takes time is picking the skin again when the light or the camera angle changes, so this page covers that too. I edit interviews, music videos and commercials in Japan, and I make Totonoe Skin Retouch, the plugin in <a href="#plugin">section 5</a>.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#which">Which method to use</a></li>
+        <li><a href="#source">Source clip effect</a></li>
+        <li><a href="#paste">Paste Attributes</a></li>
+        <li><a href="#adjustment">Adjustment layer</a></li>
+        <li><a href="#plugin">With a skin retouch plugin</a></li>
+        <li><a href="#order">Order of work and final check</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="which">
+  <div class="wrap guide-body">
+    <h2>1. Which method to use</h2>
+    <div class="table-wrap">
+      <table class="compare">
+        <thead><tr><th scope="col">Your edit</th><th scope="col">Method</th><th scope="col">Watch out for</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Many jump cuts from one or two long recordings</th><td>Source clip effect</td><td>It changes every use of that recording, in other sequences too</td></tr>
+          <tr><th scope="row">Cuts from different files, spread over the timeline</th><td>Paste Attributes</td><td>A later change has to be pasted again</td></tr>
+          <tr><th scope="row">Neighboring cuts of the same person in the same light</th><td>Adjustment layer</td><td>It also affects B-roll and graphics on the tracks below</td></tr>
+          <tr><th scope="row">Light or angle changes from cut to cut</th><td>Paste Attributes, then check the skin selection on each shot</td><td>A fixed color range can miss the skin or pick up the background</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="cap">The methods work with the built-in Lumetri Color effect. To set up the skin selection itself, see <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>, or <a href="../premiere-pro-27-skin-retouch/">the steps for Premiere Pro 27</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="source">
+  <div class="wrap guide-body">
+    <h2>2. Source clip effect: one setup for a whole recording</h2>
+    <ol>
+      <li>In the Project panel, select the source clip of the interview.</li>
+      <li>Open <strong>Window &gt; Effect Controls</strong> and make sure the <strong>Source</strong> tab is active.</li>
+      <li>Find the effect in the Effects panel and drag it onto the source clip.</li>
+      <li>Adjust it in the Source view of Effect Controls.</li>
+    </ol>
+    <p>Adobe says every sequence clip created from that source inherits the change. A two-camera interview therefore needs two setups, one per camera file. B-roll from other files is not touched.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="paste">
+  <div class="wrap guide-body">
+    <h2>3. Paste Attributes: copy one clip's setup to others</h2>
+    <ol>
+      <li>Finish one typical close-up first.</li>
+      <li>Select that clip in the timeline and choose <strong>Edit &gt; Copy</strong>.</li>
+      <li>Select the other clips of the same person and choose <strong>Edit &gt; Paste Attributes</strong>.</li>
+      <li>In the dialog, keep only the skin effect checked. Leave Motion and Opacity unchecked if those clips have their own framing.</li>
+    </ol>
+    <p>Existing effects on the target clips stay, and the pasted effect is added to them. If a clip already has an older copy of the skin effect, delete it first so that the smoothing is not applied twice.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="adjustment">
+  <div class="wrap guide-body">
+    <h2>4. Adjustment layer: one effect above neighboring cuts</h2>
+    <ol>
+      <li>Choose <strong>File &gt; New &gt; Adjustment Layer</strong> and place it on the track above the interview.</li>
+      <li>Trim it so that it covers only the shots where the face is on screen.</li>
+      <li>Put the skin effect on the adjustment layer.</li>
+    </ol>
+    <p>Mask tracking is not available on adjustment layers. If you need a mask that follows one face, put the effect and the mask on the clip: <a href="../track-mask-face-premiere-pro/">How to track a mask on a face in Premiere Pro</a>.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="plugin">
+  <div class="wrap guide-body">
+    <h2>5. With a skin retouch plugin</h2>
+    <p>The methods above copy a fixed setting. With Lumetri Color, that setting includes a color range for the skin, so you pick the skin again when the light changes. Plugins that build the skin mask themselves remove most of that step. <a href="../premiere-pro-skin-smoothing-plugins/">This comparison</a> lists the options and their prices.</p>
+    <p>Totonoe Skin Retouch is the one I make (US$65, one-time, Mac and Windows). For an interview with many cuts:</p>
+    <ol>
+      <li>Apply <strong>Skin Retouch</strong> to one close-up and keep the <strong>Standard</strong> preset, or choose <strong>Natural</strong> for a lighter result.</li>
+      <li>Set the strength with <strong>Amount</strong>.</li>
+      <li>Copy it to the other cuts with Paste Attributes. <strong>Auto Detect</strong> estimates the skin color on every frame, so you do not pick it again for each cut.</li>
+      <li>Turn on <strong>Show Mask</strong> for one shot per angle and confirm that the white area is skin. Turn it off before you export.</li>
+      <li>If the light differs a lot on some shots, turn Auto Detect off there and pick <strong>Skin Color</strong> by hand.</li>
+    </ol>
+    <p>It finds skin by color and has no face detection, so two people with similar skin tones are treated together. On Windows it uses the CPU only and is slower than on a Mac. I have not confirmed it as a Source clip effect, so copy it between clips instead.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=website&amp;utm_medium=article&amp;utm_campaign=many_clips_en" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="../">See the product page</a>
+    </div>
+    <p class="cap">The trial has every feature and adds a faint diagonal-stripe watermark to the video.</p>
+  </div>
+</section>
+
+<section class="guide-sec alt" id="order">
+  <div class="wrap guide-body">
+    <h2>6. Order of work and final check</h2>
+    <ol>
+      <li>Convert log footage to Rec.709.</li>
+      <li>Set exposure and white balance, and match the shots to each other.</li>
+      <li>Smooth the skin on one close-up, then copy it.</li>
+      <li>Play the cuts in a row. Look for a jump in skin color or softness at each edit.</li>
+      <li>Check wide shots separately. The same value can look different when the face is small.</li>
+      <li>Check the export at 100% size, on a close-up and on a shot with movement.</li>
+    </ol>
+    <p>If the smoothing changes while the person moves, see <a href="../skin-retouch-flicker/">how to check flickering skin retouch</a>. If the skin looks flat, see <a href="../keep-skin-texture-premiere-pro/">how to keep skin texture</a>.</p>
+    <p>Adobe's steps: <a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-effects/apply-effects-to-source-clips.html" rel="noopener">Apply effects to Source clips</a> and <a href="https://helpx.adobe.com/premiere/desktop/add-video-effects/apply-video-effects/copy-and-paste-clip-effects.html" rel="noopener">Copy and paste clip effects</a>, checked on December 14, 2026.</p>
+  </div>
+</section>
+
+<section class="guide-sec" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <div class="faq">
+      <details>
+        <summary>How do I smooth skin on many clips at once in Premiere Pro?</summary>
+        <div class="ans"><p>Set up the effect on one clip, choose Edit > Copy, select the other clips and choose Edit > Paste Attributes. If all the cuts come from the same recording, apply the effect to the Source clip instead, and every cut made from it inherits the effect. If the cuts sit next to each other in the same lighting, one adjustment layer above them also works.</p></div>
+      </details>
+      <details>
+        <summary>What is the fastest way to retouch skin in an interview with jump cuts?</summary>
+        <div class="ans"><p>When the interview was cut from one or two long recordings, put the effect on the Source clip. Cuts you have already made inherit it too, and a two-camera interview needs one setup per camera file.</p></div>
+      </details>
+      <details>
+        <summary>Do I have to pick the skin color again for every cut?</summary>
+        <div class="ans"><p>With Lumetri Color HSL Secondary, you pick it again when the lighting or exposure changes, because the selection is a fixed color range. Totonoe Skin Retouch estimates the skin color on every frame, so you do not pick it for each cut. If the lighting differs a lot between shots, turn Auto Detect off and pick the skin color for those shots.</p></div>
+      </details>
+      <details>
+        <summary>Should I use an adjustment layer for skin smoothing?</summary>
+        <div class="ans"><p>Only where the same person fills the section in the same light. An adjustment layer affects everything on the tracks below it, so end it before B-roll, graphics or a wide shot with a warm background. Mask tracking is not available on adjustment layers, so a tracked face mask has to go on the clip.</p></div>
+      </details>
+      <details>
+        <summary>Should skin smoothing go before or after color correction?</summary>
+        <div class="ans"><p>After it. Convert log footage to Rec.709, match exposure and white balance between the shots, and then smooth the skin. If you change the color afterwards, a color-based skin selection can move and you have to check it again.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
