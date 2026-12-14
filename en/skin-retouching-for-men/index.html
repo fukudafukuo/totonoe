@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<!-- Adobe UI names: English labels below follow the English wording used on the existing pages of this site and Adobe's English help where noted.
+  Confirmed on an English Adobe page (2026-11-09): HSL Secondary (Key, Set color, Color/Gray, Refine: Denoise and Blur, Correction)
+    https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/correct-color-using-hsl-secondary-controls.html
+  Translated from the Japanese UI used in the source article (not re-checked on an English page): Ellipse Mask tool / Object Mask tool in the Tools panel, tracker button wording,
+    mask feather and expansion, Exposure and Shadows in Basic Correction, the Object Mask quality mode names and the mask data folder name; in After Effects: Track Mask, Tracker panel Method names, Composite Options > Mask Reference
+  Source article (Japanese): docs/press/note_seo_men.md
+-->
+<title>Skin Retouching for Men in Video: Keep Beard and Pores</title>
+<meta name="description" content="Retouch a man's skin in Premiere Pro or After Effects without a made-up look: keep beard and pores with the Natural preset, Texture and Amount.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/skin-retouching-for-men/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="Skin Retouching for Men in Video: Keep Beard and Pores">
+<meta property="og:description" content="Keep the beard and pores in a man's skin retouch: start from Natural, raise Texture, lower Amount, and check at 100% zoom.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/skin-retouching-for-men/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Skin Retouching for Men in Video: Keep Beard and Pores">
+<meta name="twitter:description" content="Start light, keep texture, check at 100% zoom.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/skin-retouching-for-men/#article",
+ "headline": "Skin Retouching for Men in Video: Keep Beard and Pores (Premiere Pro, After Effects)",
+ "description": "How to retouch a man's skin in video without a made-up look, in Premiere Pro and After Effects: a built-in HSL Secondary method, and a plugin workflow with the Natural preset, Texture and Amount.",
+ "url": "https://totonoe.designstudiomarimo.com/en/skin-retouching-for-men/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/skin-retouching-for-men/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I retouch a man's skin without it looking made up?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Keep fine texture such as pores and beard. Start with a light setting, raise Texture to bring back detail after smoothing, and check at 100% zoom on a close-up with the footage before correction."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Which Totonoe preset should I start with for a man's face?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Start with Natural (Smoothing 25, Texture 60). Standard (Smoothing 50, Texture 40) and Strong (Smoothing 80, Texture 30) smooth more and can hide beard and pores more."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "The retouch looks too strong. What should I lower first?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Lower Amount. It scales Smoothing, De-Shine, Blemish, Redness and Paleness together without changing their balance. Texture is not scaled by Amount."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does the plugin protect the beard?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Outlines, hair, eyebrows and lashes are protected. Beard is not covered specifically; in one test on one photo, a lighter preset and a higher Texture kept short stubble visible, but the result depends on the footage, so check it with the free trial."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Short answer</a>
+      <a href="#why">What to watch</a>
+      <a href="#builtin">Built-in</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#tips">Tips</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>Skin Retouching for Men in Video: Keep Beard and Pores (Premiere Pro, After Effects)</h1>
+    <p>If you retouch skin heavily in footage of a man, in an interview or an advertisement, it can look as if he is wearing makeup. On a man's face, a beard and the texture of pores usually look more natural when they stay. This article shows how to keep them: first with the built-in method in Premiere Pro, then with settings for a lighter retouch in a plugin.</p>
+    <p>I am a video editor in Japan (music videos, interviews and commercials) and the developer of Totonoe Skin Retouch, the plugin in the last part of this article.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Short answer</a></li>
+        <li><a href="#why">What to watch for with men</a></li>
+        <li><a href="#builtin">The built-in method in Premiere Pro</a></li>
+        <li><a href="#plugin">A lighter retouch with a plugin</a></li>
+        <li><a href="#tips">Tips for a natural look</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Short answer</h2>
+    <ul>
+      <li>Start with the <strong>Natural</strong> preset, which is the lightest of the three presets. With the Standard and Strong presets, beard and pores are easier to lose.</li>
+      <li>Raise <strong>Texture</strong> to bring beard and pores back after smoothing.</li>
+      <li>To lower the whole effect, lower <strong>Amount</strong>. It reduces the strength of the retouch without changing the balance of the sliders.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="why">
+  <div class="wrap guide-body">
+    <h2>What to watch for with men</h2>
+    <p>When the retouch is strong, fine texture such as shaving stubble and pores disappears and only the skin color becomes uniform. The face then looks made up.</p>
+    <p>Beard is fine detail of the same kind as pores, so the same approach works for both: smooth less, and put texture back. In one test on a single photo, using the plugin's processing, the Natural preset left short stubble visible. Standard hid most of it, and Strong made the chin area one smooth surface. Raising Texture on Standard from 40 to 80 brought the short stubble and pores back in that test, so raising Texture can bring back beard and pore detail. This is the result for one photo; it changes with the thickness of the beard and the footage, so check with your own footage.</p>
+  </div>
+</section>
+<section class="guide-sec" id="builtin">
+  <div class="wrap guide-body">
+    <h2>The built-in method in Premiere Pro</h2>
+    <p>If you already smooth skin by selecting the skin color with <strong>HSL Secondary</strong> in Lumetri Color and setting <strong>Sharpen</strong> to a negative value, keep the texture like this. The selection steps are in <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>.</p>
+    <ol>
+      <li>Under <strong>Correction</strong>, make the negative <strong>Sharpen</strong> value smaller. If it was -50, try -30.</li>
+      <li>Under <strong>Refine</strong>, lower <strong>Blur</strong>.</li>
+      <li>View at 100% zoom, on a close-up of the face, and compare with the footage before correction.</li>
+    </ol>
+    <p>A negative Sharpen blurs the whole selection evenly, so the amount of blur and the loss of texture move together. Hair and beard inside the selection are blurred too. If the selection reaches the beard, the beard is softened together with the skin. For why smoothing makes skin flat, see <a href="../keep-skin-texture-premiere-pro/">Skin Retouch Texture in Premiere Pro</a>.</p>
+  </div>
+</section>
+<section class="guide-sec alt" id="plugin">
+  <div class="wrap guide-body">
+    <h2>A lighter retouch with Totonoe Skin Retouch</h2>
+    <p><strong>Totonoe Skin Retouch</strong> is a skin retouch plugin for Premiere Pro and After Effects. It has one slider for smoothing (<strong>Smoothing</strong>) and a separate slider for restoring fine detail afterwards (<strong>Texture</strong>), and it protects outlines, hair, eyebrows and lashes while it works.</p>
+    <ol>
+      <li>Apply the effect <strong>Skin Retouch</strong> to the clip. Skin is detected automatically.</li>
+      <li>Choose the <strong>Natural</strong> preset.</li>
+      <li>If texture is still missing, raise <strong>Texture</strong>. If the retouch is too strong, lower <strong>Amount</strong>.</li>
+    </ol>
+    <h3>Preset values</h3>
+    <ul>
+      <li>Natural: Smoothing 25, Texture 60</li>
+      <li>Standard (default): Smoothing 50, Texture 40</li>
+      <li>Strong: Smoothing 80, Texture 30 (it also sets De-Shine 25, Blemish 25 and Redness 8)</li>
+    </ul>
+    <h3>Texture brings back fine detail</h3>
+    <p>Texture restores fine detail such as pores and natural grain after smoothing. If you want to use Standard but the beard disappears too much, raise Texture. Raise it as much as you raise Smoothing.</p>
+    <h3>Amount lowers the whole effect</h3>
+    <p>Amount scales Smoothing, De-Shine, Blemish, Redness and Paleness together. Texture is not scaled by it. At 100 the settings apply as they are, and at 0 the video is the same as the original. If the retouch feels too strong, lower Amount before you touch the sliders one by one.</p>
+
+
+    <p style="margin-top:18px">The free trial has every feature of the full version; the only difference is a faint diagonal-stripe watermark on the video.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <h3>Limits</h3>
+    <p>The plugin finds skin by color, so a background or clothing with a skin-like color can be detected. Turn on <strong>Show Mask</strong> and narrow <strong>Hue Range</strong>. Everyone with a similar skin tone in the shot is retouched, so to retouch one person, turn Auto Detect off and pick that person with the Skin Color eyedropper, or combine the plugin with a mask. Large moles (about 7 px across or more) are not removed by Blemish, by design.</p>
+    <p>Totonoe Skin Retouch is a one-time purchase of US$65 on Gumroad. It works in Premiere Pro and After Effects 2025 or later on Mac (macOS 13 or later) and Windows 10 / 11 (CPU only). Everything is processed on your computer, so your footage is never sent to a server. This version does not run in DaVinci Resolve, Final Cut Pro or Avid; the DaVinci Resolve version is a separate product (<a href="../resolve/">Mac only</a>). Every parameter is explained in the <a href="../guide/">user guide</a>.</p>
+    <p style="margin-top:18px">Related articles: <a href="../keep-skin-texture-premiere-pro/">Skin Retouch Texture in Premiere Pro</a> / <a href="../how-to-smooth-skin-in-video/">How to Smooth Skin in Video</a> / <a href="../brighten-face-premiere-pro/">How to Brighten a Face in Premiere Pro</a></p>
+  </div>
+</section>
+<section class="guide-sec" id="tips">
+  <div class="wrap guide-body">
+    <h2>Tips for a natural look</h2>
+    <ul>
+      <li>Decide the strength at 100% zoom on a close-up of the face. At a reduced zoom it is hard to notice when you have gone too far.</li>
+      <li>Compare with the footage before correction many times. Turning on <strong>Compare (Show Original)</strong> shows the original video.</li>
+      <li>Change the strength between close-ups and wide shots. In a wide shot you barely see fine skin texture, so it does not need the same strength as a close-up.</li>
+      <li>For log footage, apply a Rec.709 conversion first, then retouch the skin.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <h3>How do I retouch a man's skin without it looking made up?</h3>
+    <p>Keep fine texture such as pores and beard. Start with a light setting, raise Texture to bring back detail after smoothing, and check at 100% zoom on a close-up with the footage before correction.</p>
+    <h3>Which Totonoe preset should I start with for a man's face?</h3>
+    <p>Start with Natural (Smoothing 25, Texture 60). Standard (Smoothing 50, Texture 40) and Strong (Smoothing 80, Texture 30) smooth more and can hide beard and pores more.</p>
+    <h3>The retouch looks too strong. What should I lower first?</h3>
+    <p>Lower Amount. It scales Smoothing, De-Shine, Blemish, Redness and Paleness together without changing their balance. Texture is not scaled by Amount.</p>
+    <h3>Does the plugin protect the beard?</h3>
+    <p>Outlines, hair, eyebrows and lashes are protected. Beard is not covered specifically; in one test on one photo, a lighter preset and a higher Texture kept short stubble visible, but the result depends on the footage, so check it with the free trial.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>

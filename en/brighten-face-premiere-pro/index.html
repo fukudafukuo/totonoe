@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<!-- Adobe UI names: English labels below follow the English wording used on the existing pages of this site and Adobe's English help where noted.
+  Confirmed on an English Adobe page (2026-11-09): HSL Secondary (Key, Set color, Color/Gray, Refine: Denoise and Blur, Correction)
+    https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/correct-color-using-hsl-secondary-controls.html
+  Translated from the Japanese UI used in the source article (not re-checked on an English page): Ellipse Mask tool / Object Mask tool in the Tools panel, tracker button wording,
+    mask feather and expansion, Exposure and Shadows in Basic Correction, the Object Mask quality mode names and the mask data folder name; in After Effects: Track Mask, Tracker panel Method names, Composite Options > Mask Reference
+  Source article (Japanese): docs/press/note_seo_face_bright.md
+-->
+<title>How to Brighten a Face in Premiere Pro (Mask, Object Mask, HSL Secondary)</title>
+<meta name="description" content="Face too dark in Premiere Pro? Brighten only the face with a tracked ellipse mask, Object Mask or HSL Secondary in Lumetri Color, then see what a plugin adds.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/brighten-face-premiere-pro/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="How to Brighten Only the Face in Premiere Pro">
+<meta property="og:description" content="Three Lumetri Color methods to brighten a face without changing the background or clothes: a tracked ellipse mask, Object Mask and HSL Secondary.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/brighten-face-premiere-pro/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Brighten Only the Face in Premiere Pro">
+<meta name="twitter:description" content="Ellipse mask, Object Mask and HSL Secondary, step by step.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/brighten-face-premiere-pro/#article",
+ "headline": "How to Brighten a Face in Premiere Pro (Mask, Object Mask, HSL Secondary)",
+ "description": "How to brighten only a person's face in Premiere Pro: a tracked ellipse mask on a second Lumetri Color effect, Object Mask, and HSL Secondary, with their limits and what a skin retouch plugin does and does not do.",
+ "url": "https://totonoe.designstudiomarimo.com/en/brighten-face-premiere-pro/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/brighten-face-premiere-pro/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I brighten only the face in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Add a second Lumetri Color effect, draw an ellipse mask around the face and assign it to that effect, track the mask, and raise Exposure in Basic Correction. For a person who moves a lot, use Object Mask instead, or select the skin color with HSL Secondary."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Should I use Exposure or Shadows to brighten a face?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Exposure brightens everything inside the mask equally, so the difference between light and dark on the face stays. To lift the dark parts more, move Shadows to the right instead."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Why does the mask move off the face?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "When the head turns a lot, mask tracking can drift. Fix the mask position on the frame where it drifted and track again from there. Fixing the mask on one frame creates a keyframe on that frame."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Does Totonoe Skin Retouch brighten a face?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No. It has no control for brightening a face. Its Paleness slider shifts skin tone lighter (+) or toward a tan (-), and its Smoothing and Texture sliders smooth the skin and restore texture. Brighten the face with Lumetri Color first."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Short answer</a>
+      <a href="#mask">Ellipse mask</a>
+      <a href="#object">Object Mask</a>
+      <a href="#hsl">HSL Secondary</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>How to Brighten a Face in Premiere Pro (Mask, Object Mask, HSL Secondary)</h1>
+    <p>This article shows three ways to brighten a person's face in Premiere Pro without changing the brightness of the background or clothes. They are for shots where backlight or the position of the lights left the face dark: interviews, music videos and corporate videos.</p>
+    <p>Steps and panel names are for Premiere Pro 26.x (Effect Controls and Lumetri Color panels). Premiere Pro 27.0 also shows masks in the Properties panel and adds an HSL mask; this article does not cover that. In Premiere Pro 27.0 the Lumetri Color panel is gone and the Lumetri controls are in the Properties panel and Effect Controls; see <a href="../premiere-pro-27-skin-retouch/">How to Smooth Skin in Premiere Pro 27</a>. I am a video editor in Japan (music videos, interviews and commercials) and the developer of Totonoe Skin Retouch, the plugin in the last part of this article.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Short answer</a></li>
+        <li><a href="#mask">Method 1: A tracked ellipse mask</a></li>
+        <li><a href="#object">Method 2: Object Mask</a></li>
+        <li><a href="#hsl">Method 3: HSL Secondary</a></li>
+        <li><a href="#natural">Tips for a natural look</a></li>
+        <li><a href="#plugin">What a plugin can add</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Short answer</h2>
+    <ul>
+      <li>If the face does not move much, add a second <strong>Lumetri Color</strong> effect, draw an ellipse mask around the face, track it, and raise <strong>Exposure</strong> (method 1).</li>
+      <li>If the person moves a lot, select the person with <strong>Object Mask</strong>, then apply Lumetri Color. Clothes and hair are brightened too, so remove them from the mask if needed (method 2).</li>
+      <li>If neck and hands may be brightened together with the face, select the skin color with <strong>HSL Secondary</strong> and raise its lightness (method 3).</li>
+      <li>With any method, raising the brightness too far makes only the face stand out from its surroundings. Raise it a little at a time and compare with the footage before correction.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="mask">
+  <div class="wrap guide-body">
+    <h2>Method 1: Draw an ellipse mask around the face and track it</h2>
+    <p>Add a second Lumetri Color effect for brightening the face, separate from the one you use for color correction, and attach the mask to it. Your original color correction then stays on the whole frame, and only the second effect applies inside the mask.</p>
+    <ol>
+      <li>Select the clip on the timeline.</li>
+      <li>In the menu at the top of the Lumetri Color panel (the FX menu), choose the command that adds a Lumetri Color effect. A second Lumetri Color effect is added to the same clip.</li>
+      <li>In the Tools panel, press and hold the <strong>Object Mask tool</strong> and choose the <strong>Ellipse Mask tool</strong>. Draw an ellipse around the face in the Program Monitor.</li>
+      <li>In Effect Controls, drag the mask from the group of masks that are not yet assigned to an effect onto the second Lumetri Color. If you add Lumetri Color while the mask is still selected, the mask is assigned to it automatically; drag it to the right Lumetri Color if it landed on another one.</li>
+      <li>Raise the mask feather so the edge blends in. If hair or background is brightened, set the mask expansion to a negative value to pull the edge inward.</li>
+      <li>Click the tracker button that tracks the selected mask forward and backward.</li>
+      <li>In the second Lumetri Color's Basic Correction, move <strong>Exposure</strong> to the right. Only the inside of the mask gets brighter.</li>
+    </ol>
+    <h3>Good for</h3>
+    <p>Shots where the speaker barely moves, such as an interview on a fixed camera. According to Adobe's help, mask tracking works better on subjects with a clear outline and high contrast.</p>
+    <h3>Weak points</h3>
+    <ul>
+      <li>When the head turns a lot, the mask can drift. Fix the mask position on the frame where it drifted and track again from there. Fixing the mask on a single frame creates a keyframe on that frame.</li>
+      <li>Exposure brightens everything inside the mask equally, so if half of the face is in shadow, the difference between light and dark stays. To lift the dark parts more, move <strong>Shadows</strong> to the right instead of Exposure.</li>
+      <li>If several people are in the shot, make one mask per person and track each one.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec" id="object">
+  <div class="wrap guide-body">
+    <h2>Method 2: Select the person with Object Mask</h2>
+    <p>Object Mask detects people and objects in the Program Monitor with AI, and you select one with a click. The selected person is tracked through the whole shot. Adobe's help lists "applying color correction to a specific object" as one use.</p>
+    <ol>
+      <li>Select the clip on the timeline, then choose the <strong>Object Mask tool</strong> in the Tools panel.</li>
+      <li>Before you create the mask, choose the quality mode. One mode suits subjects with fine edges such as hair, and the other suits subjects with a clear outline.</li>
+      <li>Hover over the person in the Program Monitor. When the person is highlighted, click.</li>
+      <li>If you do not want to brighten clothes, choose the minus button, surround the clothes with a rectangle or a lasso, and remove them from the mask.</li>
+      <li>Drag Lumetri Color from the Effects panel onto the clip. The mask you made is applied to this Lumetri Color automatically.</li>
+      <li>If background remains around the outline, set the mask expansion to a negative value to shrink the mask a little.</li>
+      <li>In the added Lumetri Color's Basic Correction, move <strong>Exposure</strong> or <strong>Shadows</strong> to the right.</li>
+    </ol>
+    <h3>Good for</h3>
+    <p>Shots where the person walks, turns or moves with the camera, where an ellipse mask drifts easily.</p>
+    <h3>Weak points</h3>
+    <ul>
+      <li>Object Mask selects the whole person, so clothes and hair are brightened too. Step 4 can remove clothes, but how closely you can limit it to the face depends on the footage. The leftover light and dark difference on the face is the same as in method 1.</li>
+      <li>If you switch the quality mode afterwards, the masks you made are deleted and you have to make them again.</li>
+      <li>The first time you use it, the model it needs is downloaded automatically, and Object Mask cannot be used until the download finishes.</li>
+      <li>The mask data is saved in a folder next to the project file, named after the project. If you move the project to another computer, move this folder too. If Premiere Pro cannot find it, Object Mask goes offline.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="hsl">
+  <div class="wrap guide-body">
+    <h2>Method 3: Select skin color with HSL Secondary and brighten it</h2>
+    <p>HSL Secondary corrects only the part you selected by a range of hue, saturation and lightness. It selects by skin color, so the neck, hands and arms are brightened as well as the face.</p>
+    <ol>
+      <li>Select the clip and open <strong>HSL Secondary</strong> in the Lumetri Color panel.</li>
+      <li>In <strong>Key</strong>, use the <strong>Set color</strong> eyedropper and click a mid-brightness area of the cheek.</li>
+      <li>Turn on <strong>Color/Gray</strong> to check the selection. Add skin that was not selected with the plus eyedropper, and remove non-skin areas with the minus eyedropper. Hair close to skin color can be selected too.</li>
+      <li>In <strong>Refine</strong>, raise <strong>Denoise</strong> and <strong>Blur</strong> a little to blend the edge of the selection.</li>
+      <li>Turn off Color/Gray. In <strong>Correction</strong>, drag the vertical slider next to the color wheel upward. The selected range gets brighter.</li>
+    </ol>
+    <h3>Good for</h3>
+    <p>The range is decided by color, so it does not drift when the person moves, as a mask can. It suits music videos with a lot of movement, or when you have no time to make a mask.</p>
+    <h3>Weak points</h3>
+    <ul>
+      <li>Clothes, wooden furniture and walls close to skin color are selected and brightened too.</li>
+      <li>The shadowed side of the face can fall outside the L range and not be selected. Then only the bright side is brightened and the difference grows. To brighten the shadow side too, widen the L slider toward the dark side. If the shadow moves as the person moves, the selected range changes frame by frame and the brightness can flicker.</li>
+      <li>If several people with similar skin color are in the shot, all of them are brightened. To brighten one person, add the method 1 mask to the same Lumetri Color to narrow the range. Select the skin again with the eyedropper when the lighting or camera changes.</li>
+    </ul>
+    <p>The full HSL Secondary steps for smoothing skin are in <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a>.</p>
+  </div>
+</section>
+<section class="guide-sec" id="natural">
+  <div class="wrap guide-body">
+    <h2>Tips for a natural look</h2>
+    <ul>
+      <li>If only the face is brighter than its surroundings, it looks pasted on. Raise the brightness a little at a time.</li>
+      <li>Compare with the footage before correction, and check at 100% zoom.</li>
+      <li>For log footage, apply a color conversion first (for example a Rec.709 LUT). In log, brightness and color are hard to judge.</li>
+      <li>Do the final check on the exported video.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="plugin">
+  <div class="wrap guide-body">
+    <h2>What a skin retouch plugin can add</h2>
+    <p><strong>Totonoe Skin Retouch</strong> is a skin retouch plugin for Premiere Pro and After Effects. It does not have a control for brightening a face, so brighten the face with one of methods 1 to 3. Use the plugin after that, to finish the skin itself.</p>
+    <p>It detects skin color automatically and corrects only the detected skin:</p>
+    <ul>
+      <li><strong>Paleness</strong> (-100 to +100, default 0) shifts the skin lighter (+) or toward a tan (-). A range of plus or minus 10 to 20 looks natural.</li>
+      <li><strong>Smoothing</strong> smooths the skin while protecting edges, hair, eyebrows and lashes, and <strong>Texture</strong> restores fine detail such as pores.</li>
+      <li><strong>Show Mask</strong> shows the detected skin in white, so you can check before correcting that clothes and background are not detected as skin.</li>
+    </ul>
+    <p>It finds skin by color and has no face detection, so everyone with a similar skin tone in the shot is retouched in the same way. To retouch one person, turn Auto Detect off and pick that person with the Skin Color eyedropper, or combine the plugin with a mask from method 1 or 2.</p>
+    <p>The free trial has every feature of the full version; the only difference is a faint diagonal-stripe watermark on the video.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <p>Totonoe Skin Retouch is a one-time purchase of US$65 on Gumroad. It works in Premiere Pro and After Effects 2025 or later on Mac (macOS 13 or later) and Windows 10 / 11 (CPU only). Everything is processed on your computer, so your footage is never sent to a server. This version does not run in DaVinci Resolve, Final Cut Pro or Avid; the DaVinci Resolve version is a separate product (<a href="../resolve/">Mac only</a>). Every parameter is explained in the <a href="../guide/">user guide</a>.</p>
+    <p style="margin-top:18px">Related articles: <a href="../track-mask-face-premiere-pro/">How to Track a Mask on a Face in Premiere Pro</a> / <a href="../reduce-skin-shine-premiere-pro/">How to Reduce Skin Shine in Premiere Pro</a> / <a href="../how-to-smooth-skin-in-video/">How to Smooth Skin in Video</a></p>
+  </div>
+</section>
+<section class="guide-sec" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <h3>How do I brighten only the face in Premiere Pro?</h3>
+    <p>Add a second Lumetri Color effect, draw an ellipse mask around the face and assign it to that effect, track the mask, and raise Exposure in Basic Correction. For a person who moves a lot, use Object Mask instead, or select the skin color with HSL Secondary.</p>
+    <h3>Should I use Exposure or Shadows to brighten a face?</h3>
+    <p>Exposure brightens everything inside the mask equally, so the difference between light and dark on the face stays. To lift the dark parts more, move Shadows to the right instead.</p>
+    <h3>Why does the mask move off the face?</h3>
+    <p>When the head turns a lot, mask tracking can drift. Fix the mask position on the frame where it drifted and track again from there. Fixing the mask on one frame creates a keyframe on that frame.</p>
+    <h3>Does Totonoe Skin Retouch brighten a face?</h3>
+    <p>No. It has no control for brightening a face. Its Paleness slider shifts skin tone lighter (+) or toward a tan (-), and its Smoothing and Texture sliders smooth the skin and restore texture. Brighten the face with Lumetri Color first.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>

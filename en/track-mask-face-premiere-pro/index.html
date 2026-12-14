@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Google Analytics (GA4). The same measurement ID is also set in the BOOTH shop settings -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<!-- Adobe UI names: English labels below follow the English wording used on the existing pages of this site and Adobe's English help where noted.
+  Confirmed on an English Adobe page (2026-11-09): HSL Secondary (Key, Set color, Color/Gray, Refine: Denoise and Blur, Correction)
+    https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/correct-color-using-hsl-secondary-controls.html
+  Translated from the Japanese UI used in the source article (not re-checked on an English page): Ellipse Mask tool / Object Mask tool in the Tools panel, tracker button wording,
+    mask feather and expansion, Exposure and Shadows in Basic Correction, the Object Mask quality mode names and the mask data folder name; in After Effects: Track Mask, Tracker panel Method names, Composite Options > Mask Reference
+  Source article (Japanese): docs/press/note_seo_mask_track.md
+-->
+<title>How to Track a Mask on a Face in Premiere Pro (and After Effects)</title>
+<meta name="description" content="Make a mask follow a moving face in Premiere Pro and After Effects, correct only inside it with Lumetri Color, or skip masks with a skin-detecting plugin.">
+<link rel="canonical" href="https://totonoe.designstudiomarimo.com/en/track-mask-face-premiere-pro/">
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Totonoe Skin Retouch">
+<meta property="og:title" content="How to Track a Mask on a Face in Premiere Pro">
+<meta property="og:description" content="Draw an ellipse mask, assign it to Lumetri Color and track it in Premiere Pro, plus Face Tracking and Mask Reference in After Effects.">
+<meta property="og:url" content="https://totonoe.designstudiomarimo.com/en/track-mask-face-premiere-pro/">
+<meta property="og:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="How to Track a Mask on a Face in Premiere Pro">
+<meta name="twitter:description" content="Mask tracking in Premiere Pro and After Effects, step by step.">
+<meta name="twitter:image" content="https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg">
+
+<link rel="stylesheet" href="../../assets/style.css">
+<style>
+  .guide-body { max-width: 860px; }
+  .guide-body h2 { font-size: clamp(24px, 4.4vw, 32px); margin: 0 0 14px; }
+  .guide-body h3 { font-size: 19px; margin: 28px 0 10px; }
+  .guide-body p, .guide-body li { color: #d9d4ee; }
+  .guide-body ul, .guide-body ol { padding-left: 1.3em; margin: 0 0 16px; }
+  .guide-body li + li { margin-top: 6px; }
+  .guide-hero { padding: 40px 0 28px; background: linear-gradient(180deg, #120f26, var(--bg)); }
+  .guide-hero h1 { font-size: clamp(26px, 5vw, 38px); line-height: 1.4; margin: 0 0 12px; color: #fff; }
+  .guide-hero p { color: #d9d4ee; max-width: 720px; margin: 0 0 8px; }
+  .toc { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 24px 0 0; max-width: 720px; }
+  .toc h2 { font-size: 16px; margin: 0 0 8px; }
+  .toc ol { margin: 0; padding-left: 1.3em; columns: 2 240px; }
+  .toc li { margin: 0 0 4px; }
+  .toc a { color: var(--accent); }
+  .guide-sec { padding: 44px 0; scroll-margin-top: 64px; }
+  .guide-sec[id], .guide-body h3[id] { scroll-margin-top: 72px; }
+</style>
+
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "@id": "https://totonoe.designstudiomarimo.com/en/track-mask-face-premiere-pro/#article",
+ "headline": "How to Track a Mask on a Face in Premiere Pro (and After Effects)",
+ "description": "How to make a mask follow a face in Premiere Pro (ellipse mask assigned to Lumetri Color, tracked forward and backward) and in After Effects (Track Mask, Face Tracking and Mask Reference), with fixes for drift and a plugin that detects skin without masks.",
+ "url": "https://totonoe.designstudiomarimo.com/en/track-mask-face-premiere-pro/",
+ "mainEntityOfPage": "https://totonoe.designstudiomarimo.com/en/track-mask-face-premiere-pro/",
+ "inLanguage": "en",
+ "image": "https://totonoe.designstudiomarimo.com/assets/ogp-en.jpg",
+ "datePublished": "2026-12-11",
+ "dateModified": "2026-12-11",
+ "about": {
+  "@type": "SoftwareApplication",
+  "@id": "https://totonoe.designstudiomarimo.com/en/#software",
+  "name": "Totonoe Skin Retouch",
+  "url": "https://totonoe.designstudiomarimo.com/en/"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "design studio marimo",
+  "url": "https://totonoe-plugin.booth.pm/"
+ }
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "How do I make a mask follow a face in Premiere Pro?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Draw an ellipse mask around the face, assign it to a Lumetri Color effect, put the playhead on a frame where the face is clear, and click the tracker button that tracks the selected mask forward and backward."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "What should I do when the tracked mask drifts?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Move to the frame where it drifted, fix the mask position or shape, and track again from that frame. In Premiere Pro, fixing the mask on one frame creates a keyframe on that frame automatically."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "How do I limit Lumetri Color to a tracked mask in After Effects?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Set the mask mode to None, track the mask, apply Lumetri Color to the same video layer, click the plus beside Composite Options, and choose the mask in Mask Reference 1."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "Do I need a mask with Totonoe Skin Retouch?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Not to follow a moving face, because it detects skin by color on every frame. You do need a mask if you want to limit it to one person among several people with similar skin tones and the Skin Color eyedropper is not enough."
+   }
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../">Totonoe<small>Skin Retouch</small></a>
+    <nav class="nav" aria-label="On this page">
+      <a href="#answer">Short answer</a>
+      <a href="#premiere">Premiere Pro</a>
+      <a href="#ae">After Effects</a>
+      <a href="#limits">Limits</a>
+      <a href="#plugin">Plugin</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary btn-sm header-cta" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Free trial</a>
+    <a href="../../" hreflang="ja" lang="ja" style="margin-left:4px;font-size:13px;color:var(--muted);text-decoration:none;white-space:nowrap">日本語</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="guide-hero" id="top">
+  <div class="wrap guide-body">
+    <h1>How to Track a Mask on a Face in Premiere Pro (and After Effects)</h1>
+    <p>To apply color correction or skin retouching only to the face of a moving person, you surround the face with a mask and make the mask follow the face. This is called mask tracking. This article shows how to make a mask follow a face in Premiere Pro and After Effects and correct only inside it with Lumetri Color.</p>
+    <p>Screen names are those of Premiere Pro 26.5. In Premiere Pro 27.0 the Lumetri Color panel is gone and the Lumetri controls are in the Properties panel and Effect Controls; see <a href="../premiere-pro-27-skin-retouch/">How to Smooth Skin in Premiere Pro 27</a>. I am a video editor in Japan (music videos, interviews and commercials) and the developer of Totonoe Skin Retouch, the plugin in the last part of this article.</p>
+
+    <nav class="toc" aria-label="Contents">
+      <h2>Contents</h2>
+      <ol>
+        <li><a href="#answer">Short answer</a></li>
+        <li><a href="#premiere">Track a mask in Premiere Pro</a></li>
+        <li><a href="#ae">Track a mask in After Effects</a></li>
+        <li><a href="#limits">Shots where mask tracking struggles</a></li>
+        <li><a href="#plugin">Combine it with a skin retouch plugin</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ol>
+    </nav>
+  </div>
+</section>
+
+<section class="guide-sec" id="answer">
+  <div class="wrap guide-body">
+    <h2>Short answer</h2>
+    <ul>
+      <li>In <strong>Premiere Pro</strong>, surround the face with an ellipse mask, assign the mask to a Lumetri Color effect, then click the tracker button that tracks the selected mask forward and backward.</li>
+      <li>In <strong>After Effects</strong>, draw an ellipse mask on the video layer and set its mode to <strong>None</strong>. Track it with the Tracker panel using Face Tracking (Outline Only) or Position, Scale &amp; Rotation. Then limit Lumetri Color to that mask with <strong>Mask Reference</strong> under Composite Options.</li>
+      <li>In both, the mask can drift when the face turns a lot. Fix the mask on the frame where it drifted and track again.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="premiere">
+  <div class="wrap guide-body">
+    <h2>Track a mask in Premiere Pro</h2>
+    <ol>
+      <li>Select the clip you want to correct on the timeline.</li>
+      <li>In the Tools panel, press and hold the <strong>Object Mask tool</strong> and choose the <strong>Ellipse Mask tool</strong>. To follow the shape of the face more closely, choose the <strong>Pen Mask tool</strong> instead.</li>
+      <li>Draw the mask around the face in the Program Monitor. The mask you draw goes into the group of masks that are not yet assigned to an effect in Effect Controls.</li>
+      <li>With the mask still selected, add Lumetri Color to the clip from the Effects panel. The mask is assigned to the added Lumetri Color automatically. To assign it to a Lumetri Color that is already on the clip, drag the unassigned mask onto that Lumetri Color.</li>
+      <li>Raise the feather to blend the edge between the corrected and uncorrected areas. If hair or background is inside the mask, set the mask expansion to a negative value to pull the edge inward.</li>
+      <li>Place the playhead on a frame where the face is clearly visible, and click the tracker button that tracks the selected mask forward and backward. Premiere Pro tracks in both directions from the playhead.</li>
+      <li>Play the clip and check that the mask follows the face. Then adjust color and brightness in Lumetri Color. The adjustment applies only inside the mask.</li>
+    </ol>
+    <h3>When the mask drifts</h3>
+    <p>Move the playhead to the frame where the mask drifted, fix the position or shape of the mask in the Program Monitor, and track again from that frame. According to Adobe's help, fixing the mask on a single frame creates a keyframe on that frame automatically.</p>
+    <p>Adobe's help also says mask tracking gives better results on subjects with a clear outline and high contrast. A shot where the face and the background have similar brightness drifts more easily.</p>
+    <h3>For people who move a lot, use Object Mask</h3>
+    <p>For shots where the person walks or turns around, you can also click the person with the Object Mask tool. Object Mask detects people and objects with AI and tracks the selected person through the whole shot. It selects the whole person, so clothes and hair fall inside the range too. To remove clothes, choose the minus button and surround the clothes with a rectangle or a lasso. The step-by-step version is in <a href="../brighten-face-premiere-pro/">How to Brighten a Face in Premiere Pro</a>.</p>
+  </div>
+</section>
+<section class="guide-sec" id="ae">
+  <div class="wrap guide-body">
+    <h2>Track a mask in After Effects</h2>
+    <p>In After Effects, the outside of a mask becomes transparent on the layer the mask is drawn on. To use the face area only for a correction, set the mask mode to None and specify the mask in the effect's Composite Options. Adobe's help calls this feature Mask Reference.</p>
+    <ol>
+      <li>Select the video layer in the Timeline panel and draw a mask around the face with the Ellipse tool (Q). Leave a little room so the eyes and mouth are inside.</li>
+      <li>In the Timeline panel, use the menu beside the mask name to change the mode to <strong>None</strong>. If the mode stays at the default Add, the outside of the mask becomes transparent.</li>
+      <li>Right-click the mask name in the Timeline panel and choose <strong>Track Mask</strong>. The Tracker panel opens (it can also be opened from Window &gt; Tracker). Under Method, choose <strong>Face Tracking (Outline Only)</strong> and run the analysis. To track without face detection, choose Position, Scale &amp; Rotation.</li>
+      <li>On the same layer, apply Effect &gt; Color Correction &gt; Lumetri Color.</li>
+      <li>Open Lumetri Color in the Timeline panel and click the plus next to <strong>Composite Options</strong>. <strong>Mask Reference 1</strong> is added. In its menu, choose the mask from step 1 (Mask 1). The Lumetri Color correction now applies only inside the mask.</li>
+      <li>Raise the mask edge feather to blend the edge of the corrected area.</li>
+    </ol>
+    <h3>Points to watch in After Effects</h3>
+    <ul>
+      <li>Mask tracking works on video and pre-composition layers. It is not available on adjustment layers. Correcting with a mask drawn on an adjustment layer cannot be tracked automatically, so work on the video layer.</li>
+      <li>Face tracking detects a face more easily when, on the first frame, the face looks straight ahead and the person is standing upright. If the mask drifts on some frames, fix its shape by hand on that frame and track again from there.</li>
+      <li>Adobe's help also describes a face tracking method that follows details such as the eyes, nose and mouth. This article does not use it.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec alt" id="limits">
+  <div class="wrap guide-body">
+    <h2>Shots where mask tracking struggles</h2>
+    <ul>
+      <li>The face turns far to the side, or hands or objects cover it. The mask drifts and you fix it by hand more often.</li>
+      <li>The mask shape decides the range, so hair, beard and background inside the mask are corrected too.</li>
+      <li>To correct several faces, make one mask per person and track each one.</li>
+      <li>You have to make the mask and the tracking again each time the shot changes.</li>
+    </ul>
+  </div>
+</section>
+<section class="guide-sec" id="plugin">
+  <div class="wrap guide-body">
+    <h2>Combine it with a skin retouch plugin</h2>
+    <p>Mask tracking decides where to correct. <strong>Totonoe Skin Retouch</strong>, a skin retouch plugin for Premiere Pro and After Effects, decides the range by skin color instead.</p>
+    <ul>
+      <li>It detects skin color in the video automatically (<strong>Auto Detect</strong>) and corrects only the detected skin. Because it detects by color, you do not need to make or track a mask when the person moves.</li>
+      <li><strong>Show Mask</strong> shows the detected range in white.</li>
+      <li>It has no face detection. If several people with similar skin tones are in the shot, all of them are retouched. To retouch one person, turn Auto Detect off and pick that person's skin with the <strong>Skin Color</strong> eyedropper. If another person is still affected, combine the plugin with a mask made with the steps in this article.</li>
+    </ul>
+    <p>The free trial has every feature of the full version; the only difference is a faint diagonal-stripe watermark on the video.</p>
+    <div class="btn-row">
+      <a class="btn btn-primary" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_trial" rel="noopener">Download the free trial</a>
+      <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
+    </div>
+    <p>Totonoe Skin Retouch is a one-time purchase of US$65 on Gumroad. It works in Premiere Pro and After Effects 2025 or later on Mac (macOS 13 or later) and Windows 10 / 11 (CPU only). Everything is processed on your computer, so your footage is never sent to a server. This version does not run in DaVinci Resolve, Final Cut Pro or Avid; the DaVinci Resolve version is a separate product (<a href="../resolve/">Mac only</a>). Every parameter is explained in the <a href="../guide/">user guide</a>.</p>
+    <p style="margin-top:18px">Related articles: <a href="../brighten-face-premiere-pro/">How to Brighten a Face in Premiere Pro</a> / <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a> / <a href="../after-effects-skin-retouch/">How to Retouch Skin in After Effects</a></p>
+  </div>
+</section>
+<section class="guide-sec alt" id="faq">
+  <div class="wrap guide-body">
+    <h2>FAQ</h2>
+    <h3>How do I make a mask follow a face in Premiere Pro?</h3>
+    <p>Draw an ellipse mask around the face, assign it to a Lumetri Color effect, put the playhead on a frame where the face is clear, and click the tracker button that tracks the selected mask forward and backward.</p>
+    <h3>What should I do when the tracked mask drifts?</h3>
+    <p>Move to the frame where it drifted, fix the mask position or shape, and track again from that frame. In Premiere Pro, fixing the mask on one frame creates a keyframe on that frame automatically.</p>
+    <h3>How do I limit Lumetri Color to a tracked mask in After Effects?</h3>
+    <p>Set the mask mode to None, track the mask, apply Lumetri Color to the same video layer, click the plus beside Composite Options, and choose the mask in Mask Reference 1.</p>
+    <h3>Do I need a mask with Totonoe Skin Retouch?</h3>
+    <p>Not to follow a moving face, because it detects skin by color on every frame. You do need a mask if you want to limit it to one person among several people with similar skin tones and the Skin Color eyedropper is not enough.</p>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="links">
+      <a href="../">Product page</a>
+      <a href="../guide/">User guide</a>
+      <a href="https://totonoe-plugin.booth.pm/" rel="noopener">BOOTH shop (totonoe-plugin)</a>
+      <a href="../../" hreflang="ja" lang="ja">日本語</a>
+    </div>
+    <p>Totonoe Skin Retouch is a skin retouch plugin for Premiere Pro and After Effects.</p>
+    <p>Adobe, Premiere Pro and After Effects are trademarks or registered trademarks of Adobe Inc. in the United States and other countries. This plugin is not provided or endorsed by Adobe.</p>
+    <p>This site uses Google Analytics to understand how it is visited. Google Analytics collects visit information with cookies, but the information does not identify individuals. Links to Gumroad carry the name of the site you came from and the first page you viewed here. <a href="https://policies.google.com/technologies/partner-sites?hl=en" rel="noopener">How Google uses data</a></p>
+  </div>
+</footer>
+<script src="../../assets/main.js" defer></script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
