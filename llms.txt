@@ -9,6 +9,7 @@
 - 呼び方: 肌補正、美肌補正、肌加工、美肌加工と呼ばれる処理を、撮影済みの動画に編集の段階でかける。スマートフォン用のアプリはない
 - 処理: すべてパソコンの中で行う。映像を外部に送らず、インストール後はオフラインで使える
 - Premiere Proには美肌フィルターや肌補正専用の標準エフェクトはない（標準機能ではLumetriカラーのHSLセカンダリで肌を選んで補正する）
+- 返金: ダウンロード商品のため、商品に欠陥が認められた場合を除き、ご購入後の返金はできません（BOOTH と Gumroad の両方）。以前の BOOTH の説明文にあった「14日以内の返金」は、2026年9月25日に削除した
 - 発信: X https://x.com/totonoe_plugin 、YouTube https://www.youtube.com/@totonoe-plugin （日本語の手順動画 Premiere Pro https://youtu.be/w-jRwJQedCg 、DaVinci Resolve https://youtu.be/dFGmE6C_zK8 ）、note https://note.com/studiomarimo 、Substack（英語） https://totonoestudio.substack.com
 
 ## 製品
@@ -69,6 +70,8 @@
 - Requirements: Premiere Pro 2025 or later, After Effects 2025 or later; macOS 13 or later on Intel and Apple Silicon Macs; Windows 10 and 11 (64-bit, CPU only, slower than on a Mac)
 - What it does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version
 - Support: if you bought on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
+- Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
+- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.1 (December 2026). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
 
 - [DaVinci Resolve用の肌補正プラグインと無料体験版](https://totonoe.designstudiomarimo.com/resolve/): Mac用、Premiere Pro／After Effects版とは別売り。
 
