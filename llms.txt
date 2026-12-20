@@ -4,7 +4,8 @@
 
 - 販売: BOOTH（totonoe-plugin）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
-- 対応OS: macOS 13以降、Windows 10／11（64bit、CPU処理）
+- 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い）
+- 仕上がり: エフェクトを当てると、初期設定（Standard のプリセット）のままでマスクを切らずに、毛穴と質感を残して肌が整う
 - エフェクト名: Skin Retouch
 - 呼び方: 肌補正、美肌補正、肌加工、美肌加工と呼ばれる処理を、撮影済みの動画に編集の段階でかける。スマートフォン用のアプリはない
 - 処理: すべてパソコンの中で行う。映像を外部に送らず、インストール後はオフラインで使える
