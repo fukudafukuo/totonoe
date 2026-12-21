@@ -80,6 +80,7 @@
 
 - [DaVinci Resolve version (English page)](https://totonoe.designstudiomarimo.com/en/resolve/): separate product for DaVinci Resolve, Mac only, Windows not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio, DaVinci Resolve 21 and Intel Macs are not checked. Parameters, requirements, a comparison with Resolve Studio's face tools (from the official manual and site, checked Nov 14, 2026), price (US$65, one-time purchase), FAQ
 - [How to smooth skin in DaVinci Resolve (free version and Studio)](https://totonoe.designstudiomarimo.com/en/davinci-resolve-skin-retouch/): Qualifier, tracked Power Window, Mid-tone Detail and the Blur palette, the Studio-only face effects (Face Refinement, Beauty, Blemish Removal) as described in the DaVinci Resolve 21 manual, and a plugin option for Mac
+- [Free skin smoothing presets in DaVinci Resolve](https://totonoe.designstudiomarimo.com/en/davinci-resolve-skin-smoothing-presets/): the free version has no built-in skin smoothing preset (Face Refinement, Beauty and Blemish Removal are Studio-only). Build a grade with a Qualifier, a window, negative Midtone Detail or the Blur palette, then save it as a Gallery still, a PowerGrade album (shared within one project library), an exported .drx file or a Fusion macro. Copied grades do not include motion tracking, so re-track windows and check the Qualifier on each clip. Checked in the DaVinci Resolve 21 Reference Manual on 2026-12-21.
 
 ## 中文
 
