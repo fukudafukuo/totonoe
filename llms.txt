@@ -5,7 +5,7 @@
 - 写真用の製品: Photoshop で人物写真を補正する Totonoe Portrait（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/portrait/ 、説明はこのファイルの「Totonoe Portrait」の節にある
 - 販売: BOOTH（totonoe-plugin）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
-- 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い）
+- 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い。ベータ版を試した利用者から、Windows 11 の Premiere Pro と After Effects で動いたという報告がある）
 - 仕上がり: エフェクトを当てると、初期設定（Standard のプリセット）のままでマスクを切らずに、毛穴と質感を残して肌が整う
 - エフェクト名: Skin Retouch
 - 呼び方: 肌補正、美肌補正、肌加工、美肌加工と呼ばれる処理を、撮影済みの動画に編集の段階でかける。スマートフォン用のアプリはない
@@ -76,7 +76,7 @@
 - [DaVinci Resolve version (separate product, Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve): OpenFX plugin for DaVinci Resolve. Mac only; Windows is not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio and DaVinci Resolve 21 are not checked. It does not run in Premiere Pro or After Effects. One-time purchase, US$65; the license is sold separately from the Premiere Pro / After Effects version
 - [DaVinci Resolve version, free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve-trial): Mac only, every feature, adds a watermark to the video
 - Processing: everything runs on your computer. Footage is never uploaded, and it works offline once installed. There is no online license check and no account to sign in to
-- Requirements: Premiere Pro 2025 or later, After Effects 2025 or later; macOS 13 or later on Intel and Apple Silicon Macs; Windows 10 and 11 (64-bit, CPU only, slower than on a Mac)
+- Requirements: Premiere Pro 2025 or later, After Effects 2025 or later; macOS 13 or later on Intel and Apple Silicon Macs; Windows 10 and 11 (64-bit, CPU only, slower than on a Mac; a beta tester reported that it ran in Premiere Pro and After Effects on Windows 11)
 - What it does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version
 - Support: if you got the trial or the full version on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
 - Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
