@@ -28,6 +28,7 @@ Totonoe Portrait works in Photoshop 2025 or later on a Mac. AI finds the face, s
 - [Totonoe Portrait compared with Imagenomic Portraiture](https://fukudafukuo.github.io/totonoe/en/portrait/portraiture-alternative/)
 - [How to remove dark circles and eye bags in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/remove-dark-circles-photoshop/)
 - [How to remove flyaway and stray hairs in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/)
+- [How to change hair color in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/change-hair-color-photoshop/)
 - [How to remove wrinkles in Photoshop and keep the skin texture](https://fukudafukuo.github.io/totonoe/en/portrait/remove-wrinkles-photoshop/)
 - [How to batch retouch portraits in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/batch-retouch-photoshop/)
 - [日本語のページ](https://fukudafukuo.github.io/totonoe/portrait/)
