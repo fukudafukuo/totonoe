@@ -56,3 +56,9 @@
 .l2 section{padding:80px 0}.l2 .intro .lead{max-width:none}.l2 .intro .say{font-size:8vw;margin:26px 0 0}.l2 .intro .sc{margin-top:40px}.l2 .intro .nts{display:block}.l2 .intro .nts p+p{margin-top:18px}.l2 .look h2,.l2 .sec-head h2,.l2 .split h2{font-size:8.4vw!important}.l2 .how{max-width:none;margin-bottom:26px}.l2 .two{display:block}.l2 .two figure+figure{margin-top:26px}.l2 .two .cx{height:112vw}.l2 main section:not(.hero)>.wrap>.sec-head:first-child{padding:0;margin-bottom:28px}.l2 .split .txt{padding:0;margin-bottom:28px}.l2 #default .pair figure,.l2 .fig .pair figure{height:66vw}.l2 .quad{grid-template-columns:1fr 1fr}.l2 .quad img{height:48vw}.l2 .quad img+img{height:34vw}.l2 .steps li{grid-template-columns:16vw 1fr}.l2 .steps li::before{font-size:12vw}.l2 .params,.l2 .spec-grid,.l2 .link-cards{grid-template-columns:1fr}.l2 .faq summary{font-size:17px}.l2 #pricing .price-now{font-size:21vw}.l2 .final h2{font-size:9vw}.l2 .btn-row .btn{width:100%}.l2 .facts th{width:6.6em}}
 /* 幅350px以下のスマホ: 上のボタンが画面からはみ出すので消す（同じボタンが下の固定バーにある） */
 @media(max-width:350px){.l2 .site-header .b{display:none}}
+/* 2.0の予告（#v2）: 前後の写真は切り抜かず、元の縦横比のまま左右に並べる */
+.l2 #v2 .v2-item{max-width:1100px;margin-top:40px}.l2 #v2 .pair img{flex:none;height:auto}.l2 #v2 .pair.three{grid-template-columns:repeat(3,1fr)}.l2 #v2 .pair figure:not(.af) b{background:#2a2547}
+.l2 #v2 .pair b{border-bottom:1px solid #342f5e}.l2 #v2 .cap{max-width:52em;margin-top:12px}.l2 #v2 .v2-lead{font-size:17px;font-weight:700;line-height:1.85;max-width:44em;margin:0}.l2 #v2 .checks{margin-top:44px;max-width:52em}
+@media(max-width:350px){.l2 #v2 .pair b{font-size:14px;padding:0 7px}}
+@media(min-width:1000px){.l2 #v2 .v2-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;max-width:1100px;align-items:start}}
+@media(min-width:1000px) and (max-width:1330px){.l2 #v2 .v2-two .pair b{font-size:15px;padding:0 9px}}

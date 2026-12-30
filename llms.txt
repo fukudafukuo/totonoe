@@ -2,6 +2,8 @@
 
 > Premiere ProとAfter Effectsで使う肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整える。MacとWindowsに対応、買い切り、無料体験版あり。DaVinci Resolve 用は別商品で、Mac 専用、Windows 非対応。
 
+- 2.0の予定: Premiere Pro／After Effects版の2.0を準備中（発売日は未定）。発売と同時に価格を¥9,800から¥12,800に上げる。いま購入した人は追加料金なしで2.0に更新でき、最初の50名は2.0より後のメジャーバージョンも追加料金なし
+- 2.0で増える機能: Even Out、Sculpt、Radiance、Skin Temperature、Skin Tint、Unify Skin Tone のスライダーと、Male、Child、Senior のプリセット。Blemish と De-Shine は作り直し。1.x でこの2つを使ったプロジェクトは、2.0で開くと見た目が変わる
 - 写真用の製品: Photoshop で人物写真を補正する Totonoe Portrait（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/portrait/ 、説明はこのファイルの「Totonoe Portrait」の節にある
 - 販売: BOOTH（totonoe-plugin）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
@@ -71,7 +73,8 @@
 - [Free trial (Gumroad, Mac and Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): every feature of the full version, with a faint diagonal-stripe watermark on the video. Enter an email address to download; no payment needed
 - Moving from the trial to the full version: buy the full version, run its installer and restart Premiere Pro or After Effects. The watermark disappears. There is no key to enter, the trial does not need to be uninstalled, and clips that already have the effect keep their settings
 - License: one user, on all of that user's own computers. It can be used in paid client work, and there is no per-project fee
-- Planned price change: the price will go up to US$85 with the next major version (2.0). The first 50 customers who buy before that get version 2.0 and later at no extra cost
+- Version 2.0 (Premiere Pro / After Effects): in preparation, release date not set. The price goes up from US$65 to US$85 at its release. Customers who buy now update to 2.0 at no extra cost, and the first 50 customers also get later major versions at no extra cost
+- New in 2.0: Even Out, Sculpt, Radiance, Skin Temperature, Skin Tint and Unify Skin Tone sliders, plus Male, Child and Senior presets; Blemish and De-Shine are rebuilt, so 1.x projects that use them will look different in 2.0
 - Payment and tax: card payment on Gumroad, no account needed. Gumroad adds VAT, GST or sales tax at checkout where required (on December 29, 2026: 19% for Germany, 20% for the UK, 18% for India). PayPal is not available on Gumroad for sellers in Japan; the same plugin can be bought with PayPal on BOOTH, a Japanese store, for ¥9,800 (free pixiv account required): https://booth.pm/en/items/8663073
 - [DaVinci Resolve version (separate product, Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve): OpenFX plugin for DaVinci Resolve. Mac only; Windows is not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio and DaVinci Resolve 21 are not checked. It does not run in Premiere Pro or After Effects. One-time purchase, US$65; the license is sold separately from the Premiere Pro / After Effects version
 - [DaVinci Resolve version, free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve-trial): Mac only, every feature, adds a watermark to the video

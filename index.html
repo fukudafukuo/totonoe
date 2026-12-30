@@ -50,7 +50,7 @@
 <meta name="twitter:image" content="https://fukudafukuo.github.io/totonoe/assets/ogp.jpg">
 
 <link rel="preload" as="image" href="assets/v5-hj-b.webp" type="image/webp">
-<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/lp2.css?v=1231">
+<link rel="stylesheet" href="assets/style.css"><link rel="stylesheet" href="assets/lp2.css?v=1231b">
 
 <!-- GA4: 測定IDを受け取ったらここに入れる -->
 
@@ -263,6 +263,14 @@
     },
     {
      "@type": "Question",
+     "name": "2.0はいつ出ますか。いま買うと損をしませんか",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "発売日はまだ決まっていません。決まりしだい、このページでお知らせします。いま¥9,800で購入した方は、追加料金なしで2.0に更新できます。2.0の発売と同時に、価格は¥12,800に上がります。値上げの前に購入した最初の50名の方は、2.0より後のメジャーバージョンも追加料金なしで使えます。"
+     }
+    },
+    {
+     "@type": "Question",
      "name": "インターネットにつながっていなくても使えますか",
      "acceptedAnswer": {
       "@type": "Answer",
@@ -298,7 +306,7 @@
      "name": "アップデート後も、保存済みのプロジェクトを開けますか",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "開けます。パラメータの識別子をバージョンの間で固定しているため、保存済みのプロジェクトでも各パラメータの値が引き継がれます。"
+      "text": "開けます。パラメータの識別子をバージョンの間で固定しているため、保存済みのプロジェクトでも各パラメータの値が引き継がれます。2.0ではDe-ShineとBlemishを作り直したため、この2つを使ったプロジェクトは、2.0で開くと仕上がりが変わります。"
      }
     },
     {
@@ -645,6 +653,34 @@
   </div>
 </section>
 
+<!-- 2.0 -->
+<section id="v2">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="kicker">VERSION 2.0</p>
+      <h2>2.0で増える機能</h2>
+    </div>
+    <p class="v2-lead">Premiere Pro／After Effects版の次のメジャーバージョン、2.0を準備しています。発売日は、決まりしだいお知らせします。2.0の発売と同時に、価格を&yen;9,800から&yen;12,800に上げます。いま&yen;9,800で購入した方は追加料金なしで2.0に更新でき、最初の50名の方は2.0より後のメジャーバージョンも追加料金なしで使えます。</p>
+    <p class="cap">下の画像は発売前の2.0で処理しました（「1.9.2」と書いた1枚を除く）。どれもStandardのプリセットに、その機能だけを足しています。</p>
+    <div class="v2-item"><div class="pair"><figure><b>1.9.2</b><img src="assets/v2-blemish-a.webp" alt="1.9.2のBlemish 80で処理した頬" width="900" height="900" loading="lazy" decoding="async"></figure><figure class="af"><b>2.0</b><img src="assets/v2-blemish-b.webp" alt="2.0のBlemish 80で処理した頬" width="900" height="900" loading="lazy" decoding="async"></figure></div>
+      <p class="cap">Blemish 80。作り直したBlemishは、周りの肌の色と明るさを測って、そこへ近づけます。小さなほくろやシミが目立たなくなります。眉やまつげを残すため、大きなほくろは残ることがあります。細かいそばかすが密集した所も残ることがあります。</p></div>
+    <div class="v2-two">
+    <div class="v2-item"><div class="pair"><figure><b>Even Out 0</b><img src="assets/v2-even-a.webp" alt="Even Out 0で処理した顔" width="900" height="1147" loading="lazy" decoding="async"></figure><figure class="af"><b>Even Out 100</b><img src="assets/v2-even-b.webp" alt="Even Out 100で処理した顔" width="900" height="1147" loading="lazy" decoding="async"></figure></div>
+      <p class="cap">Even Outは、肌の明るさと色のムラをならします。この写真では、ひげの剃り跡の青みと額の色ムラが目立たなくなります。メニューから「Standard」を選ぶと30になります。</p></div>
+    <div class="v2-item"><div class="pair"><figure><b>Unify 0</b><img src="assets/v2-unify-a.webp" alt="Unify Skin Tone 0で処理した顔と首" width="900" height="1010" loading="lazy" decoding="async"></figure><figure class="af"><b>Unify 60</b><img src="assets/v2-unify-b.webp" alt="Unify Skin Tone 60で処理した顔と首" width="900" height="1010" loading="lazy" decoding="async"></figure></div>
+      <p class="cap">Unify Skin Toneは、場所によってばらつく肌の色みを、肌全体の色に寄せます。顔と首の色みがそろいます。唇のような鮮やかな色は対象にしません。</p></div>
+    </div>
+    <div class="v2-item"><div class="pair three"><figure><b>&minus;25</b><img src="assets/v2-temp-a.webp" alt="Skin Temperature −25で処理した写真" width="900" height="922" loading="lazy" decoding="async"></figure><figure><b>0</b><img src="assets/v2-temp-b.webp" alt="Skin Temperature 0で処理した写真" width="900" height="922" loading="lazy" decoding="async"></figure><figure class="af"><b>+25</b><img src="assets/v2-temp-c.webp" alt="Skin Temperature +25で処理した写真" width="900" height="922" loading="lazy" decoding="async"></figure></div>
+      <p class="cap">Skin Temperatureは、肌だけの色温度を変えます。背景と服の色は変わりません。肌だけの色かぶりを変えるSkin Tintも足します。</p></div>
+    <ul class="checks">
+      <li>Sculpt: 顔の大きな明暗の差を強めて、立体感を出します。ほうれい線や目の下の細い溝は暗くしません</li>
+      <li>Radiance: 肌全体を少し明るく、白っぽくします。つやを足す機能ではありません</li>
+      <li>Male／Child／Seniorのプリセットを足し、De-Shine（テカリ）は周りの肌の色と明るさを測って近づける方式に作り直しました</li>
+    </ul>
+    <p class="cap">1.xでDe-ShineかBlemishを使ったプロジェクトは、2.0で開くと見た目が変わります。</p>
+  </div>
+</section>
+
 <!-- 価格 -->
 <section id="pricing">
   <div class="wrap">
@@ -659,7 +695,7 @@
       <p style="margin:0;color:var(--muted);font-size:14px">買い切り（サブスクリプションではありません）</p>
       <ul class="checks">
         <li>同じメジャーバージョンの中の不具合修正と互換性アップデートは無償</li>
-        <li>次のメジャーバージョン（2.0）で、価格を&yen;12,800に上げる予定です。その前に購入した最初の50名の方は、2.0以降のバージョンも追加料金なしで使えます</li>
+        <li>2.0の発売と同時に、価格を&yen;12,800に上げます。いま購入した方は追加料金なしで2.0に更新でき、値上げの前に購入した最初の50名の方は、2.0より後のメジャーバージョンも追加料金なしで使えます。<a href="#v2">2.0で増える機能</a></li>
         <li>1ライセンスで1ユーザー。自分の複数のマシンにインストールできます</li>
         <li>報酬をもらう仕事にも使えます。案件ごとの料金はかかりません</li>
         <li>Premiere ProとAfter Effectsの両方で使えます</li>
@@ -772,6 +808,10 @@
         <div class="ans"><p>無料体験版をBOOTHで配布しています。製品版と同じすべての機能を使えます。体験版の映像には、薄い斜めの縞（ウォーターマーク）が入ります。ダウンロード商品のため購入後の返金はできないので、体験版で動作と仕上がりを確かめてから購入してください。</p></div>
       </details>
       <details>
+        <summary>2.0はいつ出ますか。いま買うと損をしませんか</summary>
+        <div class="ans"><p>発売日はまだ決まっていません。決まりしだい、このページでお知らせします。いま¥9,800で購入した方は、追加料金なしで2.0に更新できます。2.0の発売と同時に、価格は¥12,800に上がります。値上げの前に購入した最初の50名の方は、2.0より後のメジャーバージョンも追加料金なしで使えます。</p></div>
+      </details>
+      <details>
         <summary>インターネットにつながっていなくても使えますか</summary>
         <div class="ans"><p>はい。インストールしたあとは、インターネットにつながっていなくても使えます。映像の処理はすべてパソコンの中で行い、映像を外部のサーバーに送りません。プラグインは通信をせず、ライセンスもパソコンの中で確認します。ブラウザが開くのは、エフェクトの「User Guide」か「Buy on BOOTH」のボタンを押したときだけです。</p></div>
       </details>
@@ -789,7 +829,7 @@
       </details>
       <details>
         <summary>アップデート後も、保存済みのプロジェクトを開けますか</summary>
-        <div class="ans"><p>開けます。パラメータの識別子をバージョンの間で固定しているため、保存済みのプロジェクトでも各パラメータの値が引き継がれます。</p></div>
+        <div class="ans"><p>開けます。パラメータの識別子をバージョンの間で固定しているため、保存済みのプロジェクトでも各パラメータの値が引き継がれます。2.0ではDe-ShineとBlemishを作り直したため、この2つを使ったプロジェクトは、2.0で開くと仕上がりが変わります。</p></div>
       </details>
       <details>
         <summary>困ったときの連絡先は</summary>

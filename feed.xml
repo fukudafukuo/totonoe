@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2026-12-31T00:42:46+09:00</updated>
+  <updated>2026-12-31T01:23:03+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
@@ -12,7 +12,7 @@
     <title>肌補正プラグイン Totonoe Skin Retouch｜Premiere Pro・After Effects用（買い切り・無料体験版あり）</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/"/>
     <published>2026-10-26T17:54:36+09:00</published>
-    <updated>2026-12-31T00:42:46+09:00</updated>
+    <updated>2026-12-31T01:23:03+09:00</updated>
     <summary>Premiere ProとAfter Effectsで使える肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整えます。MacとWindowsに対応、買い切り、無料体験版あり。</summary>
   </entry>
   <entry>
@@ -20,7 +20,7 @@
     <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
     <published>2026-11-07T03:26:43+09:00</published>
-    <updated>2026-12-31T00:42:46+09:00</updated>
+    <updated>2026-12-31T01:23:03+09:00</updated>
     <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
   </entry>
   <entry>
