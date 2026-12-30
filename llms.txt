@@ -151,12 +151,12 @@
 - 動作環境: macOS 13.4以降、Photoshop 2025（26.0）以降。RGBの8bitと16bitの画像
 - 動作を確認した環境: M2 MaxのMacとPhotoshop 2027（28.0）、M2のMacBook AirとPhotoshop 2026。IntelのMacとPhotoshop 2025では確認していない
 - 髪の色: 肌と顔の補正は、髪の色にかかわらず使える。「髪」のタブの色相、彩度、明るさで、髪やウィッグの色を変えられる（バージョン1.1.0から）。黒い髪を金髪やピンクのような明るい色にすることはできない。前髪や細い毛先、髪の色が映り込んだ額や首に、元の色が残ることがある。髪と似た色の物が髪のそばにあると、その物にも色が付くことがある。人が小さく写った写真では、緑色などのウィッグを見つけられないことや、顔の一部に髪の色が付くことがある。暗い背景や濃い色の背景では、明るい色の細い毛が「アホ毛」で消えずに残ることがある
-- 発売日: 2026年12月29日。現在のバージョンは 1.1.0
+- 発売日: 2026年12月29日。現在のバージョンは 1.1.1
 - 処理: 写真の解析と補正はMacの中で行い、写真を外部に送らない
 
 > Totonoe Portrait is an AI portrait retouching plugin for Photoshop. It finds the face, skin, hair, hands and body in the photo, and retouches skin, wrinkles, face shape, eyes and mouth, body, hands and hair. One click creates the result on a new layer, and the original layer is not changed. Mac only for now; a Windows version is in development. One-time purchase with a perpetual license (US$65 for the first 50 copies): no subscription, no credits, no per-photo fee and no limit on the number of photos. Skin, face shape, body shape, hands, flyaway hair and hair color are all in the one plugin, and there are no add-ons to buy. Free trial available.
 
-- Released December 29, 2026. The current version is 1.1.0
+- Released December 29, 2026. The current version is 1.1.1
 - Hair color: skin and face retouching work whatever the hair color is. The Hue, Saturation and Brightness sliders in the Hair tab change the color of hair and wigs (from version 1.1.0). Black hair cannot be turned blond or pink. Some of the original color may stay in bangs, in fine ends, and where the hair reflects on the skin. An object of a similar color near the hair may take on the new color. When the person is small in the photo, a green or other brightly colored wig may not be found, and some of the hair color may spill onto the face. On dark or strongly colored backgrounds, Flyaway may leave some fine light hairs
 - [English product page](https://fukudafukuo.github.io/totonoe/en/portrait/): before and after photos, features, how to use, system requirements, price, FAQ
 - [Evoto alternative: price, features and how to switch](https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/): Evoto uses one credit per photo exported with portrait retouching; Totonoe Portrait is a one-time purchase with no photo limit. At 200 photos a year for 3 years, Evoto's lowest-cost mix of two-year packs and annual plans comes to US$138 (monthly plans are not included because Evoto's support page lists no dollar price for them), and Totonoe Portrait is US$65. For 200 photos or fewer over two years at most, one US$49 Evoto pack costs less. Evoto suits people who edit color, backgrounds and portraits across hundreds of photos in one app (Evoto information checked on its official site on December 29, 2026)
