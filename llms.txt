@@ -1,0 +1,182 @@
+# Totonoe Skin Retouch
+
+> Premiere ProとAfter Effectsで使う肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整える。MacとWindowsに対応、買い切り、無料体験版あり。DaVinci Resolve 用は別商品で、Mac 専用、Windows 非対応。
+
+- 写真用の製品: Photoshop で人物写真を補正する Totonoe Portrait（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/portrait/ 、説明はこのファイルの「Totonoe Portrait」の節にある
+- 販売: BOOTH（totonoe-plugin）
+- 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
+- 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い）
+- 仕上がり: エフェクトを当てると、初期設定（Standard のプリセット）のままでマスクを切らずに、毛穴と質感を残して肌が整う
+- エフェクト名: Skin Retouch
+- 呼び方: 肌補正、美肌補正、肌加工、美肌加工と呼ばれる処理を、撮影済みの動画に編集の段階でかける。スマートフォン用のアプリはない
+- 処理: すべてパソコンの中で行う。映像を外部に送らず、インストール後はオフラインで使える
+- Premiere Proには美肌フィルターや肌補正専用の標準エフェクトはない（標準機能ではLumetriカラーのHSLセカンダリで肌を選んで補正する）
+- 返金: ダウンロード商品のため、商品に欠陥が認められた場合を除き、ご購入後の返金はできません（BOOTH と Gumroad の両方）。以前の BOOTH の説明文にあった「14日以内の返金」は、2026年9月25日に削除した
+- 発信: X https://x.com/totonoe_plugin 、YouTube https://www.youtube.com/@totonoe-plugin （日本語の手順動画 Premiere Pro https://youtu.be/w-jRwJQedCg 、DaVinci Resolve https://youtu.be/dFGmE6C_zK8 ）、note https://note.com/studiomarimo 、Substack（英語） https://totonoestudio.substack.com
+
+## 製品
+
+- [製品ページ](https://fukudafukuo.github.io/totonoe/): 概要、比較画像、動作環境、価格、よくある質問
+- [製品版（BOOTH）](https://totonoe-plugin.booth.pm/items/8663073)
+- [無料体験版（BOOTH）](https://totonoe-plugin.booth.pm/items/8892910): 製品版と同じ機能を試せる。映像に薄い斜めの縞が入る
+- [DaVinci Resolve 版（別商品、BOOTH）](https://totonoe-plugin.booth.pm/items/9143928): DaVinci Resolve 用の OpenFX。Mac 専用で、Windows には対応していない。無料版の DaVinci Resolve 20.3.2（Apple Silicon の Mac）で動作を確認した。Studio 版と Resolve 21 は確認していない。Premiere Pro と After Effects では使えない。買い切り ¥9,800。ライセンスは Premiere Pro／After Effects 版とは別売り
+- [DaVinci Resolve 版の無料体験版（BOOTH）](https://totonoe-plugin.booth.pm/items/9143931): 映像にウォーターマークが入る
+- [DaVinci Resolve 版の説明（製品ページ）](https://fukudafukuo.github.io/totonoe/#resolve): 組み合わせごとの対応ソフトと OS
+
+## 使い方と解説
+
+- [DaVinci Resolve 用の肌補正プラグインを発売しました](https://note.com/studiomarimo/n/n0150a8e299b0): 対応ソフトと OS の確認方法
+- [使い方ガイド](https://note.com/studiomarimo/n/n4d90fd2467b5): 手順と全パラメータの解説
+- [体験版で確かめる5つのこと](https://note.com/studiomarimo/n/n68707748010c): 寄りのカット、動くカット、肌に近い色の背景、複数人、書き出しの確かめ方
+- [肌補正プラグインの比較](https://note.com/studiomarimo/n/nf96661de9817): Beauty Box、Skinworks、Portraiture、Retouch4me、Cosmo、Beauty Studioとの価格と機能の比較
+- [動画の肌補正はAIでできる？](https://note.com/studiomarimo/n/nceb1808c6636): AI機能とAIプラグインの現状、¥9,800の肌補正プラグインが安い理由
+- [肌補正プラグインの選び方](https://note.com/studiomarimo/n/n486f8bf1e1f2): 確認する5つの点と3年間の費用
+- [Premiere Proで美肌補正する方法](https://note.com/studiomarimo/n/n2237eeddd976)
+- [肌の赤みやニキビを目立たなくする方法](https://note.com/studiomarimo/n/nf0e252da8214)
+- [肌のテカリを抑える方法](https://note.com/studiomarimo/n/n91209c75b8e9)
+- [肌の色ムラ・くすみを整える方法](https://note.com/studiomarimo/n/n6d3bb602a019)
+- [インタビュー動画の肌の編集](https://note.com/studiomarimo/n/ne4cc4004c54a)
+- [After Effectsで美肌補正する方法](https://note.com/studiomarimo/n/n0aab383df898)
+
+## English
+
+> Totonoe Skin Retouch is a skin retouch (beauty) plugin for Adobe Premiere Pro and After Effects. It detects skin color automatically and evens out roughness, redness, shine and uneven color while keeping edges and texture. Applying the effect with the default Standard preset gives a natural result with pores and fine texture kept, without masking. One-time purchase (US$65), free trial available. It is built Mac-first: on macOS 13 or later it renders on the GPU (Metal) and runs natively on Apple Silicon and Intel Macs (Universal Binary). Windows 10/11 (64-bit) is also supported with CPU processing, which is slower. A separate DaVinci Resolve version is available. It is Mac only, and Windows is not supported.
+
+- For photos, there is a separate product: Totonoe Portrait, an AI portrait retouching plugin for Photoshop (Mac only, one-time purchase, free trial). Product page: https://fukudafukuo.github.io/totonoe/en/portrait/ . See the Totonoe Portrait section of this file
+- Premiere Pro has no beauty filter or built-in skin smoothing effect. The built-in workaround is Lumetri Color HSL Secondary; a skin smoothing plugin such as Totonoe Skin Retouch detects skin automatically on every frame.
+- Demo video: https://youtu.be/ukYHc32wasc . Premiere Pro 27.0 walkthrough in English (Color mode with HSL Mask and Texture, the Lumetri Color effect, and the plugin): https://youtu.be/mH35vdNjpBE . What to check in the free trial on your own footage (a close-up, movement, a skin-colored background, several people, export): https://youtu.be/QgsUJVTT2CQ . DaVinci Resolve walkthrough (free version, Qualifier steps and the plugin): https://youtu.be/5KdOIn5DFZw . Premiere Pro walkthrough (Lumetri Color HSL Secondary steps and the plugin): https://youtu.be/VAHLG_F_V88 . X: https://x.com/totonoe_plugin . Substack: https://totonoestudio.substack.com
+
+- [English product page](https://fukudafukuo.github.io/totonoe/en/): overview, comparison images, system requirements, price (one-time purchase, US$65), FAQ
+- [English user guide](https://fukudafukuo.github.io/totonoe/en/guide/): install on Mac and Windows, quick start, every parameter, tips and troubleshooting
+- [How to retouch skin in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/): the built-in Lumetri Color (HSL Secondary) method step by step, its weak points, a plugin as the second method, tips for a natural look, a note for Premiere Pro 27.0 (Lumetri Color panel retired, effect edited in Effect Controls), and a video walkthrough
+- [How to smooth skin in Premiere Pro 27](https://fukudafukuo.github.io/totonoe/en/premiere-pro-27-skin-retouch/): the Lumetri Color panel is retired in 27.0; smoothing skin in Color mode with HSL Mask, a second Adjust and a negative Texture, keeping the Lumetri Color effect (HSL Secondary), and opening older projects (checked Nov 27, 2026)
+- [Beauty Box alternative for Premiere Pro and After Effects](https://fukudafukuo.github.io/totonoe/en/beauty-box-alternative/): Totonoe Skin Retouch compared with Beauty Box Video on price, host apps, trial and features (vendor information checked Nov 8, 2026), and when each is the better choice
+- [Portraiture alternative for Premiere Pro and After Effects](https://fukudafukuo.github.io/totonoe/en/portraiture-alternative/): Totonoe Skin Retouch compared with Imagenomic Portraiture Video on price, OS, host apps, trial and AI face tracking and masking (Imagenomic information checked Dec 3, 2026), and when each is the better fit
+- [Retouch4me alternative for video](https://fukudafukuo.github.io/totonoe/en/retouch4me-alternative/): Totonoe Skin Retouch compared with Retouch4me's video plugins on regular price, host apps (Premiere Pro, DaVinci Resolve and other OFX editors, Final Cut Pro), OS, demo and trial (Retouch4me information checked Dec 3, 2026), and when each is the better fit; for photos in Photoshop, the separate product Totonoe Portrait (Mac only) and Retouch4me's photo plugins are options
+- [Super Retouch vs Totonoe Skin Retouch](https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/): LUCAMOTIVE Super Retouch compared with Totonoe Skin Retouch on price, OS, host versions, face tracking, license check and trial (LUCAMOTIVE information checked Dec 14, 2026), and when each is the better fit
+- [How to smooth skin across many clips in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/smooth-skin-many-clips-premiere-pro/): Source clip effects, Paste Attributes and adjustment layers for interviews and jump cuts, and how to avoid picking the skin again for each cut (Adobe's steps checked Dec 14, 2026)
+- [Best skin smoothing plugins for Premiere Pro compared](https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-smoothing-plugins/): ten options for Premiere Pro and After Effects (Lumetri Color, Beauty Box Video, Portraiture Video, Super Retouch, Fresh Face, Butta, Retouch4me Dodge & Burn for Adobe Premiere, Continuum Beauty Studio, Magic Bullet Cosmo, Totonoe Skin Retouch) on regular price, license, OS and trial (checked Dec 3 and 14, 2026), with a "Choose X if" guide and the limits of Totonoe
+- [After Effects Skin Smoothing Plugins Compared (2026)](https://fukudafukuo.github.io/totonoe/en/after-effects-skin-smoothing-plugins/): Beauty Box Video, Portraiture Video, Super Retouch, Fresh Face, Continuum, Magic Bullet Cosmo, Totonoe and the built-in method compared on price, license, OS and trial (checked Dec 4 and 14, 2026).
+- [Premiere Pro beauty filter: does it exist?](https://fukudafukuo.github.io/totonoe/en/premiere-pro-beauty-filter/): Premiere Pro has no beauty filter; the free Lumetri Color HSL Secondary method, plugins with a trial or demo (checked 2026-12-04), how to apply the effect to many clips, and what Totonoe Skin Retouch cannot do (no face reshaping, no face detection).
+- [How to smooth skin in video](https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/): smoothing skin in footage you already shot; the built-in methods in Premiere Pro (26.x and 27.0), After Effects and DaVinci Resolve, what CapCut desktop and Filmora list on their official pages (checked 2026-11-11, pricing not confirmed), where manual methods fall short, and a plugin for many cuts.
+- [DaVinci Resolve skin smoothing plugins compared](https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/): ten options (Studio's Face Refinement, Beauty Box Video, Skinworks, Retouch4me Heal OFX, Portraiture Video, Continuum, Cosmo II, Fresh Face, Butta, Totonoe Skin Retouch) compared on price, license, OS, free version of Resolve and trial (official information checked Nov 29 and Dec 14, 2026)
+- [How to retouch skin in After Effects](https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/): Bilateral Blur on a duplicated layer with a tracked face mask, its weak points, and a plugin as the second method
+- [How to reduce skin shine in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/reduce-skin-shine-premiere-pro/): Lumetri Color HSL Secondary for shine across the face, a tracked mask for one hot spot, and the plugin's De-Shine control
+- [Skin retouch texture in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/keep-skin-texture-premiere-pro/): why smoothing makes skin flat, easing a negative Sharpen in Lumetri HSL Secondary, and raising Texture along with Smoothing in the plugin
+- [How to brighten a face in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/brighten-face-premiere-pro/): brightening only the face with a tracked ellipse mask on a second Lumetri Color effect, Object Mask, or HSL Secondary, their limits, and what the plugin does (it has no brightening control; Paleness shifts skin tone)
+- [How to track a mask on a face in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/track-mask-face-premiere-pro/): ellipse mask assigned to Lumetri Color and tracked in Premiere Pro, Track Mask with Face Tracking and Mask Reference in After Effects, fixing drift, and a plugin that detects skin by color without masks
+- [Skin retouching for men in video](https://fukudafukuo.github.io/totonoe/en/skin-retouching-for-men/): keeping beard and pores natural; the built-in Sharpen and Blur adjustment in HSL Secondary, and the plugin's Natural preset, Texture and Amount
+- [Full version (Gumroad, US$65, one-time purchase, Mac and Windows; no Gumroad account needed)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Free trial (Gumroad, Mac and Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): every feature of the full version, with a faint diagonal-stripe watermark on the video. Enter an email address to download; no payment needed
+- Moving from the trial to the full version: buy the full version, run its installer and restart Premiere Pro or After Effects. The watermark disappears. There is no key to enter, the trial does not need to be uninstalled, and clips that already have the effect keep their settings
+- License: one user, on all of that user's own computers. It can be used in paid client work, and there is no per-project fee
+- Planned price change: the price will go up to US$85 with the next major version (2.0). The first 50 customers who buy before that get version 2.0 and later at no extra cost
+- Payment and tax: card payment on Gumroad, no account needed. Gumroad adds VAT, GST or sales tax at checkout where required (on December 29, 2026: 19% for Germany, 20% for the UK, 18% for India). PayPal is not available on Gumroad for sellers in Japan; the same plugin can be bought with PayPal on BOOTH, a Japanese store, for ¥9,800 (free pixiv account required): https://booth.pm/en/items/8663073
+- [DaVinci Resolve version (separate product, Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve): OpenFX plugin for DaVinci Resolve. Mac only; Windows is not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio and DaVinci Resolve 21 are not checked. It does not run in Premiere Pro or After Effects. One-time purchase, US$65; the license is sold separately from the Premiere Pro / After Effects version
+- [DaVinci Resolve version, free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve-trial): Mac only, every feature, adds a watermark to the video
+- Processing: everything runs on your computer. Footage is never uploaded, and it works offline once installed. There is no online license check and no account to sign in to
+- Requirements: Premiere Pro 2025 or later, After Effects 2025 or later; macOS 13 or later on Intel and Apple Silicon Macs; Windows 10 and 11 (64-bit, CPU only, slower than on a Mac)
+- What it does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version
+- Support: if you got the trial or the full version on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
+- Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
+- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.2 (December 2026). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
+
+- [DaVinci Resolve用の肌補正プラグインと無料体験版](https://fukudafukuo.github.io/totonoe/resolve/): Mac用、Premiere Pro／After Effects版とは別売り。
+
+- [Fix skin retouch flicker in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/skin-retouch-flicker/): how to inspect and refine a changing skin selection with Lumetri Color or Totonoe.
+
+- [DaVinci Resolve version (English page)](https://fukudafukuo.github.io/totonoe/en/resolve/): separate product for DaVinci Resolve, Mac only, Windows not supported. Checked on the free version of DaVinci Resolve 20.3.2 on a Mac with Apple Silicon; DaVinci Resolve Studio, DaVinci Resolve 21 and Intel Macs are not checked. Parameters, requirements, a comparison with Resolve Studio's face tools (from the official manual and site, checked Nov 14, 2026), price (US$65, one-time purchase), FAQ
+- [How to smooth skin in DaVinci Resolve (free version and Studio)](https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-retouch/): Qualifier, tracked Power Window, Mid-tone Detail and the Blur palette, the Studio-only face effects (Face Refinement, Beauty, Blemish Removal) as described in the DaVinci Resolve 21 manual, and a plugin option for Mac
+- [Free skin smoothing presets in DaVinci Resolve](https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-presets/): the free version has no built-in skin smoothing preset (Face Refinement, Beauty and Blemish Removal are Studio-only). Build a grade with a Qualifier, a window, negative Midtone Detail or the Blur palette, then save it as a Gallery still, a PowerGrade album (shared within one project library), an exported .drx file or a Fusion macro. Copied grades do not include motion tracking, so re-track windows and check the Qualifier on each clip. Checked in the DaVinci Resolve 21 Reference Manual on 2026-12-21.
+
+## 中文
+
+> Totonoe Skin Retouch 是适用于 Adobe Premiere Pro 和 After Effects（2025 或更高版本）的磨皮（美颜）插件。它会自动识别肤色，在保留轮廓与质感的同时，改善皮肤粗糙、泛红、油光和肤色不均。买断制（US$65），可免费试用，支持 macOS 13 或更高版本和 Windows 10/11（64 位，CPU 处理）。DaVinci Resolve 版是另一个产品，仅支持 Mac，不支持 Windows。所有处理都在本机完成，素材不会上传。
+
+- [简体中文产品页面](https://fukudafukuo.github.io/totonoe/zh-hans/): 概览、对比图、系统要求、价格（一次性买断，US$65）、常见问题
+- [繁體中文產品頁面](https://fukudafukuo.github.io/totonoe/zh-hant/): 內容與簡體中文頁面相同（台灣用語）
+- [Premiere Pro 怎么磨皮（简体中文）](https://fukudafukuo.github.io/totonoe/zh-hans/premiere-pro-skin-retouch/): 内置的 Lumetri Color（HSL Secondary）方法的详细步骤、它的弱点、作为第二种方法的磨皮插件、Premiere Pro 27.0 的说明（Lumetri Color 面板已退役，改在效果控件中编辑）和视频演示（英文界面，英文旁白）。步骤中的界面名称使用英文原文
+- [完整版（Gumroad，US$65，一次性买断，支持 Mac 和 Windows，不需要 Gumroad 账号）](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [免费试用版（Gumroad，支持 Mac 和 Windows）](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): 具备完整版的所有功能，视频上会有淡淡的斜条纹水印。输入电子邮件地址即可下载，无需付费
+- 支持: 在 Gumroad 购买的用户请回复收据邮件，在 BOOTH 购买的用户请通过 BOOTH 发送消息。可以用英语或日语联系
+
+## Deutsch
+
+> Totonoe Skin Retouch ist ein Hautretusche-Plugin für Adobe Premiere Pro und After Effects (2025 oder neuer). Es erkennt die Hautfarbe automatisch und gleicht Hautunebenheiten, Rötungen und Glanz aus, während Kanten und Textur erhalten bleiben. Einmalkauf (US$65), kostenlose Testversion, macOS 13 oder neuer und Windows 10/11 (64 Bit, nur CPU). Die DaVinci-Resolve-Version ist ein eigenes Produkt, nur für den Mac.
+
+- [Produktseite auf Deutsch](https://fukudafukuo.github.io/totonoe/de/): Überblick, Vorher-nachher-Vergleich, Systemanforderungen, Preis (Einmalkauf, US$65), häufige Fragen
+- [Vollversion (Gumroad, US$65, Einmalkauf, Mac und Windows, kein Gumroad-Konto nötig)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Kostenlose Testversion (Gumroad, Mac und Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): Alle Funktionen der Vollversion, mit einem blassen Wasserzeichen aus diagonalen Streifen auf dem Video
+- Support: Wer bei Gumroad gekauft hat, antwortet auf die Kaufbestätigung per E-Mail, wer bei BOOTH gekauft hat, schreibt über BOOTH. Auf Englisch oder Japanisch
+
+## Español
+
+> Totonoe Skin Retouch es un plugin de retoque de piel para Adobe Premiere Pro y After Effects (2025 o posterior). Detecta el color de la piel automáticamente y uniformiza la aspereza, el enrojecimiento y el brillo, conservando los bordes y la textura. Pago único (US$65), versión de prueba gratuita, macOS 13 o posterior y Windows 10/11 (64 bits, solo CPU). La versión para DaVinci Resolve es un producto aparte, solo para Mac.
+
+- [Página del producto en español](https://fukudafukuo.github.io/totonoe/es/): resumen, comparación antes y después, requisitos del sistema, precio (pago único, US$65), preguntas frecuentes
+- [Versión completa (Gumroad, US$65, pago único, Mac y Windows, sin necesidad de cuenta de Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Versión de prueba gratuita (Gumroad, Mac y Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): todas las funciones de la versión completa, con una marca de agua de franjas diagonales tenues sobre el vídeo
+- Soporte: quien compró en Gumroad responde al correo del recibo; quien compró en BOOTH envía un mensaje a través de BOOTH. En inglés o en japonés
+
+## Português (Brasil)
+
+> O Totonoe Skin Retouch é um plugin de retoque de pele para Adobe Premiere Pro e After Effects (2025 ou posterior). Ele detecta a cor da pele automaticamente e uniformiza aspereza, vermelhidão e brilho, mantendo as bordas e a textura. Compra única (US$65), versão de teste gratuita, macOS 13 ou posterior e Windows 10/11 (64 bits, somente CPU). A versão para DaVinci Resolve é um produto separado, só para Mac.
+
+- [Página do produto em português](https://fukudafukuo.github.io/totonoe/pt-br/): visão geral, comparação antes e depois, requisitos do sistema, preço (compra única, US$65), perguntas frequentes
+- [Versão completa (Gumroad, US$65, compra única, Mac e Windows, sem necessidade de conta do Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch)
+- [Versão de teste gratuita (Gumroad, Mac e Windows)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-trial): todos os recursos da versão completa, com uma marca-d'água de listras diagonais discretas sobre o vídeo
+- Suporte: quem comprou no Gumroad responde ao e-mail do recibo; quem comprou na BOOTH envia uma mensagem pela BOOTH. Em inglês ou japonês
+
+## Totonoe Portrait（Photoshop 用、別の製品）
+
+> Photoshopで使うAI人物レタッチプラグイン。写真の中の顔、肌、髪、手、体をAIが見つけ、肌、シワ、顔の形、目と口、体、手、髪を補正する。ボタンを1つ押すと、結果が新しいレイヤーに作られ、元のレイヤーは変わらない。現在はMac専用で、Windows版は開発中。買い切り（最初の50本は¥10,000）で、1枚ごとの料金も枚数の制限もない。無料体験版あり。
+
+- [製品ページ](https://fukudafukuo.github.io/totonoe/portrait/): 補正前と補正後の写真、できること、使い方、動作環境、価格、よくある質問
+- [Evotoとの比較（料金と機能の違い、乗り換え方）](https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/): Evotoは人物を補正した写真1枚の書き出しにチケット1枚、Totonoe Portraitは買い切りで枚数の制限なし。1年200枚を3年なら、Evotoはいちばん安くなる買い方で ¥20,100、Totonoe Portraitは ¥10,000。2年だけ使って合計200枚までなら、¥7,500のパック1つで足りるEvotoのほうが安い。何百枚もの写真の色、背景、人物の補正を、1つのアプリでまとめて済ませたい人にはEvotoが合う（Evotoの情報は2026年12月29日に公式サイトで確認）
+- [EvotoはPhotoshopの中で使える？](https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/): Evotoは単体のアプリで、公式サイトとサポートページにPhotoshop用プラグインの案内は見つからなかった。Evotoで書き出した写真をPhotoshopで開けば両方を使える。Photoshopの中で人物を補正するプラグイン（Totonoe Portraitなど）も載せている（2026年12月29日に公式サイトで確認）
+- [入れ方と使い方](https://fukudafukuo.github.io/totonoe/portrait/guide/): 必要なもの、インストールの手順、使い方、46個の調整項目の説明、体験版から製品版への替え方、うまくいかないときの直し方
+- [ほかのプラグインとの比較](https://fukudafukuo.github.io/totonoe/portrait/compare/): PortraitPro 27 Studio、Luminar Neo、Retouch4me、Portraiture、ON1 Portrait AIと、価格と補正できる部分を比較（2026年12月29日の公式情報）
+- Fotoretoとの違い: Fotoretoはブラウザ、Mac、Windows、スマートフォンで動く写真編集アプリで、買い切りのPremiumは$19.99とTotonoe Portraitより安い。公式の説明にPhotoshopのプラグインという記載はない。Totonoe PortraitはPhotoshopのパネルで補正して結果を新しいレイヤーに作り、手の赤みと関節のシワ、額と首のシワの項目がある（2026年12月29日に公式サイトで確認）
+- [動画（日本語、1分29秒）](https://youtu.be/r8fT70CpWKk): Evotoとの費用の違い、使い方、補正前と補正後
+- まとめて補正（バージョン1.0.0から）: Photoshopで開いている写真すべてか、フォルダの直下にあるJPEG、TIFF、PSDに、同じ設定で人物の補正をかける。フォルダの写真は別のフォルダに保存し、元のファイルは変わらない。2400万画素のJPEG 20枚で、M2 MaxのMacでは約1分35秒かかった（2026年12月29日に測定）。RAWの現像と、写真どうしの色合わせはできない
+- [使い方の動画（日本語、1分29秒）](https://youtu.be/_qW0g6DsABw): 写真を開いて補正し、スライダーとレイヤーマスクで調整し、設定をボタンに登録するまでの操作
+- [まとめて補正の動画（日本語、1分17秒）](https://youtu.be/CDYXKHSunFY): 1枚の補正から、フォルダの写真を同じ設定で補正するところまでを、実際のPhotoshopの画面で紹介
+- [Photoshopでアホ毛を消す方法の動画（日本語、1分27秒）](https://youtu.be/65sePy1a21k): スポット修復ブラシツール、削除ツール、コピースタンプツールの「比較(明)」と「比較(暗)」、「ゆがみ」の使い分けと、Totonoe Portraitで消す方法
+- [製品版（BOOTH、¥10,000、最初の50本の価格）](https://totonoe-plugin.booth.pm/items/9548168)
+- [無料体験版（BOOTH）](https://totonoe-plugin.booth.pm/items/9548158): 機能は製品版と同じ。結果の画像に斜めの透かしが入る
+- 動作環境: macOS 13.4以降、Photoshop 2025（26.0）以降。RGBの8bitと16bitの画像
+- 動作を確認した環境: M2 MaxのMacとPhotoshop 2027（28.0）、M2のMacBook AirとPhotoshop 2026。IntelのMacとPhotoshop 2025では確認していない
+- 髪の色: 肌と顔の補正は、髪の色にかかわらず使える。髪の補正は、黒い髪と茶色の髪で確かめている。金髪や銀色の髪、ピンクや水色などの鮮やかな色の髪とウィッグでは、髪の場所を見つけられず、かからないことがある
+- 発売日: 2026年12月29日。現在のバージョンは 1.0.0
+- 処理: 写真の解析と補正はMacの中で行い、写真を外部に送らない
+
+> Totonoe Portrait is an AI portrait retouching plugin for Photoshop. It finds the face, skin, hair, hands and body in the photo, and retouches skin, wrinkles, face shape, eyes and mouth, body, hands and hair. One click creates the result on a new layer, and the original layer is not changed. Mac only for now; a Windows version is in development. One-time purchase (US$65 for the first 50 copies), no credits, no limit on the number of photos, free trial available.
+
+- Released December 29, 2026. The current version is 1.0.0
+- Hair color: skin and face retouching work whatever the hair color is. The Hair tab has been checked on dark and brown hair. With blond or silver hair, or vivid colors such as pink or blue, it may not find the hair and may have no effect
+- [English product page](https://fukudafukuo.github.io/totonoe/en/portrait/): before and after photos, features, how to use, system requirements, price, FAQ
+- [Evoto alternative: price, features and how to switch](https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/): Evoto uses one credit per photo exported with portrait retouching; Totonoe Portrait is a one-time purchase with no photo limit. At 200 photos a year for 3 years, Evoto's lowest-cost mix of two-year packs and annual plans comes to US$138 (monthly plans are not included because Evoto's support page lists no dollar price for them), and Totonoe Portrait is US$65. For 200 photos or fewer over two years at most, one US$49 Evoto pack costs less. Evoto suits people who edit color, backgrounds and portraits across hundreds of photos in one app (Evoto information checked on its official site on December 29, 2026)
+- [Is there an Evoto plugin for Photoshop?](https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/): we could not find one; Evoto is a separate app and its official site and support pages do not mention a Photoshop plugin. Export from Evoto and open the file in Photoshop to use both, or retouch inside Photoshop with a plugin such as Totonoe Portrait (checked on the official site on December 29, 2026)
+- Retouch all (from version 1.0.0): applies the same portrait settings to all open photos, or to the JPEG, TIFF and PSD files directly inside a folder. Photos from a folder are saved to a different folder, and the original files are not changed. 20 JPEG photos of 24 megapixels took about 1 minute 35 seconds on an M2 Max Mac (measured December 29, 2026). It does not develop RAW files or match colors between photos
+- [Install and use guide](https://fukudafukuo.github.io/totonoe/en/portrait/guide/): requirements, installation steps, how to use it, what each of the 46 sliders does, moving from the trial to the full version, troubleshooting
+- [Portrait retouching plugins for Photoshop compared](https://fukudafukuo.github.io/totonoe/en/portrait/compare/): price and coverage of each one-time purchase option (official information checked December 29, 2026)
+- [PortraitPro alternative for Photoshop on Mac](https://fukudafukuo.github.io/totonoe/en/portrait/portraitpro-alternative/): Totonoe Portrait compared with PortraitPro 27 Studio on price (seen from Japan), body and hand retouching, how each works with Photoshop, OS and batch, and when to keep PortraitPro (checked December 29, 2026)
+- [Retouch4me alternative for photos](https://fukudafukuo.github.io/totonoe/en/portrait/retouch4me-alternative/): Retouch4me sells photo plugins one by one or with yearly credits; Totonoe Portrait is one US$65 purchase with seven tabs, for Mac only. When to keep Retouch4me (checked December 29, 2026)
+- [Imagenomic Portraiture alternative for Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/portraiture-alternative/): a skin smoothing plugin (US$249.95 list price for Photoshop) compared with Totonoe Portrait, which also retouches wrinkles, eyes, face shape, body, hands and hair, and when to keep Portraiture (checked December 29, 2026)
+- [How to remove dark circles and eye bags in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/remove-dark-circles-photoshop/): by hand with the Healing Brush, Clone Stamp in Lighten mode or a masked Curves layer, then the Totonoe Portrait sliders for many photos
+- [How to remove flyaway and stray hairs in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/): Spot Healing or Remove tool on plain backgrounds, Clone Stamp in Lighten or Darken mode near hair, and the Flyaway slider
+- [How to remove wrinkles in Photoshop and keep the skin texture](https://fukudafukuo.github.io/totonoe/en/portrait/remove-wrinkles-photoshop/): Healing Brush at 40 to 60% opacity or dodge and burn on a 50% gray layer, and the Wrinkles tab
+- [How to batch retouch portraits in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/batch-retouch-photoshop/): actions with Batch or Image Processor, why recorded brush strokes miss faces, and Retouch all in Totonoe Portrait
+- [Video (English, 1:20)](https://youtu.be/TYWY753ybPU): the cost difference from Evoto, how it works, before and after photos
+- [Video (English, 1:15)](https://youtu.be/m2wngiz61Gw): retouching one portrait with one click, then the photos in a folder, shown on the real Photoshop screen
+- vs PortraitPro 27 Studio: body retouching is a separate PortraitPro product (PortraitPro Body 3 Studio, ¥7,980 in Japan); Totonoe Portrait has body and hand tabs in the same plugin. PortraitPro suits people who add makeup or lighting, replace backgrounds, or work on Windows
+- vs Retouch4me: its photo plugins are sold one by one from US$145 each, or together for US$169 a year (2,400 credits); Totonoe Portrait has seven tabs for US$65. Retouch4me suits people who need one kind of correction, or work on Windows
+- vs Portraiture: a skin smoothing plugin, US$249.95 for Photoshop; Totonoe Portrait also retouches wrinkles, eyes, face shape, body, hands and hair. Portraiture suits people who only smooth skin, also use Affinity or Lightroom Classic, or work on Windows
+- vs Luminar Neo: a photo editor for all kinds of photos (one-time desktop license ¥14,980 in Japan on December 29, 2026, shown as reduced from ¥53,920; Totonoe Portrait is ¥10,000 there); Totonoe Portrait only retouches people. Luminar Neo suits people who also edit landscapes or RAW files, or work on Windows
+- vs ON1 Portrait AI: US$29.99 (regular US$69.99), cheaper than Totonoe Portrait; its product page does not list body, hand or hair retouching. It suits people who only retouch faces, or work on Windows
+- vs Fotoreto: a photo editor for the browser, Mac, Windows and phones; Premium is a one-time US$19.99, less than Totonoe Portrait. Its official pages do not mention a Photoshop plugin; Totonoe Portrait works in a Photoshop panel, puts the result on a new layer, and has controls for redness and finger joint creases on the hands, and for forehead and neck lines (checked on the official site on December 29, 2026)
+- [Full version (Gumroad, US$65, price for the first 50 copies)](https://hukkuu.gumroad.com/l/totonoe-portrait)
+- [Free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-portrait-trial): same features as the full version, with a diagonal watermark on the result
+- Requirements: macOS 13.4 or later, Photoshop 2025 (26.0) or later, RGB images at 8 or 16 bits per channel
+- Tested on: a Mac with M2 Max and Photoshop 2027 (28.0), and an M2 MacBook Air with Photoshop 2026. Not tested on Intel Macs or Photoshop 2025
+- Processing: photos are analyzed and retouched on your Mac and are never uploaded

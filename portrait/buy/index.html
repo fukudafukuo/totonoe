@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- 体験版プラグインの購入ボタンが開くページ。公開先は site/lp/portrait/buy/index.html。サイトマップには入れない -->
+<meta name="robots" content="noindex, follow">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DPGWX3PMB1"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DPGWX3PMB1');
+</script>
+<title>Get the full version | Totonoe Portrait</title>
+<meta name="theme-color" content="#0e0c1d">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<style>
+*{box-sizing:border-box;margin:0}
+body{background:#0e0c1d;color:#eceaf6;font:16px/1.7 "Hiragino Sans","Noto Sans JP",system-ui,sans-serif;min-height:100vh}
+a{color:inherit}
+.in{max-width:1080px;margin:auto;padding:28px 24px 72px}
+.br{font-weight:700;text-decoration:none}
+h1{font-size:clamp(34px,7vw,76px);line-height:1.1;margin:56px 0 40px;font-weight:800;letter-spacing:-.02em}
+.g{display:flex;gap:16px;flex-wrap:wrap}
+.c{flex:1 1 320px;padding:28px;background:#1b1832;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.c.on{background:#6d4de6;order:-1}
+.c h2{font-size:22px;line-height:1.4}
+.p{font-size:44px;font-weight:800;line-height:1}
+.b{display:inline-block;background:#eceaf6;color:#0e0c1d;font-weight:700;padding:14px 22px;text-decoration:none}
+.b:focus-visible,a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.c p{font-size:14px}
+</style>
+</head>
+<body>
+<div class="in">
+<a class="br" id="home" href="../../en/portrait/">Totonoe Portrait</a>
+<h1 id="h">Get the full version</h1>
+<div class="g">
+<section class="c on" data-l="en" lang="en"><h2>Buy in English (Gumroad)</h2><div class="p">US$65</div><a class="b" href="https://hukkuu.gumroad.com/l/totonoe-portrait?utm_source=plugin&amp;utm_medium=referral&amp;utm_campaign=portrait_trial_button" rel="noopener">Buy on Gumroad</a><p>One-time purchase. Plugin for Photoshop, Mac only. After you install the full version, the diagonal watermark no longer appears.</p></section>
+<section class="c" data-l="ja" lang="ja"><h2>日本語で購入（BOOTH）</h2><div class="p">¥10,000</div><a class="b" href="https://totonoe-plugin.booth.pm/items/9548168" rel="noopener">BOOTH で購入</a><p>買い切りです。Photoshop 用のプラグインで、Mac 専用です。製品版をインストールすると、斜めの透かしが表示されなくなります。BOOTH で購入するには pixiv アカウントが必要です。</p></section>
+</div>
+</div>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang');
+  var l=q==='ja'||q==='en'?q:(/^ja/i.test(navigator.language||'')?'ja':'en');
+  if(l==='en')return;
+  document.documentElement.lang='ja';
+  document.title='製品版の購入 | Totonoe Portrait';
+  document.getElementById('h').textContent='製品版を購入';
+  document.getElementById('home').href='../../portrait/';
+  document.querySelectorAll('.c').forEach(function(c){c.classList.toggle('on',c.dataset.l==='ja')});
+})();
+</script>
+<script src="../../assets/track.js" defer></script>
+</body>
+</html>
