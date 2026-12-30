@@ -130,7 +130,7 @@
 
 ## Totonoe Portrait（Photoshop 用、別の製品）
 
-> Photoshopで使うAI人物レタッチプラグイン。写真の中の顔、肌、髪、手、体をAIが見つけ、肌、シワ、顔の形、目と口、体、手、髪を補正する。ボタンを1つ押すと、結果が新しいレイヤーに作られ、元のレイヤーは変わらない。現在はMac専用で、Windows版は開発中。買い切り（最初の50本は¥10,000）で、1枚ごとの料金も枚数の制限もない。無料体験版あり。
+> Photoshopで使うAI人物レタッチプラグイン。写真の中の顔、肌、髪、手、体をAIが見つけ、肌、シワ、顔の形、目と口、体、手、髪を補正する。ボタンを1つ押すと、結果が新しいレイヤーに作られ、元のレイヤーは変わらない。現在はMac専用で、Windows版は開発中。買い切り（永続ライセンス。最初の50本は¥10,000）で、月額の料金も、1枚ごとの料金も、枚数の制限もない。肌、輪郭、体型、手、アホ毛、髪の色の補正が1本に入っていて、追加で買うものはない。無料体験版あり。
 
 - [製品ページ](https://fukudafukuo.github.io/totonoe/portrait/): 補正前と補正後の写真、できること、使い方、動作環境、価格、よくある質問
 - [Evotoとの比較（料金と機能の違い、乗り換え方）](https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/): Evotoは人物を補正した写真1枚の書き出しにチケット1枚、Totonoe Portraitは買い切りで枚数の制限なし。1年200枚を3年なら、Evotoはいちばん安くなる買い方で ¥20,100、Totonoe Portraitは ¥10,000。2年だけ使って合計200枚までなら、¥7,500のパック1つで足りるEvotoのほうが安い。何百枚もの写真の色、背景、人物の補正を、1つのアプリでまとめて済ませたい人にはEvotoが合う（Evotoの情報は2026年12月29日に公式サイトで確認）
@@ -151,7 +151,7 @@
 - 発売日: 2026年12月29日。現在のバージョンは 1.1.0
 - 処理: 写真の解析と補正はMacの中で行い、写真を外部に送らない
 
-> Totonoe Portrait is an AI portrait retouching plugin for Photoshop. It finds the face, skin, hair, hands and body in the photo, and retouches skin, wrinkles, face shape, eyes and mouth, body, hands and hair. One click creates the result on a new layer, and the original layer is not changed. Mac only for now; a Windows version is in development. One-time purchase (US$65 for the first 50 copies), no credits, no limit on the number of photos, free trial available.
+> Totonoe Portrait is an AI portrait retouching plugin for Photoshop. It finds the face, skin, hair, hands and body in the photo, and retouches skin, wrinkles, face shape, eyes and mouth, body, hands and hair. One click creates the result on a new layer, and the original layer is not changed. Mac only for now; a Windows version is in development. One-time purchase with a perpetual license (US$65 for the first 50 copies): no subscription, no credits, no per-photo fee and no limit on the number of photos. Skin, face shape, body shape, hands, flyaway hair and hair color are all in the one plugin, and there are no add-ons to buy. Free trial available.
 
 - Released December 29, 2026. The current version is 1.1.0
 - Hair color: skin and face retouching work whatever the hair color is. The Hue, Saturation and Brightness sliders in the Hair tab change the color of hair and wigs (from version 1.1.0). Black hair cannot be turned blond or pink. Some of the original color may stay in bangs, in fine ends, and where the hair reflects on the skin. An object of a similar color near the hair may take on the new color. When the person is small in the photo, a green or other brightly colored wig may not be found, and some of the hair color may spill onto the face. On dark or strongly colored backgrounds, Flyaway may leave some fine light hairs
