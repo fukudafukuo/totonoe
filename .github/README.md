@@ -16,7 +16,9 @@ Totonoe Skin Retouch finds skin by color, smooths it and keeps the texture. The 
 
 ## Totonoe Portrait
 
-Totonoe Portrait works in Photoshop 2025 or later on a Mac. AI finds the face, skin, hair, hands and body in the photo, and one click retouches them on a new layer. It can also retouch every open photo or a folder of JPEG, TIFF and PSD files. It is a one-time purchase with no credits. The free trial has every feature and adds a diagonal stripe watermark.
+Totonoe Portrait is an AI portrait retouching plugin for Photoshop 2025 or later on a Mac. AI finds the face, skin, hair, hands and body in the photo, and one click retouches them on a new layer. Skin, wrinkles, face shape, body shape, hands, flyaway hair and hair color all have their own controls in the one plugin, and there are no add-ons to buy. It can also retouch every open photo or a folder of JPEG, TIFF and PSD files.
+
+It is a one-time purchase (US$65 for the first 50 copies) with a perpetual license: no subscription, no credits, and no limit on the number of photos. The free trial has every feature and adds a diagonal stripe watermark.
 
 - [Totonoe Portrait for Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/)
 - [How to install and use Totonoe Portrait](https://fukudafukuo.github.io/totonoe/en/portrait/guide/)
