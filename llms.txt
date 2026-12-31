@@ -201,6 +201,7 @@
 > Premiere ProとAfter Effects用の、動画の小顔補正プラグイン。クリップに当てると、写っている顔を見つけて、顔の動きに合わせて輪郭を整える。顔の指定やトラッキングの作業も、クリップごとに解析が終わるのを待つ時間も要らない。顔の幅、あごの線、エラ、目、鼻、口、額の形と、目の下のクマ、歯、白目を、1つのエフェクトで調整できる。今はMac専用。¥9,800の買い切りで、月額の料金はかからず、補正できる映像の長さにも制限はない。無料体験版あり。
 
 - [製品ページ](https://fukudafukuo.github.io/totonoe/face-shape/): 補正前と補正後の見本、できること、苦手な場面、動作環境、価格、よくある質問
+- [使い方の動画（日本語、1分32秒）](https://youtu.be/KE-AdKUNPLc): クリップにエフェクトを当て、細くする強さを選び、ほかのクリップに貼り付けて書き出すまでの操作と、補正されない場面
 - [使い方](https://fukudafukuo.github.io/totonoe/face-shape/guide/): インストールの手順と、全項目の説明
 - [Evoto Videoの代わりに顔の形を直す買い切りプラグイン](https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/): Evoto Videoは年契約で、書き出すときに、人物を補正したクリップ1秒につき1 vCreditを使う。日本からの表示では、1年の料金はStarterが7,533円（補正できる長さの目安は約7分）、Maxが97,511円（約160分）で、どちらも「10% OFF」と表示された金額。補正の処理はクラウドで行う。Premiere Pro、DaVinci Resolve Studio、Final Cut Pro用のプラグインもある。Totonoe Face Shapeは買い切りで、映像をMacの中で処理する。肌、メイク、体型、色まで1つで直したい人には、Totonoe Face ShapeよりEvoto Videoが合う。Windowsの人は、Evoto Videoのほかに、Windowsに対応した買い切りのプラグインも選べる（Evoto Videoの情報は公式サイトの記載、2026年12月29日確認）
 - [Premiere Proの小顔補正プラグインの比較](https://fukudafukuo.github.io/totonoe/face-shape/compare/): Premiere Proで顔の形を変えられる14の製品の価格、対応するパソコン、編集ソフト、顔の形の項目、解析の手順、体験版の条件を表にした。無料の火燵とBetterFace、Windowsで使えるCosMake Face、Super Retouch、CineSkin Proも載せている。公式ページで2026年12月30日に確認した（Evoto Videoは12月29日）。作ったのはTotonoe Face Shapeの開発元
@@ -238,6 +239,7 @@
 > Totonoe Face Shape is a face reshaping plugin for Premiere Pro and After Effects. Put it on a clip, and it finds the faces in the shot and follows them as they move. You do not pick a face, run a tracker or wait for each clip to be analyzed. One effect adjusts face width, jawline, jaw corners, eyes, nose, mouth and forehead, plus dark circles, teeth and eye whites. Mac only for now. One-time purchase, US$59, with no subscription and no limit on minutes. Free trial available.
 
 - [English product page](https://fukudafukuo.github.io/totonoe/en/face-shape/): before and after images, features, weak spots, system requirements, price, FAQ
+- [Video (English, 1:21)](https://youtu.be/BLCmqAdpbp8): putting the effect on a clip, choosing how slim, pasting it onto other clips and exporting, and the shots it does not adjust
 - [Install and use guide](https://fukudafukuo.github.io/totonoe/en/face-shape/guide/): installation, every control, fixes
 - [How to slim a face in video](https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/): Premiere Pro has no dedicated face slimming effect. For one shot, use Liquify in After Effects with Face Tracking (Detailed Features) and link Distortion Mesh Offset to the nose; where that breaks; and a plugin on the timeline for many cuts (checked December 29, 2026)
 - [How to whiten teeth in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/): Premiere Pro has no one-click teeth whitening effect. Mask the mouth, track the mask, lower yellow with Hue vs Sat and raise the brightness slightly; the same in Color mode in Premiere Pro 27 and in After Effects; plugins with tools for teeth (checked December 29, 2026)
