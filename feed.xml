@@ -2,11 +2,43 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2026-12-31T09:28:57+09:00</updated>
+  <updated>2026-12-31T09:35:39+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/face-shape/</id>
+    <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
+    <published>2026-12-29T23:26:55+09:00</published>
+    <updated>2026-12-31T09:35:39+09:00</updated>
+    <summary>Premiere ProとAfter Effectsのタイムラインで、動画の顔の幅、あごの線、エラ、目の大きさ、クマ、歯、白目を整える小顔補正（小顔加工・輪郭補正）プラグイン。Mac専用、¥9,800の買い切り。透かし入りの無料体験版があります。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/</id>
+    <title>Evoto Videoの代わりに顔の形を直す買い切りプラグイン｜料金と使い方の違い</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/"/>
+    <published>2026-12-29T23:26:55+09:00</published>
+    <updated>2026-12-31T09:35:39+09:00</updated>
+    <summary>Evoto Videoは年契約で、人物を補正した長さに応じてvCreditsを使います。¥9,800の買い切りで使えるTotonoe Face Shapeとの違いを、料金、Premiere Proでの使い方、処理する場所、直せる所に分けて比べ、どちらが合うかをまとめました。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/face-shape/compare/</id>
+    <title>Premiere Proの小顔補正プラグイン比較【2027年】価格と対応OSの一覧</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/compare/"/>
+    <published>2026-12-30T08:46:10+09:00</published>
+    <updated>2026-12-31T09:35:39+09:00</updated>
+    <summary>Premiere Proの小顔補正プラグインを、価格、MacとWindowsの対応、解析の手順、体験版の条件で比較しました。無料の火燵とBetterFace、有料のCosMake FaceやTotonoe Face Shapeなどを掲載しています。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/face-shape/guide/</id>
+    <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
+    <published>2026-12-29T23:26:55+09:00</published>
+    <updated>2026-12-31T09:35:39+09:00</updated>
+    <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
+  </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/</id>
     <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
@@ -72,28 +104,12 @@
     <summary>Three ways to lighten dark circles and eye bags in Photoshop by hand: Healing Brush, Clone Stamp in Lighten mode and Curves. Keep the lower lid shape.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/face-shape/</id>
-    <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
-    <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Premiere ProとAfter Effectsのタイムラインで、動画の顔の幅、あごの線、エラ、目の大きさ、クマ、歯、白目を整える小顔補正（小顔加工・輪郭補正）プラグイン。Mac専用、¥9,800の買い切り。透かし入りの無料体験版があります。</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/</id>
     <title>Face Reshaping Plugin for Premiere Pro &amp; AE | Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
     <updated>2026-12-31T09:28:57+09:00</updated>
     <summary>Slim and reshape a face in video in Premiere Pro and After Effects: face width, jawline, eyes, dark circles, teeth. Mac only, one-time purchase, free trial.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/</id>
-    <title>Evoto Videoの代わりに顔の形を直す買い切りプラグイン｜料金と使い方の違い</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/"/>
-    <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Evoto Videoは年契約で、人物を補正した長さに応じてvCreditsを使います。¥9,800の買い切りで使えるTotonoe Face Shapeとの違いを、料金、Premiere Proでの使い方、処理する場所、直せる所に分けて比べ、どちらが合うかをまとめました。</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/evoto-video/</id>
@@ -104,28 +120,12 @@
     <summary>Evoto Video is a yearly plan that uses vCredits for the length you retouch. Compare it with a one-time face reshaping plugin for Premiere Pro on Mac.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/face-shape/compare/</id>
-    <title>Premiere Proの小顔補正プラグイン比較【2027年】価格と対応OSの一覧</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/compare/"/>
-    <published>2026-12-30T08:46:10+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Premiere Proの小顔補正プラグインを、価格、MacとWindowsの対応、解析の手順、体験版の条件で比較しました。無料の火燵とBetterFace、有料のCosMake FaceやTotonoe Face Shapeなどを掲載しています。</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/compare/</id>
     <title>Face Reshaping Plugins for Premiere Pro Compared (2027)</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/compare/"/>
     <published>2026-12-30T08:46:10+09:00</published>
     <updated>2026-12-31T09:28:57+09:00</updated>
     <summary>Face reshaping plugins for Premiere Pro by price, Mac or Windows and trial. Kotatsu and BetterFace are free; Super Retouch, Totonoe and others are paid.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/face-shape/guide/</id>
-    <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
-    <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/guide/</id>

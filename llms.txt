@@ -200,8 +200,8 @@
 - [使い方](https://fukudafukuo.github.io/totonoe/face-shape/guide/): インストールの手順と、全項目の説明
 - [Evoto Videoの代わりに顔の形を直す買い切りプラグイン](https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/): Evoto Videoは年契約で、書き出すときに、人物を補正したクリップ1秒につき1 vCreditを使う。日本からの表示では、1年の料金はStarterが7,533円（補正できる長さの目安は約7分）、Maxが97,511円（約160分）で、どちらも「10% OFF」と表示された金額。補正の処理はクラウドで行う。Premiere Pro、DaVinci Resolve Studio、Final Cut Pro用のプラグインもある。Totonoe Face Shapeは買い切りで、映像をMacの中で処理する。肌、メイク、体型、色まで1つで直したい人には、Totonoe Face ShapeよりEvoto Videoが合う。Windowsの人は、Evoto Videoのほかに、Windowsに対応した買い切りのプラグインも選べる（Evoto Videoの情報は公式サイトの記載、2026年12月29日確認）
 - [Premiere Proの小顔補正プラグインの比較](https://fukudafukuo.github.io/totonoe/face-shape/compare/): Premiere Proで顔の形を変えられる14の製品の価格、対応するパソコン、編集ソフト、顔の形の項目、解析の手順、体験版の条件を表にした。無料の火燵とBetterFace、Windowsで使えるCosMake Face、Super Retouch、CineSkin Proも載せている。公式ページで2026年12月30日に確認した（Evoto Videoは12月29日）。作ったのはTotonoe Face Shapeの開発元
-- [製品版（BOOTH、¥9,800）](https://booth.pm/items/9579947)
-- [無料体験版（BOOTH）](https://booth.pm/items/9579944): 機能にも使える日数にも制限はない。映像に「Totonoe Face Shape Trial」という斜めの半透明の文字が入る
+- [製品版（BOOTH、¥9,800）](https://totonoe-plugin.booth.pm/items/9579947)
+- [無料体験版（BOOTH）](https://totonoe-plugin.booth.pm/items/9579944): 機能にも使える日数にも制限はない。映像に「Totonoe Face Shape Trial」という斜めの半透明の文字が入る
 - 呼び方: 小顔加工、小顔補正、顔加工、顔補正、輪郭補正と呼ばれる処理を、撮影した動画に編集の段階でかける。スマートフォン用のアプリはない
 - 形の項目（-100から+100）: Face（顔の幅）、V-Shape（あごの線）、Jaw（エラ）、Jaw Length（あごの長さ）、Cheekbones（頬骨）、Eye Size（目の大きさ）、Nose Width（小鼻の幅）、Nose Length（鼻の長さ）、Mouth Size（口の大きさ）、Forehead Height（額の高さ）
 - 目元と歯の項目（0から100）: Under Eye（目の下のクマを薄くする）、Teeth Whiten（歯の黄みを抑えて少し明るくする）、Eye Whiten（白目の赤みと黄みを抑えて少し明るくする）。口を閉じているときの歯と、目を閉じているときの白目は変わらない
