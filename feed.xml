@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2026-12-31T22:41:31+09:00</updated>
+  <updated>2026-12-31T23:21:09+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
@@ -12,7 +12,7 @@
     <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Premiere ProとAfter Effectsのタイムラインで、動画の顔の幅、あごの線、エラ、目の大きさ、クマ、歯、白目を整える小顔補正（小顔加工・輪郭補正）プラグイン。Mac専用、¥9,800の買い切り。透かし入りの無料体験版があります。</summary>
   </entry>
   <entry>
@@ -20,7 +20,7 @@
     <title>Face Reshaping Plugin for Premiere Pro &amp; AE | Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Slim and reshape a face in video in Premiere Pro and After Effects: face width, jawline, eyes, dark circles, teeth. Mac only, one-time purchase, free trial.</summary>
   </entry>
   <entry>
@@ -28,7 +28,7 @@
     <title>Evoto Videoの代わりに顔の形を直す買い切りプラグイン｜料金と使い方の違い</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Evoto Videoは年契約で、人物を補正した長さに応じてvCreditsを使います。¥9,800の買い切りで使えるTotonoe Face Shapeとの違いを、料金、Premiere Proでの使い方、処理する場所、直せる所に分けて比べ、どちらが合うかをまとめました。</summary>
   </entry>
   <entry>
@@ -36,7 +36,7 @@
     <title>Evoto Video Alternative for Face Reshaping: Buy Once, Mac</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/evoto-video/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Evoto Video is a yearly plan that uses vCredits for the length you retouch. Compare it with a one-time face reshaping plugin for Premiere Pro on Mac.</summary>
   </entry>
   <entry>
@@ -44,7 +44,7 @@
     <title>Premiere Proの小顔補正プラグイン比較【2027年】価格と対応OSの一覧</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/compare/"/>
     <published>2026-12-30T08:46:10+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Premiere Proの小顔補正プラグインを、価格、MacとWindowsの対応、解析の手順、体験版の条件で比較しました。無料の火燵とBetterFace、有料のCosMake FaceやTotonoe Face Shapeなどを掲載しています。</summary>
   </entry>
   <entry>
@@ -52,7 +52,7 @@
     <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
   </entry>
   <entry>
@@ -60,7 +60,7 @@
     <title>Totonoe Face Shape Guide: Install, Controls and Fixes</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/guide/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Install Totonoe Face Shape in Premiere Pro or After Effects on a Mac, slim a face with Face, V-Shape and Jaw, look up every control and fix common problems.</summary>
   </entry>
   <entry>
@@ -68,8 +68,16 @@
     <title>How to Slim a Face in Video: Premiere Pro &amp; After Effects</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/"/>
     <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T22:41:31+09:00</updated>
+    <updated>2026-12-31T23:21:09+09:00</updated>
     <summary>Premiere Pro has no built-in face slimming tool. Learn the After Effects Liquify method with face tracking, where it breaks, and how a plugin handles many cuts.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
+    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2026-12-31T23:21:09+09:00</updated>
+    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/compare/</id>
@@ -78,14 +86,6 @@
     <published>2026-12-30T08:46:10+09:00</published>
     <updated>2026-12-31T22:00:51+09:00</updated>
     <summary>Face reshaping plugins for Premiere Pro by price, Mac or Windows and trial. Kotatsu and BetterFace are free; Super Retouch, Totonoe and others are paid.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
-    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T22:00:51+09:00</updated>
-    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/</id>
