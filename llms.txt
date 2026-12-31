@@ -149,6 +149,7 @@
 - [使い方の動画（日本語、1分29秒）](https://youtu.be/_qW0g6DsABw): 写真を開いて補正し、スライダーとレイヤーマスクで調整し、設定をボタンに登録するまでの操作
 - [まとめて補正の動画（日本語、1分17秒）](https://youtu.be/CDYXKHSunFY): 1枚の補正から、フォルダの写真を同じ設定で補正するところまでを、実際のPhotoshopの画面で紹介
 - [Photoshopでアホ毛を消す方法の動画（日本語、1分27秒）](https://youtu.be/65sePy1a21k): スポット修復ブラシツール、削除ツール、コピースタンプツールの「比較(明)」と「比較(暗)」、「ゆがみ」の使い分けと、Totonoe Portraitで消す方法
+- [Photoshopの「肌をスムーズに」が一時的に無効になるときの直し方の動画（日本語、1分30秒）](https://youtu.be/g_sdNvO2sV0): Photoshopの更新、「PluginData」フォルダーの名前の変更とフィルターの再ダウンロード、表示が消えないときの方法
 - [製品版（BOOTH、¥10,000、最初の50本の価格）](https://totonoe-plugin.booth.pm/items/9548168)
 - [無料体験版（BOOTH）](https://totonoe-plugin.booth.pm/items/9548158): 機能は製品版と同じ。結果の画像に斜めの透かしが入る
 - 動作環境: macOS 13.4以降、Photoshop 2025（26.0）以降。RGBの8bitと16bitの画像
@@ -182,6 +183,7 @@
 - [How to batch retouch portraits in Photoshop](https://fukudafukuo.github.io/totonoe/en/portrait/batch-retouch-photoshop/): actions with Batch or Image Processor, why recorded brush strokes miss faces, and Retouch all in Totonoe Portrait
 - [Video (English, 1:20)](https://youtu.be/TYWY753ybPU): the cost difference from Evoto, how it works, before and after photos
 - [Video (English, 1:15)](https://youtu.be/m2wngiz61Gw): retouching one portrait with one click, then the photos in a folder, shown on the real Photoshop screen
+- [Video (English, 1:12)](https://youtu.be/nxFJuI0LiOo): how to fix the “We’ve temporarily disabled this filter because of an error” message in Photoshop’s Skin Smoothing filter
 - vs PortraitPro 27 Studio: body retouching is a separate PortraitPro product (PortraitPro Body 3 Studio, ¥7,980 in Japan); Totonoe Portrait has body and hand tabs in the same plugin. PortraitPro suits people who add makeup or lighting, replace backgrounds, or work on Windows
 - vs Retouch4me: its photo plugins are sold one by one from US$145 each, or together for US$169 a year (2,400 credits); Totonoe Portrait has seven tabs for US$65. Retouch4me suits people who need one kind of correction, or work on Windows
 - vs Portraiture: a skin smoothing plugin, US$249.95 for Photoshop; Totonoe Portrait also retouches wrinkles, eyes, face shape, body, hands and hair. Portraiture suits people who only smooth skin, also use Affinity or Lightroom Classic, or work on Windows
