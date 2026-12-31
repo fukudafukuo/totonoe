@@ -2,17 +2,121 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2026-12-31T09:35:39+09:00</updated>
+  <updated>2026-12-31T09:49:37+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
   <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/</id>
+    <title>AIで人物をレタッチするPhotoshopプラグイン Totonoe Portrait（Mac専用・買い切り）</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/"/>
+    <published>2026-12-28T15:59:43+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>写真の中の顔、肌、髪、手、体をAIが見つけて補正する、Mac用のPhotoshopプラグインです。肌、シワ、輪郭、体型、手、アホ毛を1本で補正できます。買い切りで、月額の料金も枚数の制限もありません。無料体験版あり。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/</id>
+    <title>Totonoe Portrait: AI portrait retouching plugin for Photoshop (Mac, one-time purchase)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/"/>
+    <published>2026-12-28T15:59:43+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>AI portrait retouching plugin for Photoshop on Mac: skin, face shape, flyaway hair, hands and body in one plugin. One-time purchase, no subscription or credits.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/</id>
+    <title>Evotoの代わりに使える買い切りのPhotoshopプラグイン｜料金と機能の違い</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evotoは、人物を補正した写真1枚の書き出しにチケットを1枚使います。Totonoe Portraitは¥10,000の買い切りで、枚数の制限も期限もなく、フォルダの写真もまとめて補正できます。枚数別の費用、機能の違い、乗り換えの手順を載せています。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/</id>
+    <title>Evoto Alternative for Photoshop: One-Time Purchase, No Credits</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evoto uses one credit per portrait you export. Totonoe Portrait is a US$65 one-time Photoshop plugin for Mac: no credits, one photo or a whole folder.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/</id>
+    <title>EvotoはPhotoshopのプラグインとして使える？連携の方法と代わりのプラグイン</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/"/>
+    <published>2026-12-29T15:12:50+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evotoは単体のアプリで、公式サイトにPhotoshop用プラグインの案内は見つかりませんでした。Evotoで補正した写真をPhotoshopで仕上げる手順と、Photoshopの中で人物を補正できるプラグインを載せています。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/evoto-free/</id>
+    <title>Evotoは無料で使える？無料チケットのもらい方と書き出しの料金</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-free/"/>
+    <published>2026-12-31T09:49:37+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evotoの編集は無料で、人物を補正した写真を書き出すときは1枚につきチケットを1枚使います。無料のチケットをもらう2つの方法、7日間の無料体験のあとに自動で請求される条件、体験のあとの選び方をまとめました。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/</id>
+    <title>Is There an Evoto Plugin for Photoshop? What to Use Instead</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/"/>
+    <published>2026-12-29T15:12:50+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evoto is a separate app, and its official site does not mention a Photoshop plugin. How to use Evoto with Photoshop, and plugins that retouch portraits in it.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/compare/</id>
+    <title>買い切りで使えるPhotoshopの人物レタッチプラグイン比較｜PortraitPro・Retouch4me・Portraitureとの違い</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/compare/"/>
+    <published>2026-12-29T12:41:39+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Photoshopで使える買い切りのAI人物レタッチを、価格と補正できる部分で比べました。Totonoe Portrait、PortraitPro 27 Studio、Luminar Neo、Retouch4me、Portraiture、ON1 Portrait AI。2026年12月29日の公式情報です。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/compare/</id>
+    <title>One-Time Purchase Portrait Retouching Plugins for Photoshop Compared: PortraitPro, Retouch4me, Portraiture</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/compare/"/>
+    <published>2026-12-29T12:41:39+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Six one-time purchase portrait retouching plugins for Photoshop, compared by price and features: PortraitPro, Retouch4me, Portraiture, Luminar Neo and more.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/portrait/guide/</id>
+    <title>Totonoe Portraitの入れ方と使い方｜Photoshopの人物レタッチプラグイン</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/guide/"/>
+    <published>2026-12-29T12:41:39+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Totonoe PortraitをMacのPhotoshopに入れる手順と、写真を補正してPSDで保存するまでの使い方、7つのタブの全項目で変わる内容、うまくいかないときの直し方を説明するページです。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/</id>
+    <title>Photoshop Skin Smoothing Not Working or Temporarily Disabled: Fix</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Photoshop says Skin Smoothing is temporarily disabled because of an error? Reset the Neural Filters folder, try another version, or smooth skin by hand.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-pricing/</id>
+    <title>Evoto Pricing: Credits, Cost per Photo and When They Expire</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-pricing/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Evoto uses one credit per retouched portrait you export. Pack and annual plan prices in US dollars, cost per credit, and when credits expire.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-free/</id>
+    <title>Is Evoto Free? What You Can Do Without Paying</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-free/"/>
+    <published>2026-12-31T09:49:37+09:00</published>
+    <updated>2026-12-31T09:49:37+09:00</updated>
+    <summary>Editing in Evoto is free, and a normal export uses one credit. How the 7-day trial with 50 credits works, what needs no credit, and your options after.</summary>
+  </entry>
+  <entry>
     <id>https://fukudafukuo.github.io/totonoe/face-shape/</id>
     <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:35:39+09:00</updated>
+    <updated>2026-12-31T09:35:47+09:00</updated>
     <summary>Premiere ProとAfter Effectsのタイムラインで、動画の顔の幅、あごの線、エラ、目の大きさ、クマ、歯、白目を整える小顔補正（小顔加工・輪郭補正）プラグイン。Mac専用、¥9,800の買い切り。透かし入りの無料体験版があります。</summary>
   </entry>
   <entry>
@@ -20,7 +124,7 @@
     <title>Evoto Videoの代わりに顔の形を直す買い切りプラグイン｜料金と使い方の違い</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:35:39+09:00</updated>
+    <updated>2026-12-31T09:35:47+09:00</updated>
     <summary>Evoto Videoは年契約で、人物を補正した長さに応じてvCreditsを使います。¥9,800の買い切りで使えるTotonoe Face Shapeとの違いを、料金、Premiere Proでの使い方、処理する場所、直せる所に分けて比べ、どちらが合うかをまとめました。</summary>
   </entry>
   <entry>
@@ -28,7 +132,7 @@
     <title>Premiere Proの小顔補正プラグイン比較【2027年】価格と対応OSの一覧</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/compare/"/>
     <published>2026-12-30T08:46:10+09:00</published>
-    <updated>2026-12-31T09:35:39+09:00</updated>
+    <updated>2026-12-31T09:35:47+09:00</updated>
     <summary>Premiere Proの小顔補正プラグインを、価格、MacとWindowsの対応、解析の手順、体験版の条件で比較しました。無料の火燵とBetterFace、有料のCosMake FaceやTotonoe Face Shapeなどを掲載しています。</summary>
   </entry>
   <entry>
@@ -36,7 +140,7 @@
     <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T09:35:39+09:00</updated>
+    <updated>2026-12-31T09:35:47+09:00</updated>
     <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
   </entry>
   <entry>
@@ -152,14 +256,6 @@
     <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/</id>
-    <title>Totonoe Portrait: AI portrait retouching plugin for Photoshop (Mac, one-time purchase)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/"/>
-    <published>2026-12-28T15:59:43+09:00</published>
-    <updated>2026-12-31T09:28:56+09:00</updated>
-    <summary>AI portrait retouching plugin for Photoshop on Mac: skin, face shape, flyaway hair, hands and body in one plugin. One-time purchase, no subscription or credits.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/guide/</id>
     <title>How to Install and Use Totonoe Portrait, a Portrait Retouching Plugin for Photoshop</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/guide/"/>
@@ -192,28 +288,12 @@
     <summary>Smooth skin in Photoshop four ways: Skin Smoothing, frequency separation, inverted High Pass, or a plugin for folders. Steps and limits for each.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/</id>
-    <title>Photoshop Skin Smoothing Not Working or Temporarily Disabled: Fix</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T09:28:56+09:00</updated>
-    <summary>Photoshop says Skin Smoothing is temporarily disabled because of an error? Reset the Neural Filters folder, try another version, or smooth skin by hand.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-liquify-face-not-detected/</id>
     <title>Photoshop Liquify Face Not Detected? How to Fix It</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-liquify-face-not-detected/"/>
     <published>2026-12-29T12:31:23+09:00</published>
     <updated>2026-12-31T09:28:56+09:00</updated>
     <summary>Liquify says no faces are detected? Turn the photo upright first. Test results at nine angles, greyed out slider fixes and how to reshape by hand.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-pricing/</id>
-    <title>Evoto Pricing: Credits, Cost per Photo and When They Expire</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-pricing/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T09:28:56+09:00</updated>
-    <summary>Evoto uses one credit per retouched portrait you export. Pack and annual plan prices in US dollars, cost per credit, and when credits expire.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/remove-wrinkles-photoshop/</id>
@@ -432,30 +512,6 @@
     <summary>PR 怎么磨皮：用 Lumetri Color 的 HSL Secondary 和负值的 Sharpen 免费磨皮，附视频演示。也可以用能自动选出皮肤的 Premiere 磨皮插件。</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/</id>
-    <title>Evoto Alternative for Photoshop: One-Time Purchase, No Credits</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-alternative/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Evoto uses one credit per portrait you export. Totonoe Portrait is a US$65 one-time Photoshop plugin for Mac: no credits, one photo or a whole folder.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/</id>
-    <title>Is There an Evoto Plugin for Photoshop? What to Use Instead</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/"/>
-    <published>2026-12-29T15:12:50+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Evoto is a separate app, and its official site does not mention a Photoshop plugin. How to use Evoto with Photoshop, and plugins that retouch portraits in it.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/compare/</id>
-    <title>One-Time Purchase Portrait Retouching Plugins for Photoshop Compared: PortraitPro, Retouch4me, Portraiture</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/compare/"/>
-    <published>2026-12-29T12:41:39+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Six one-time purchase portrait retouching plugins for Photoshop, compared by price and features: PortraitPro, Retouch4me, Portraiture, Luminar Neo and more.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/portraitpro-alternative/</id>
     <title>PortraitPro Alternative for Photoshop on Mac, Buy Once</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/portraitpro-alternative/"/>
@@ -478,45 +534,5 @@
     <published>2026-12-29T12:31:23+09:00</published>
     <updated>2026-12-31T09:03:17+09:00</updated>
     <summary>An Imagenomic Portraiture alternative that goes past skin smoothing. Lines, eyes, face, hands and hair in a US$65 one-time Photoshop plugin for Mac.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/portrait/</id>
-    <title>AIで人物をレタッチするPhotoshopプラグイン Totonoe Portrait（Mac専用・買い切り）</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/"/>
-    <published>2026-12-28T15:59:43+09:00</published>
-    <updated>2026-12-31T08:54:38+09:00</updated>
-    <summary>写真の中の顔、肌、髪、手、体をAIが見つけて補正する、Mac用のPhotoshopプラグインです。肌、シワ、輪郭、体型、手、アホ毛を1本で補正できます。買い切りで、月額の料金も枚数の制限もありません。無料体験版あり。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/</id>
-    <title>Evotoの代わりに使える買い切りのPhotoshopプラグイン｜料金と機能の違い</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-30T23:30:25+09:00</updated>
-    <summary>Evotoは、人物を補正した写真1枚の書き出しにチケットを1枚使います。Totonoe Portraitは¥10,000の買い切りで、枚数の制限も期限もなく、フォルダの写真もまとめて補正できます。枚数別の費用、機能の違い、乗り換えの手順を載せています。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/portrait/compare/</id>
-    <title>買い切りで使えるPhotoshopの人物レタッチプラグイン比較｜PortraitPro・Retouch4me・Portraitureとの違い</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/compare/"/>
-    <published>2026-12-29T12:41:39+09:00</published>
-    <updated>2026-12-30T23:30:25+09:00</updated>
-    <summary>Photoshopで使える買い切りのAI人物レタッチを、価格と補正できる部分で比べました。Totonoe Portrait、PortraitPro 27 Studio、Luminar Neo、Retouch4me、Portraiture、ON1 Portrait AI。2026年12月29日の公式情報です。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/portrait/guide/</id>
-    <title>Totonoe Portraitの入れ方と使い方｜Photoshopの人物レタッチプラグイン</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/guide/"/>
-    <published>2026-12-29T12:41:39+09:00</published>
-    <updated>2026-12-30T23:30:25+09:00</updated>
-    <summary>Totonoe PortraitをMacのPhotoshopに入れる手順と、写真を補正してPSDで保存するまでの使い方、7つのタブの全項目で変わる内容、うまくいかないときの直し方を説明するページです。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/</id>
-    <title>EvotoはPhotoshopのプラグインとして使える？連携の方法と代わりのプラグイン</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/"/>
-    <published>2026-12-29T15:12:50+09:00</published>
-    <updated>2026-12-30T00:33:54+09:00</updated>
-    <summary>Evotoは単体のアプリで、公式サイトにPhotoshop用プラグインの案内は見つかりませんでした。Evotoで補正した写真をPhotoshopで仕上げる手順と、Photoshopの中で人物を補正できるプラグインを載せています。</summary>
   </entry>
 </feed>
