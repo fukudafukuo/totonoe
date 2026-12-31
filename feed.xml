@@ -2,17 +2,89 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2026-12-31T10:18:41+09:00</updated>
+  <updated>2026-12-31T16:30:02+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
   <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/</id>
+    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
+    <published>2026-11-07T03:26:43+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/</id>
+    <title>DaVinci Resolve Skin Smoothing Plugins Compared (2026)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/"/>
+    <published>2026-11-29T14:52:01+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>DaVinci Resolve skin smoothing plugins compared: 10 options with price, license, OS, free version of Resolve and trial. Includes Studio's Face Refinement and Beauty Box.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/resolve/</id>
+    <title>Skin Smoothing Plugin for DaVinci Resolve (Mac) | Totonoe</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/resolve/"/>
+    <published>2026-11-14T20:48:39+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Totonoe Skin Retouch for DaVinci Resolve: an OpenFX plugin that detects skin by color and smooths it while keeping texture. Mac only. One-time purchase, free trial. Checked on the free version, 20.3.2.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/</id>
+    <title>How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/"/>
+    <published>2026-12-07T15:05:46+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/zh-hans/</id>
+    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮插件（Mac／Windows，买断制，免费试用）</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
+    <published>2026-12-07T11:19:31+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>适用于 Premiere Pro 和 After Effects 的磨皮插件。自动识别肤色，改善皮肤粗糙、泛红、油光和肤色不均，同时保留轮廓与质感。买断制，可免费试用，支持 Mac 和 Windows。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/zh-hant/</id>
+    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮外掛（Mac／Windows，買斷制，免費試用）</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://fukudafukuo.github.io/totonoe/zh-hant/"/>
+    <published>2026-12-07T11:19:31+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>適用於 Premiere Pro 和 After Effects 的磨皮外掛。自動辨識膚色，改善皮膚粗糙、泛紅、油光和膚色不均，同時保留輪廓與質感。買斷制，可免費試用，支援 Mac 和 Windows。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/de/</id>
+    <title>Totonoe Skin Retouch | Hautretusche-Plugin für Premiere Pro und After Effects (Einmalkauf, kostenlose Testversion)</title>
+    <link rel="alternate" type="text/html" hreflang="de" href="https://fukudafukuo.github.io/totonoe/de/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Hautretusche-Plugin für Premiere Pro und After Effects. Erkennt Haut und gleicht Rötungen, Hautunebenheiten und Glanz aus. Einmalkauf, kostenlose Testversion, Mac und Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/es/</id>
+    <title>Totonoe Skin Retouch | Plugin de retoque de piel para Premiere Pro y After Effects (pago único, versión de prueba gratuita)</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://fukudafukuo.github.io/totonoe/es/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Plugin de retoque de piel para Premiere Pro y After Effects. Detecta la piel y uniformiza el enrojecimiento, la aspereza y el brillo. Pago único, versión de prueba gratuita, Mac y Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/pt-br/</id>
+    <title>Totonoe Skin Retouch | Plugin de retoque de pele para Premiere Pro e After Effects (compra única, versão de teste gratuita)</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://fukudafukuo.github.io/totonoe/pt-br/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2026-12-31T16:30:02+09:00</updated>
+    <summary>Plugin de retoque de pele para Premiere Pro e After Effects. Detecta a pele e uniformiza vermelhidão, aspereza e brilho. Compra única, versão de teste gratuita, Mac e Windows.</summary>
+  </entry>
+  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/</id>
     <title>Photoshop Skin Smoothing Not Working or Temporarily Disabled: Fix</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/"/>
     <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T10:18:41+09:00</updated>
+    <updated>2026-12-31T10:18:51+09:00</updated>
     <summary>Photoshop says Skin Smoothing is temporarily disabled because of an error? Reset the Neural Filters folder, try another version, or smooth skin by hand.</summary>
   </entry>
   <entry>
@@ -144,14 +216,6 @@
     <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/</id>
-    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
-    <published>2026-11-07T03:26:43+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/</id>
     <title>Super Retouch vs Totonoe: Premiere Pro Skin Plugins</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/"/>
@@ -190,14 +254,6 @@
     <published>2026-12-04T10:22:58+09:00</published>
     <updated>2026-12-31T09:28:57+09:00</updated>
     <summary>Premiere Pro has no beauty filter. See what Lumetri Color can do for free, what a plugin adds, and how to apply either to many clips.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/</id>
-    <title>How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/"/>
-    <published>2026-12-07T15:05:46+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/remove-dark-circles-photoshop/</id>
@@ -376,14 +432,6 @@
     <summary>A Retouch4me alternative for video: Totonoe Skin Retouch for Premiere Pro and After Effects compared on price, hosts, OS, demo and trial, and who each suits.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/</id>
-    <title>DaVinci Resolve Skin Smoothing Plugins Compared (2026)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/"/>
-    <published>2026-11-29T14:52:01+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>DaVinci Resolve skin smoothing plugins compared: 10 options with price, license, OS, free version of Resolve and trial. Includes Studio's Face Refinement and Beauty Box.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/</id>
     <title>How to Smooth Skin in After Effects (Free Method + Plugin)</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/"/>
@@ -424,14 +472,6 @@
     <summary>DaVinci Resolve用の肌補正プラグイン。無料版のResolve 20.3.2で動作確認。Mac用、無料体験版あり。Premiere Pro・After Effects用も別売り。</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/resolve/</id>
-    <title>Skin Smoothing Plugin for DaVinci Resolve (Mac) | Totonoe</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/resolve/"/>
-    <published>2026-11-14T20:48:39+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Totonoe Skin Retouch for DaVinci Resolve: an OpenFX plugin that detects skin by color and smooths it while keeping texture. Mac only. One-time purchase, free trial. Checked on the free version, 20.3.2.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-retouch/</id>
     <title>How to Smooth Skin in DaVinci Resolve (Free Version and Studio) | Totonoe</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-retouch/"/>
@@ -462,46 +502,6 @@
     <published>2026-11-16T11:39:54+09:00</published>
     <updated>2026-12-31T09:03:17+09:00</updated>
     <summary>Retouched skin looks flat or plastic? See the causes, how to ease a negative Sharpen in Lumetri, and how Smoothing and Texture work in a retouch plugin.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/zh-hans/</id>
-    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮插件（Mac／Windows，买断制，免费试用）</title>
-    <link rel="alternate" type="text/html" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
-    <published>2026-12-07T11:19:31+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>适用于 Premiere Pro 和 After Effects 的磨皮插件。自动识别肤色，改善皮肤粗糙、泛红、油光和肤色不均，同时保留轮廓与质感。买断制，可免费试用，支持 Mac 和 Windows。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/zh-hant/</id>
-    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮外掛（Mac／Windows，買斷制，免費試用）</title>
-    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://fukudafukuo.github.io/totonoe/zh-hant/"/>
-    <published>2026-12-07T11:19:31+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>適用於 Premiere Pro 和 After Effects 的磨皮外掛。自動辨識膚色，改善皮膚粗糙、泛紅、油光和膚色不均，同時保留輪廓與質感。買斷制，可免費試用，支援 Mac 和 Windows。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/de/</id>
-    <title>Totonoe Skin Retouch | Hautretusche-Plugin für Premiere Pro und After Effects (Einmalkauf, kostenlose Testversion)</title>
-    <link rel="alternate" type="text/html" hreflang="de" href="https://fukudafukuo.github.io/totonoe/de/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Hautretusche-Plugin für Premiere Pro und After Effects. Erkennt Haut und gleicht Rötungen, Hautunebenheiten und Glanz aus. Einmalkauf, kostenlose Testversion, Mac und Windows.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/es/</id>
-    <title>Totonoe Skin Retouch | Plugin de retoque de piel para Premiere Pro y After Effects (pago único, versión de prueba gratuita)</title>
-    <link rel="alternate" type="text/html" hreflang="es" href="https://fukudafukuo.github.io/totonoe/es/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Plugin de retoque de piel para Premiere Pro y After Effects. Detecta la piel y uniformiza el enrojecimiento, la aspereza y el brillo. Pago único, versión de prueba gratuita, Mac y Windows.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/pt-br/</id>
-    <title>Totonoe Skin Retouch | Plugin de retoque de pele para Premiere Pro e After Effects (compra única, versão de teste gratuita)</title>
-    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://fukudafukuo.github.io/totonoe/pt-br/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Plugin de retoque de pele para Premiere Pro e After Effects. Detecta a pele e uniformiza vermelhidão, aspereza e brilho. Compra única, versão de teste gratuita, Mac e Windows.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/zh-hans/premiere-pro-skin-retouch/</id>
