@@ -342,3 +342,9 @@ footer p { margin: 0 0 6px; line-height: 1.8; }
 .compare .sale-tag { margin-left: 6px; }
 .compare tbody tr:first-child th, .compare tbody tr:first-child td { background: var(--surface-2); }
 #about .sub-h { margin-top: 36px; margin-bottom: 14px; font-size: 20px; }
+
+/* スマホで「Free trial」のボタンが2行に折れないようにする */
+.header-cta { white-space: nowrap; }
+@media (max-width: 480px) { .site-header .wrap { gap: 12px; } }
+@media (max-width: 389px) { .brand small { display: none; } }
+@media (max-width: 374px) { .site-header .wrap { gap: 8px; } .header-cta { padding: 6px 10px; font-size: 13px; } }

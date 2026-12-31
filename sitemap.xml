@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
@@ -203,7 +203,7 @@
   </url>
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/evoto-photoshop/"/>
   </url>
@@ -245,7 +245,7 @@
   </url>
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/portrait/remove-dark-circles-photoshop/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/</loc>
@@ -256,11 +256,23 @@
     <lastmod>2026-12-30</lastmod>
   </url>
   <url>
+    <loc>https://fukudafukuo.github.io/totonoe/en/portrait/how-to-smooth-skin-photoshop/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://fukudafukuo.github.io/totonoe/en/portrait/evoto-pricing/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/portrait/remove-wrinkles-photoshop/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://fukudafukuo.github.io/totonoe/en/portrait/batch-retouch-photoshop/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
