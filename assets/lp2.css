@@ -62,5 +62,7 @@
 @media(max-width:350px){.l2 #v2 .pair b{font-size:14px;padding:0 7px}}
 @media(min-width:1000px){.l2 #v2 .v2-two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;max-width:1100px;align-items:start}}
 @media(min-width:1000px) and (max-width:1330px){.l2 #v2 .v2-two .pair b{font-size:15px;padding:0 9px}}
+@media(max-width:359px){div.botbar{padding-left:8px;padding-right:8px}div.botbar a.b{padding-left:8px;gap:4px}}
 .l2 .hero .ph-l{display:inline-block;margin-top:min(1.3vw,1.8svh);max-width:22vw;font-size:clamp(12px,.92vw,19px);font-weight:600;line-height:1.6;color:#c4b5fd;text-decoration:underline;text-underline-offset:4px}.l2 .hero .ph-l:hover{color:#fff}
 @media(max-width:1100px){.l2 .hero .ph-l{max-width:none}}@media(max-width:760px){.l2 .hero .ph-l{margin-top:4px;padding:5px 0;font-size:12.5px}}@media(min-width:1101px) and (max-height:800px){.l2 .hero .ph-l{white-space:nowrap}.l2 .hero .ph-l span{display:none}}@media(min-width:1101px) and (max-height:640px){.l2 .hero .ph-l{display:none}}@media(min-width:1101px) and (max-height:695px){html[lang=en] .l2 .hero .ph-l{display:none}}
+@media(min-width:761px){.l2 .hero .bx{display:flex;flex-direction:column}.l2 .hero .lks{flex:1 1 0;min-height:0;overflow:hidden;display:flex;flex-direction:column;flex-wrap:wrap;align-content:flex-start}.l2 .hero .lks:before{content:"";width:100%}.l2 .hero .lks .ph-l{align-self:flex-start}.l2 .hero .ph-l+.ph-l{margin-top:min(.6vw,.8svh)}}@media(max-width:340px){.l2 .hero .fs-l{display:none}}

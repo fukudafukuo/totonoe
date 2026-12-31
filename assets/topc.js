@@ -10,7 +10,7 @@
     var bars = d.querySelectorAll('.cta');
     if (!bars.length) return;
     var css = d.createElement('style');
-    css.textContent = '.cta .topc{flex:0 0 100%;min-height:44px;margin:0;padding:8px 12px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:700;line-height:1.5;text-align:center;-webkit-appearance:none;appearance:none}';
+    css.textContent = '@media(min-width:761px){.cta{flex-wrap:wrap}.cta>:first-child{flex:1 1 0}}.cta .topc{flex:0 0 100%;min-height:44px;margin:0;padding:8px 12px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:inherit;font-size:14px;font-weight:700;line-height:1.5;text-align:center;-webkit-appearance:none;appearance:none}';
     d.head.appendChild(css);
     function send(btn) {
       var how = navigator.share ? 'share' : (navigator.clipboard ? 'copy' : 'mail');

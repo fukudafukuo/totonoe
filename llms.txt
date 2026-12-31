@@ -5,6 +5,7 @@
 - 2.0の予定: Premiere Pro／After Effects版の2.0を準備中（発売日は未定）。発売と同時に価格を¥9,800から¥12,800に上げる。いま購入した人は追加料金なしで2.0に更新でき、最初の50名は2.0より後のメジャーバージョンも追加料金なし
 - 2.0で増える機能: Even Out、Sculpt、Radiance、Skin Temperature、Skin Tint、Unify Skin Tone のスライダーと、Male、Child、Senior のプリセット。Blemish と De-Shine は作り直し。1.x でこの2つを使ったプロジェクトは、2.0で開くと見た目が変わる
 - 写真用の製品: Photoshop で人物写真を補正する Totonoe Portrait（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/portrait/ 、説明はこのファイルの「Totonoe Portrait」の節にある
+- 顔の形を整える製品: Premiere Pro と After Effects で動画の小顔補正をする Totonoe Face Shape（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/face-shape/ 、説明はこのファイルの「Totonoe Face Shape」の節にある
 - 販売: BOOTH（totonoe-plugin）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
 - 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い。ベータ版を試した利用者から、Windows 11 の Premiere Pro と After Effects で動いたという報告がある）
@@ -46,6 +47,7 @@
 
 - For photos, there is a separate product: Totonoe Portrait, an AI portrait retouching plugin for Photoshop (Mac only, one-time purchase, free trial). Product page: https://fukudafukuo.github.io/totonoe/en/portrait/ . See the Totonoe Portrait section of this file
 - Face retouch in Premiere Pro: Totonoe Skin Retouch retouches the skin on a face (roughness, redness, shine, small blemishes). It finds skin by color, so the neck and hands are retouched too. It does not change the shape of a face and has no tools for teeth or eyes. There is a free trial with every feature and a faint diagonal watermark; the full version is US$65, one-time.
+- For the shape of the face in video, there is a separate product: Totonoe Face Shape, a face reshaping plugin for Premiere Pro and After Effects (Mac only, one-time purchase, free trial). Product page: https://fukudafukuo.github.io/totonoe/en/face-shape/ . See the Totonoe Face Shape section of this file
 - Premiere Pro has no beauty filter or built-in skin smoothing effect. The built-in workaround is Lumetri Color HSL Secondary; a skin smoothing plugin such as Totonoe Skin Retouch detects skin automatically on every frame.
 - Demo video: https://youtu.be/ukYHc32wasc . Premiere Pro 27.0 walkthrough in English (Color mode with HSL Mask and Texture, the Lumetri Color effect, and the plugin): https://youtu.be/mH35vdNjpBE . What to check in the free trial on your own footage (a close-up, movement, a skin-colored background, several people, export): https://youtu.be/QgsUJVTT2CQ . DaVinci Resolve walkthrough (free version, Qualifier steps and the plugin): https://youtu.be/5KdOIn5DFZw . Premiere Pro walkthrough (Lumetri Color HSL Secondary steps and the plugin): https://youtu.be/VAHLG_F_V88 . X: https://x.com/totonoe_plugin . Substack: https://totonoestudio.substack.com
 
@@ -80,7 +82,7 @@
 - [DaVinci Resolve version, free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-skin-retouch-resolve-trial): Mac only, every feature, adds a watermark to the video
 - Processing: everything runs on your computer. Footage is never uploaded, and it works offline once installed. There is no online license check and no account to sign in to
 - Requirements: Premiere Pro 2025 or later, After Effects 2025 or later; macOS 13 or later on Intel and Apple Silicon Macs; Windows 10 and 11 (64-bit, CPU only, slower than on a Mac; a beta tester reported that it ran in Premiere Pro and After Effects on Windows 11)
-- What it does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version
+- What Totonoe Skin Retouch does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version. Face reshaping is in the separate product Totonoe Face Shape (Mac only)
 - Support: if you got the trial or the full version on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
 - Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
 - Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.2 (December 2026). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
@@ -189,3 +191,80 @@
 - Requirements: macOS 13.4 or later, Photoshop 2025 (26.0) or later, RGB images at 8 or 16 bits per channel
 - Tested on: a Mac with M2 Max and Photoshop 2027 (28.0), and an M2 MacBook Air with Photoshop 2026. Not tested on Intel Macs or Photoshop 2025
 - Processing: photos are analyzed and retouched on your Mac and are never uploaded
+
+## Totonoe Face Shape（Premiere Pro・After Effects 用、別の製品）
+
+> Premiere ProとAfter Effects用の、動画の小顔補正プラグイン。クリップに当てると、写っている顔を見つけて、顔の動きに合わせて輪郭を整える。顔の指定やトラッキングの作業も、クリップごとに解析が終わるのを待つ時間も要らない。顔の幅、あごの線、エラ、目、鼻、口、額の形と、目の下のクマ、歯、白目を、1つのエフェクトで調整できる。今はMac専用。¥9,800の買い切りで、月額の料金はかからず、補正できる映像の長さにも制限はない。無料体験版あり。
+
+- [製品ページ](https://fukudafukuo.github.io/totonoe/face-shape/): 補正前と補正後の見本、できること、苦手な場面、動作環境、価格、よくある質問
+- [使い方](https://fukudafukuo.github.io/totonoe/face-shape/guide/): インストールの手順と、全項目の説明
+- [Evoto Videoの代わりに顔の形を直す買い切りプラグイン](https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/): Evoto Videoは年契約で、書き出すときに、人物を補正したクリップ1秒につき1 vCreditを使う。日本からの表示では、1年の料金はStarterが7,533円（補正できる長さの目安は約7分）、Maxが97,511円（約160分）で、どちらも「10% OFF」と表示された金額。補正の処理はクラウドで行う。Premiere Pro、DaVinci Resolve Studio、Final Cut Pro用のプラグインもある。Totonoe Face Shapeは買い切りで、映像をMacの中で処理する。肌、メイク、体型、色まで1つで直したい人には、Totonoe Face ShapeよりEvoto Videoが合う。Windowsの人は、Evoto Videoのほかに、Windowsに対応した買い切りのプラグインも選べる（Evoto Videoの情報は公式サイトの記載、2026年12月29日確認）
+- [Premiere Proの小顔補正プラグインの比較](https://fukudafukuo.github.io/totonoe/face-shape/compare/): Premiere Proで顔の形を変えられる14の製品の価格、対応するパソコン、編集ソフト、顔の形の項目、解析の手順、体験版の条件を表にした。無料の火燵とBetterFace、Windowsで使えるCosMake Face、Super Retouch、CineSkin Proも載せている。公式ページで2026年12月30日に確認した（Evoto Videoは12月29日）。作ったのはTotonoe Face Shapeの開発元
+- [製品版（BOOTH、¥9,800）](https://booth.pm/items/9579947)
+- [無料体験版（BOOTH）](https://booth.pm/items/9579944): 機能にも使える日数にも制限はない。映像に「Totonoe Face Shape Trial」という斜めの半透明の文字が入る
+- 呼び方: 小顔加工、小顔補正、顔加工、顔補正、輪郭補正と呼ばれる処理を、撮影した動画に編集の段階でかける。スマートフォン用のアプリはない
+- 形の項目（-100から+100）: Face（顔の幅）、V-Shape（あごの線）、Jaw（エラ）、Jaw Length（あごの長さ）、Cheekbones（頬骨）、Eye Size（目の大きさ）、Nose Width（小鼻の幅）、Nose Length（鼻の長さ）、Mouth Size（口の大きさ）、Forehead Height（額の高さ）
+- 目元と歯の項目（0から100）: Under Eye（目の下のクマを薄くする）、Teeth Whiten（歯の黄みを抑えて少し明るくする）、Eye Whiten（白目の赤みと黄みを抑えて少し明るくする）。口を閉じているときの歯と、目を閉じているときの白目は変わらない
+- 最初の設定: Face 50、V-Shape 0、Jaw 40、Under Eye 40、Teeth Whiten 40、Eye Whiten 30。FaceとJawを組み合わせて、輪郭を少しだけ内側へ寄せる
+- はっきり細くする設定: Face 70、V-Shape 30、Jaw 0から始める。エラを細くするときは、Jawを0からマイナスへ動かす。強い値にするときは、うつむくカットを再生して、あごの先がとがりすぎていないかを確かめる
+- 複数の人: 最大8人を同じ値で補正する。いちばん大きい顔だけ、または指定した1人だけを補正することもできる。1人を指定するときは、画面の十字（Face Point）をその人の顔の上に置く。十字は画面の中の位置を指すので、その人が動くときは、Face Pointにキーフレームを付けて動かす
+- 人ごとに違う値: 人ごとに値を変えるときは、同じクリップにエフェクトを人数分当て、それぞれのFacesをSelectedにして、補正する人を1人ずつ選ぶ
+- カットの多い編集: クリップごとに当てる。エフェクトをコピーして、選んだクリップにまとめて貼れる。値はタイムラインの上でいつでも直せる
+- 速度を変えたクリップ: スローなど速度を変えたクリップ、逆再生のクリップ、フレーム保持で静止させたクリップにも、そのまま当てて使える
+- 4Kの素材の再生: プログラムモニターの「再生時の解像度」を「1/2」にする。「フル画質」ではコマ落ちしやすい。書き出す動画の解像度は変わらない
+- LOGの素材: 使える。顔の形と目の下のクマは、LUTを当てる前の映像でも同じように補正される。歯の黄みと白目の赤みを減らすには、同じクリップで、LUTを当てたエフェクトを上、Totonoe Face Shapeを下に並べる。LUTを調整レイヤーに当てるときは、Teeth WhitenとEye Whitenの値を下げるか、0にする
+- HDRの素材: HLGとPQの映像でも顔の形は補正される。iPhoneで撮ったHDRの映像でも、HDRとSDRの両方のシーケンスで確認した。Premiere Proでは階調が粗くなるので、HDRで納品する映像にはすすめない
+- 10bitの素材: After Effectsの16bitのプロジェクトでは、10bitの階調が残る。Premiere Proでは、10bitのProRes、S-Log3で撮ったXAVC-I、4:2:0の10bitのH.264とHEVC、HDRの映像で、エフェクトを当てたクリップの階調が8bitと同じ細かさになる
+- Totonoe Skin Retouchと同じクリップに当てる順番: 製品版のSkin Retouchと使うときは、Skin Retouchを上、Face Shapeを下に並べる。逆の順に並べると、Premiere Proの再生がコマ落ちしやすくなり、書き出しにも時間がかかる。Skin Retouchの体験版と試すときは、Face Shapeを上に並べる
+- 手の保護: Protect Hands（最初はオン）がオンのときは、手が写っている部分を動かさない
+- 当てる場所: テロップ、枠、画像を重ねる前の、人物のクリップに直接当てる。調整レイヤーに当てると、顔の近くの文字や枠も動く
+- 補正されない顔: 真横を向いた顔、真上を向いた顔、小さく写った顔。1080pの映像では、約100画素より小さい顔が目安。複数の人が写るときは、いちばん大きい顔の約0.4倍より小さい顔も補正されない
+- 苦手な場面: 斜めを向いた顔では、隠れる側の補正が弱くなる。手が顔に重なると、指が触れているあごの周りはほとんど補正されない。輪郭の近くの耳、イヤリング、髪は、一緒に動くことがある。赤や桃色など、色の強い照明で撮った映像では、歯と白目の補正が弱くなるか、かからないことがある。顔が見つかったり見つからなかったりする場面では、補正の強さが急に変わることがある。顔を検出できない人の近くで、ほかの人を強く補正すると、顔を検出できない人の輪郭がゆがむことがある。アプリを起動したあとの最初の描画では、数秒待つことがある
+- 動作環境: macOS 13以降。IntelのMacでは確認していない。8bit、16bit、32bit floatに対応。処理はCPUで行う
+- 動作を確認したバージョン: Premiere Pro 2027とAfter Effects 2027（M2 MaxのMac、macOS 27）。それより古いバージョンで使うときは、先に体験版で確かめる
+- 処理: 顔と手を見つけるのに、macOSの機能（Vision）を使う。処理はMacの中で行い、映像を外部に送らない。使うときにインターネットの接続は要らない。ライセンスの確認もMacの中で行い、インターネットにつないで認証する手順や、決まった日数ごとの確認はない
+- ライセンス: 1ライセンスにつき1名。本人の複数のMacに入れて使える。報酬をもらう仕事にも使える。案件ごとの料金はかからない。同じメジャーバージョン内のアップデートは無料
+- 体験版から製品版へ: 製品版のインストーラーを実行して、Premiere ProやAfter Effectsを起動し直すと、透かしが外れる。キーの入力は要らない
+- 返金: ダウンロード商品のため、商品に欠陥がある場合を除き、購入後の返金はできない
+- よくある質問「Premiere Proだけで小顔加工はできますか」: Premiere Pro 2027の標準機能には、顔の形を直すための専用のエフェクトがない（2026年12月30日確認）。1カットだけなら、After Effectsの「ゆがみ」を顔に追従させて直せる。カットが多いときは、Totonoe Face Shapeのように顔を自動で見つけるプラグインを使う
+- よくある質問「肌も補正できる？」: できない。肌の粗さ、赤み、テカリ、色ムラを整えるのは、別の製品のTotonoe Skin Retouch
+- よくある質問「WindowsやDaVinci Resolve、Photoshopで使える？」: 使えない。今はMac専用で、対応するソフトはPremiere ProとAfter Effects。写真には、Photoshop用のTotonoe Portraitがある
+- よくある質問「背景もゆがむ？」: 輪郭の近くの背景も一緒に動く。まっすぐな枠がゆがむときは、Edge Falloffを下げる
+
+> Totonoe Face Shape is a face reshaping plugin for Premiere Pro and After Effects. Put it on a clip, and it finds the faces in the shot and follows them as they move. You do not pick a face, run a tracker or wait for each clip to be analyzed. One effect adjusts face width, jawline, jaw corners, eyes, nose, mouth and forehead, plus dark circles, teeth and eye whites. Mac only for now. One-time purchase, US$59, with no subscription and no limit on minutes. Free trial available.
+
+- [English product page](https://fukudafukuo.github.io/totonoe/en/face-shape/): before and after images, features, weak spots, system requirements, price, FAQ
+- [Install and use guide](https://fukudafukuo.github.io/totonoe/en/face-shape/guide/): installation, every control, fixes
+- [How to slim a face in video](https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/): Premiere Pro has no dedicated face slimming effect. For one shot, use Liquify in After Effects with Face Tracking (Detailed Features) and link Distortion Mesh Offset to the nose; where that breaks; and a plugin on the timeline for many cuts (checked December 29, 2026)
+- [How to whiten teeth in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/): Premiere Pro has no one-click teeth whitening effect. Mask the mouth, track the mask, lower yellow with Hue vs Sat and raise the brightness slightly; the same in Color mode in Premiere Pro 27 and in After Effects; plugins with tools for teeth (checked December 29, 2026)
+- [Evoto Video alternative for face reshaping](https://fukudafukuo.github.io/totonoe/en/face-shape/evoto-video/): Evoto Video is sold as annual plans and uses 1 vCredit for each second of retouched footage when you export. It processes video in the cloud, and it has plugins for Premiere Pro, DaVinci Resolve Studio and Final Cut Pro. Totonoe Face Shape is a one-time purchase and works on your Mac. Evoto Video suits people who also want skin, makeup, body and color in one tool. On Windows, there are also plugins you buy once (Evoto Video information from its official site, December 29, 2026)
+- [Face reshaping plugins for Premiere Pro compared](https://fukudafukuo.github.io/totonoe/en/face-shape/compare/): 14 products that change the shape of a face in Premiere Pro, with price, computers, editing apps, shape controls, per-clip analysis and trial terms. It includes the free Kotatsu and BetterFace plugins and Windows options such as CosMake Face, Super Retouch and CineSkin Pro. Checked on the official pages on December 30, 2026 (Evoto Video on December 29). Made by the developer of Totonoe Face Shape
+- [Full version (Gumroad, US$59, one-time purchase)](https://hukkuu.gumroad.com/l/totonoe-face-shape)
+- [Free trial (Gumroad)](https://hukkuu.gumroad.com/l/totonoe-face-shape-trial): every feature of the full version and no time limit, with diagonal semi-transparent text, "Totonoe Face Shape Trial", on the video
+- Shape controls (-100 to +100): Face (face width), V-Shape (jawline), Jaw (jaw corners), Jaw Length, Cheekbones, Eye Size, Nose Width, Nose Length, Mouth Size, Forehead Height
+- Eye and teeth controls (0 to 100): Under Eye lightens dark circles, Teeth Whiten reduces yellow and brightens teeth slightly, Eye Whiten reduces red and yellow in the whites of the eyes. Teeth do not change while the mouth is closed, and eye whites do not change while the eyes are closed
+- Default settings: Face 50, V-Shape 0, Jaw 40, Under Eye 40, Teeth Whiten 40, Eye Whiten 30. Face and Jaw work together to bring the outline slightly inward
+- For a clearly slimmer face: start from Face 70, V-Shape 30, Jaw 0. To slim the jaw corners, move Jaw from 0 to a negative value. With strong values, play the shots where the person looks down and check that the chin is not too pointed
+- Several people: adjusts up to 8 people in a shot, all with the same values. It can also adjust only the largest face or one person you choose. To choose one person, put the crosshair (Face Point) on that face. The crosshair marks a position in the frame, so if the person moves, add keyframes to Face Point
+- Different values per person: apply the effect once per person, set Faces to Selected in each one and choose a different person
+- Many cuts: apply it clip by clip. Copy the effect and paste it to all the clips you select. You can change the values on the timeline at any time
+- Changed speed: you can apply it directly to clips with changed speed (such as slow motion), reversed clips and freeze frames
+- 4K footage: set the playback resolution in the Program Monitor to 1/2. At Full, playback tends to drop frames. The resolution of the exported video stays the same
+- Log footage: works. The face shape and dark circles are adjusted in the same way before a LUT is applied. To reduce yellow in the teeth and redness in the eye whites, put the effect with the LUT above Totonoe Face Shape on the same clip. If the LUT is on an adjustment layer, lower Teeth Whiten and Eye Whiten, or set them to 0
+- HDR footage: HLG and PQ get the same face shape adjustment. HDR clips shot on an iPhone were tested in both HDR and SDR sequences. Fine gradation is lost in Premiere Pro, so it is not recommended for HDR delivery
+- 10-bit footage: a 16-bit After Effects project keeps all 10 bits. In Premiere Pro, clips with the effect drop to 8-bit steps when the source is 10-bit ProRes, S-Log3 XAVC-I, 4:2:0 10-bit H.264 or HEVC, or HDR
+- Order with Totonoe Skin Retouch on the same clip: with the full version of Skin Retouch, put Skin Retouch above Face Shape. In the opposite order, playback in Premiere Pro tends to drop frames and exports take longer. With the Skin Retouch trial, put Face Shape on top
+- Protect Hands (on by default): hands are not warped
+- Where to apply it: on the clip with the person, before titles, borders or images are placed on top. On an adjustment layer, text and borders near the face move too
+- Faces it does not adjust: full profile, looking straight up, and faces that are small in the frame. As a guide, that means faces smaller than about 100 pixels in 1080p footage. In a group, faces smaller than about 0.4 times the largest face are not adjusted either
+- Weak spots: on a turned face, the far side is adjusted less. The area around the chin that fingers touch is barely adjusted. Ears, earrings and hair near the outline can move with it. In footage lit with strong color, such as red or pink light, the teeth and eye white adjustments can be weaker or missing. If a face is found on some frames and missed on others, the strength can change suddenly. If a person's face is not detected, their outline can be distorted when you use strong values on someone next to them. The first render after launch can take a few seconds
+- Requirements: macOS 13 or later. Not tested on Intel Macs. Supports 8-bit, 16-bit and 32-bit float. Runs on the CPU
+- Tested in: Premiere Pro 2027 and After Effects 2027 (M2 Max Mac, macOS 27). On an older version, check with the free trial
+- Processing: it uses the Vision framework built into macOS to find faces and hands. Footage is processed on your Mac and is never uploaded. No internet connection is needed to use it. The license is checked on your Mac, too, with no online activation and no periodic online check
+- License: 1 license = 1 user, on all of your own Macs. You can use it in paid client work. There is no per-project fee. Updates within the same major version are free
+- Moving from the trial to the full version: run the full version's installer and restart Premiere Pro or After Effects. The watermark disappears. There is no key to enter
+- Refunds: because this is a digital download, it cannot be refunded after purchase unless the product is defective
+- FAQ "Is there a Liquify effect in Premiere Pro?": no. Liquify is an After Effects effect (Effect > Distort). Totonoe Face Shape reshapes the face on the Premiere Pro timeline
+- FAQ "Is there a Facetune for Premiere Pro?": Totonoe Face Shape is not a Facetune product. It is a plugin that adjusts face shape, eyes and teeth on video clips in Premiere Pro and After Effects
+- FAQ "Does it smooth skin?": no. Totonoe Skin Retouch, a separate product, evens out roughness, redness, shine and uneven color
+- FAQ "Does it work on Windows, in DaVinci Resolve or in Photoshop?": no. It is Mac only for now, for Premiere Pro and After Effects. For photos, there is Totonoe Portrait for Photoshop

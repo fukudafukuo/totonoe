@@ -15,7 +15,7 @@
   Confirmed on an English Adobe page (2026-11-09): HSL Secondary (Key, Set color, Color/Gray, Refine: Denoise and Blur, Correction)
     https://helpx.adobe.com/premiere/desktop/correct-color/add-color-effects/correct-color-using-hsl-secondary-controls.html
   Translated from the Japanese UI used in the source article (not re-checked on an English page): Ellipse Mask tool / Object Mask tool in the Tools panel, tracker button wording,
-    mask feather and expansion, Exposure and Shadows in Basic Correction, the Object Mask quality mode names and the mask data folder name; in After Effects: Track Mask, Tracker panel Method names, Composite Options > Mask Reference
+    mask feather and expansion, Exposure and Shadows in Basic Correction, the Object Mask quality mode names and the mask data folder name; in After Effects: Track Mask, Tracker panel Method names, Compositing Options > Mask Reference
   Source article (Japanese): docs/press/note_seo_mask_track.md
 -->
 <title>How to Track a Mask on a Face in Premiere Pro (and After Effects)</title>
@@ -71,7 +71,7 @@
  "inLanguage": "en",
  "image": "https://fukudafukuo.github.io/totonoe/assets/ogp-en.jpg",
  "datePublished": "2026-12-11",
- "dateModified": "2026-12-11",
+ "dateModified": "2026-12-31",
  "about": {
   "@type": "SoftwareApplication",
   "@id": "https://fukudafukuo.github.io/totonoe/en/#software",
@@ -116,7 +116,7 @@
    "name": "How do I limit Lumetri Color to a tracked mask in After Effects?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Set the mask mode to None, track the mask, apply Lumetri Color to the same video layer, click the plus beside Composite Options, and choose the mask in Mask Reference 1."
+    "text": "Keep the mask mode at Add, track the mask, apply Lumetri Color to the same video layer, click the plus beside Compositing Options, and choose the mask in Mask Reference 1. With the mode at None, Lumetri Color changes the whole picture."
    }
   },
   {
@@ -178,7 +178,7 @@
     <h2>Short answer</h2>
     <ul>
       <li>In <strong>Premiere Pro</strong>, surround the face with an ellipse mask, assign the mask to a Lumetri Color effect, then click the tracker button that tracks the selected mask forward and backward.</li>
-      <li>In <strong>After Effects</strong>, draw an ellipse mask on the video layer and set its mode to <strong>None</strong>. Track it with the Tracker panel using Face Tracking (Outline Only) or Position, Scale &amp; Rotation. Then limit Lumetri Color to that mask with <strong>Mask Reference</strong> under Composite Options.</li>
+      <li>In <strong>After Effects</strong>, draw an ellipse mask on the video layer and keep its mode at <strong>Add</strong>. Track it with the Tracker panel using Face Tracking (Outline Only) or Position, Scale &amp; Rotation. Then limit Lumetri Color to that mask with <strong>Mask Reference</strong> under Compositing Options.</li>
       <li>In both, the mask can drift when the face turns a lot. Fix the mask on the frame where it drifted and track again.</li>
     </ul>
   </div>
@@ -205,13 +205,13 @@
 <section class="guide-sec" id="ae">
   <div class="wrap guide-body">
     <h2>Track a mask in After Effects</h2>
-    <p>In After Effects, the outside of a mask becomes transparent on the layer the mask is drawn on. To use the face area only for a correction, set the mask mode to None and specify the mask in the effect's Composite Options. Adobe's help calls this feature Mask Reference.</p>
+    <p>In After Effects, the outside of a mask becomes transparent on the layer the mask is drawn on. When you choose that mask in an effect's Compositing Options, the layer is no longer cut out. The mask limits the effect instead. Adobe's help calls this feature Mask Reference.</p>
     <ol>
       <li>Select the video layer in the Timeline panel and draw a mask around the face with the Ellipse tool (Q). Leave a little room so the eyes and mouth are inside.</li>
-      <li>In the Timeline panel, use the menu beside the mask name to change the mode to <strong>None</strong>. If the mode stays at the default Add, the outside of the mask becomes transparent.</li>
+      <li>In the Timeline panel, check that the menu beside the mask name shows <strong>Add</strong>, the default. The outside of the mask stays transparent until step 5. If you choose None, the correction in step 5 applies to the whole picture.</li>
       <li>Right-click the mask name in the Timeline panel and choose <strong>Track Mask</strong>. The Tracker panel opens (it can also be opened from Window &gt; Tracker). Under Method, choose <strong>Face Tracking (Outline Only)</strong> and run the analysis. To track without face detection, choose Position, Scale &amp; Rotation.</li>
       <li>On the same layer, apply Effect &gt; Color Correction &gt; Lumetri Color.</li>
-      <li>Open Lumetri Color in the Timeline panel and click the plus next to <strong>Composite Options</strong>. <strong>Mask Reference 1</strong> is added. In its menu, choose the mask from step 1 (Mask 1). The Lumetri Color correction now applies only inside the mask.</li>
+      <li>Open Lumetri Color in the Timeline panel and click the plus next to <strong>Compositing Options</strong>. <strong>Mask Reference 1</strong> is added. In its menu, choose the mask from step 1 (Mask 1). The rest of the layer comes back, and the Lumetri Color correction applies only inside the mask.</li>
       <li>Raise the mask edge feather to blend the edge of the corrected area.</li>
     </ol>
     <h3>Points to watch in After Effects</h3>
@@ -248,7 +248,7 @@
       <a class="btn btn-ghost" href="https://hukkuu.gumroad.com/l/totonoe-skin-retouch?utm_source=lp_en&amp;utm_medium=referral&amp;utm_campaign=gumroad_switch" rel="noopener">Buy the full version (US$65)</a>
     </div>
     <p>Totonoe Skin Retouch is a one-time purchase of US$65 on Gumroad. It works in Premiere Pro and After Effects 2025 or later on Mac (macOS 13 or later) and Windows 10 / 11 (CPU only). Everything is processed on your computer, so your footage is never sent to a server. This version does not run in DaVinci Resolve, Final Cut Pro or Avid; the DaVinci Resolve version is a separate product (<a href="../resolve/">Mac only</a>). Every parameter is explained in the <a href="../guide/">user guide</a>.</p>
-    <p style="margin-top:18px">Related articles: <a href="../brighten-face-premiere-pro/">How to Brighten a Face in Premiere Pro</a> / <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a> / <a href="../after-effects-skin-retouch/">How to Retouch Skin in After Effects</a></p>
+    <p style="margin-top:18px">Related articles: <a href="../brighten-face-premiere-pro/">How to Brighten a Face in Premiere Pro</a> / <a href="../premiere-pro-skin-retouch/">How to Retouch Skin in Premiere Pro</a> / <a href="../after-effects-skin-retouch/">How to Retouch Skin in After Effects</a> / <a href="../face-shape/whiten-teeth-premiere-pro/">How to Whiten Teeth in Premiere Pro</a></p>
   </div>
 </section>
 <section class="guide-sec alt" id="faq">
@@ -259,7 +259,7 @@
     <h3>What should I do when the tracked mask drifts?</h3>
     <p>Move to the frame where it drifted, fix the mask position or shape, and track again from that frame. In Premiere Pro, fixing the mask on one frame creates a keyframe on that frame automatically.</p>
     <h3>How do I limit Lumetri Color to a tracked mask in After Effects?</h3>
-    <p>Set the mask mode to None, track the mask, apply Lumetri Color to the same video layer, click the plus beside Composite Options, and choose the mask in Mask Reference 1.</p>
+    <p>Keep the mask mode at Add, track the mask, apply Lumetri Color to the same video layer, click the plus beside Compositing Options, and choose the mask in Mask Reference 1. With the mode at None, Lumetri Color changes the whole picture.</p>
     <h3>Do I need a mask with Totonoe Skin Retouch?</h3>
     <p>Not to follow a moving face, because it detects skin by color on every frame. You do need a mask if you want to limit it to one person among several people with similar skin tones and the Skin Color eyedropper is not enough.</p>
   </div>

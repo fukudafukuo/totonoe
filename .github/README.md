@@ -1,9 +1,10 @@
 # Totonoe website
 
-This repository holds the website for two retouching plugins.
+This repository holds the website for three retouching plugins.
 
 - Totonoe Skin Retouch smooths skin in video. It works in Premiere Pro and After Effects (Mac and Windows). A separate version works in DaVinci Resolve (Mac only).
 - Totonoe Portrait retouches portraits in Photoshop (Mac only; a Windows version is in development).
+- Totonoe Face Shape reshapes faces in video. It works in Premiere Pro and After Effects (Mac only).
 
 ## Totonoe Skin Retouch
 
@@ -38,6 +39,19 @@ It is a one-time purchase (US$65 for the first 50 copies) with a perpetual licen
 - [Evotoの代わりを探している人へ（日本語）](https://fukudafukuo.github.io/totonoe/portrait/evoto-alternative/)
 - [人物レタッチのプラグインの比較（日本語）](https://fukudafukuo.github.io/totonoe/portrait/compare/)
 - [EvotoはPhotoshopの中で使えるか（日本語）](https://fukudafukuo.github.io/totonoe/portrait/evoto-photoshop/)
+
+## Totonoe Face Shape
+
+Totonoe Face Shape is a face reshaping plugin for Premiere Pro and After Effects on a Mac. Apply it to a clip and it finds the face, follows it as it moves and slims the outline, with no tracking or face selection needed. It also softens dark circles and whitens teeth and the whites of the eyes. It is a one-time purchase. The free trial has every feature and adds a text watermark.
+
+- [Totonoe Face Shape for Premiere Pro and After Effects](https://fukudafukuo.github.io/totonoe/en/face-shape/)
+- [User guide](https://fukudafukuo.github.io/totonoe/en/face-shape/guide/)
+- [Totonoe Face Shape compared with Evoto Video](https://fukudafukuo.github.io/totonoe/en/face-shape/evoto-video/)
+- [How to slim a face in video](https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/)
+- [How to whiten teeth in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/)
+- [Face reshaping plugins for Premiere Pro compared](https://fukudafukuo.github.io/totonoe/en/face-shape/compare/)
+- [日本語のページ](https://fukudafukuo.github.io/totonoe/face-shape/)
+- [Premiere Proの小顔補正プラグインの比較（日本語）](https://fukudafukuo.github.io/totonoe/face-shape/compare/)
 
 ## Skin smoothing guides on the site
 

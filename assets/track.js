@@ -10,6 +10,10 @@
       if (href.indexOf('items/9047647') !== -1) return 'click_booth_win';
       if (href.indexOf('items/9548158') !== -1) return 'click_booth_portrait_trial';
       if (href.indexOf('items/9548168') !== -1) return 'click_booth_portrait_buy';
+      if (href.indexOf('items/9579944') !== -1) return 'click_booth_faceshape_trial';
+      if (href.indexOf('items/{{BOOTH_SET_ID}}') !== -1) return 'click_booth_faceshape_set';
+      if (href.indexOf('items/9579947') !== -1) return 'click_booth_faceshape_buy';
+      if (href.indexOf('totonoe-plugin.booth.pm') === -1) return 'click_booth_other';
       return 'click_booth_shop';
     }
     if (href.indexOf('gumroad.com') !== -1) {
@@ -19,6 +23,9 @@
       if (href.indexOf('gumroad.com/l/totonoe-skin-retouch') !== -1) return 'click_gumroad_buy';
       if (href.indexOf('gumroad.com/l/totonoe-portrait-trial') !== -1) return 'click_gumroad_portrait_trial';
       if (href.indexOf('gumroad.com/l/totonoe-portrait') !== -1) return 'click_gumroad_portrait_buy';
+      if (href.indexOf('gumroad.com/l/totonoe-face-shape-trial') !== -1) return 'click_gumroad_faceshape_trial';
+      if (href.indexOf('gumroad.com/l/totonoe-face-shape-bundle') !== -1) return 'click_gumroad_faceshape_set';
+      if (href.indexOf('gumroad.com/l/totonoe-face-shape') !== -1) return 'click_gumroad_faceshape_buy';
       return 'click_gumroad';
     }
     return null;
