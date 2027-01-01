@@ -11,7 +11,7 @@
       if (href.indexOf('items/9548158') !== -1) return 'click_booth_portrait_trial';
       if (href.indexOf('items/9548168') !== -1) return 'click_booth_portrait_buy';
       if (href.indexOf('items/9579944') !== -1) return 'click_booth_faceshape_trial';
-      if (href.indexOf('items/{{BOOTH_SET_ID}}') !== -1) return 'click_booth_faceshape_set';
+      if (href.indexOf('items/9598868') !== -1) return 'click_booth_faceshape_set';
       if (href.indexOf('items/9579947') !== -1) return 'click_booth_faceshape_buy';
       if (href.indexOf('totonoe-plugin.booth.pm') === -1) return 'click_booth_other';
       return 'click_booth_shop';

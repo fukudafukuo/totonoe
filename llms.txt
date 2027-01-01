@@ -274,3 +274,10 @@
 - FAQ "Is there a Facetune for Premiere Pro?": Totonoe Face Shape is not a Facetune product. It is a plugin that adjusts face shape, eyes and teeth on video clips in Premiere Pro and After Effects
 - FAQ "Does it smooth skin?": no. Totonoe Skin Retouch, a separate product, evens out roughness, redness, shine and uneven color
 - FAQ "Does it work on Windows, in DaVinci Resolve or in Photoshop?": no. It is Mac only for now, for Premiere Pro and After Effects. For photos, there is Totonoe Portrait for Photoshop
+
+### Totonoe Face Shape と Totonoe Skin Retouch のセット（Set of the two plugins）
+
+- セットはMac専用で、¥16,800の買い切り。Premiere ProとAfter Effects用のTotonoe Face ShapeとTotonoe Skin Retouchが入る。DaVinci Resolve用のSkin Retouchは入らない。セットに入るSkin Retouchは、Premiere ProとAfter Effectsの2025以降に対応: [BOOTH](https://totonoe-plugin.booth.pm/items/9598868)
+- 同じクリップに2つを当てるときの順番: エフェクトコントロールで、Skin Retouchを上、Face Shapeを下に並べてください。逆の順に並べると、Premiere Proで再生したときにコマ落ちしやすくなります。Skin Retouchの体験版と一緒に試すときは、Face Shapeを上に並べてください。体験版で入る斜めの縞が顔に重なると、Face Shapeが顔を見つけられないことがあります。
+- The set is Mac only and a one-time purchase of US$99. It contains Totonoe Face Shape and Totonoe Skin Retouch for Premiere Pro and After Effects, not the DaVinci Resolve version. Skin Retouch in the set supports Premiere Pro and After Effects 2025 or later: [Gumroad](https://hukkuu.gumroad.com/l/totonoe-face-shape-bundle)
+- Order when you use both on one clip: In Effect Controls, put Skin Retouch above Face Shape. In the opposite order, Premiere Pro tends to drop frames during playback. If you're trying it together with the Skin Retouch trial, put Face Shape on top instead. The diagonal stripes the trial adds can keep Face Shape from finding the face.

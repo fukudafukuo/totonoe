@@ -2,17 +2,33 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2027-01-01T00:21:25+09:00</updated>
+  <updated>2027-01-01T14:34:07+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
   <entry>
+    <id>https://fukudafukuo.github.io/totonoe/</id>
+    <title>肌補正プラグイン Totonoe Skin Retouch｜Premiere Pro・After Effects用（買い切り・無料体験版あり）</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/"/>
+    <published>2026-10-26T17:54:36+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>Premiere ProとAfter Effectsで使える肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整えます。MacとWindowsに対応、買い切り、無料体験版あり。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/</id>
+    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
+    <published>2026-11-07T03:26:43+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
+  </entry>
+  <entry>
     <id>https://fukudafukuo.github.io/totonoe/face-shape/</id>
     <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2027-01-01T00:21:25+09:00</updated>
+    <updated>2027-01-01T14:34:07+09:00</updated>
     <summary>Premiere ProとAfter Effectsのタイムラインで、動画の顔の幅、あごの線、エラ、目の大きさ、クマ、歯、白目を整える小顔補正（小顔加工・輪郭補正）プラグイン。Mac専用、¥9,800の買い切り。透かし入りの無料体験版があります。</summary>
   </entry>
   <entry>
@@ -20,39 +36,15 @@
     <title>Face Reshaping Plugin for Premiere Pro &amp; AE | Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2027-01-01T00:21:25+09:00</updated>
+    <updated>2027-01-01T14:34:07+09:00</updated>
     <summary>Slim and reshape a face in video in Premiere Pro and After Effects: face width, jawline, eyes, dark circles, teeth. Mac only, one-time purchase, free trial.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/face-shape/guide/</id>
-    <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
-    <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2027-01-01T00:21:25+09:00</updated>
-    <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/guide/</id>
-    <title>Totonoe Face Shape Guide: Install, Controls and Fixes</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/guide/"/>
-    <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2027-01-01T00:21:25+09:00</updated>
-    <summary>Install Totonoe Face Shape in Premiere Pro or After Effects on a Mac, slim a face with Face, V-Shape and Jaw, look up every control and fix common problems.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/</id>
-    <title>How to Slim a Face in Video: Premiere Pro &amp; After Effects</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2027-01-01T00:21:25+09:00</updated>
-    <summary>Premiere Pro has no built-in face slimming tool. Learn the After Effects Liquify method with face tracking, where it breaks, and how a plugin handles many cuts.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/</id>
     <title>Evoto Videoの代わりに顔の形を直す買い切りプラグイン｜料金と使い方の違い</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/evoto-video/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T23:48:47+09:00</updated>
+    <updated>2027-01-01T14:34:07+09:00</updated>
     <summary>Evoto Videoは年契約で、人物を補正した長さに応じてvCreditsを使います。¥9,800の買い切りで使えるTotonoe Face Shapeとの違いを、料金、Premiere Proでの使い方、処理する場所、直せる所に分けて比べ、どちらが合うかをまとめました。</summary>
   </entry>
   <entry>
@@ -60,8 +52,88 @@
     <title>Evoto Video Alternative for Face Reshaping: Buy Once, Mac</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/evoto-video/"/>
     <published>2026-12-29T23:26:55+09:00</published>
-    <updated>2026-12-31T23:48:47+09:00</updated>
+    <updated>2027-01-01T14:34:07+09:00</updated>
     <summary>Evoto Video is a yearly plan that uses vCredits for the length you retouch. Compare it with a one-time face reshaping plugin for Premiere Pro on Mac.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/face-shape/guide/</id>
+    <title>Totonoe Face Shapeの使い方｜インストールと全項目の説明</title>
+    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/guide/"/>
+    <published>2026-12-29T23:26:55+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>動画の小顔補正プラグインTotonoe Face Shapeの使い方です。MacのPremiere ProとAfter Effectsへのインストール、FaceやV-Shape、Jawなど全項目の範囲と最初の値、複数の人の選び方、再生が重いときや顔が補正されないときの直し方を説明します。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/guide/</id>
+    <title>Totonoe Face Shape Guide: Install, Controls and Fixes</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/guide/"/>
+    <published>2026-12-29T23:26:55+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>Install Totonoe Face Shape in Premiere Pro or After Effects on a Mac, slim a face with Face, V-Shape and Jaw, look up every control and fix common problems.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/</id>
+    <title>How to Slim a Face in Video: Premiere Pro &amp; After Effects</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>Premiere Pro has no built-in face slimming tool. Learn the After Effects Liquify method with face tracking, where it breaks, and how a plugin handles many cuts.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
+    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2027-01-01T14:34:07+09:00</updated>
+    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/guide/</id>
+    <title>Totonoe Skin Retouch User Guide (Premiere Pro &amp; AE)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/guide/"/>
+    <published>2026-11-07T03:32:26+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>User guide for Totonoe Skin Retouch: install on Mac and Windows, quick start, every parameter, log footage, multiple people and troubleshooting.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/zh-hans/</id>
+    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮插件（Mac／Windows，买断制，免费试用）</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
+    <published>2026-12-07T11:19:31+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>适用于 Premiere Pro 和 After Effects 的磨皮插件。自动识别肤色，改善皮肤粗糙、泛红、油光和肤色不均，同时保留轮廓与质感。买断制，可免费试用，支持 Mac 和 Windows。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/zh-hant/</id>
+    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮外掛（Mac／Windows，買斷制，免費試用）</title>
+    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://fukudafukuo.github.io/totonoe/zh-hant/"/>
+    <published>2026-12-07T11:19:31+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>適用於 Premiere Pro 和 After Effects 的磨皮外掛。自動辨識膚色，改善皮膚粗糙、泛紅、油光和膚色不均，同時保留輪廓與質感。買斷制，可免費試用，支援 Mac 和 Windows。</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/de/</id>
+    <title>Totonoe Skin Retouch | Hautretusche-Plugin für Premiere Pro und After Effects (Einmalkauf, kostenlose Testversion)</title>
+    <link rel="alternate" type="text/html" hreflang="de" href="https://fukudafukuo.github.io/totonoe/de/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>Hautretusche-Plugin für Premiere Pro und After Effects. Erkennt Haut und gleicht Rötungen, Hautunebenheiten und Glanz aus. Einmalkauf, kostenlose Testversion, Mac und Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/es/</id>
+    <title>Totonoe Skin Retouch | Plugin de retoque de piel para Premiere Pro y After Effects (pago único, versión de prueba gratuita)</title>
+    <link rel="alternate" type="text/html" hreflang="es" href="https://fukudafukuo.github.io/totonoe/es/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>Plugin de retoque de piel para Premiere Pro y After Effects. Detecta la piel y uniformiza el enrojecimiento, la aspereza y el brillo. Pago único, versión de prueba gratuita, Mac y Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/pt-br/</id>
+    <title>Totonoe Skin Retouch | Plugin de retoque de pele para Premiere Pro e After Effects (compra única, versão de teste gratuita)</title>
+    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://fukudafukuo.github.io/totonoe/pt-br/"/>
+    <published>2026-12-07T15:23:58+09:00</published>
+    <updated>2027-01-01T13:35:33+09:00</updated>
+    <summary>Plugin de retoque de pele para Premiere Pro e After Effects. Detecta a pele e uniformiza vermelhidão, aspereza e brilho. Compra única, versão de teste gratuita, Mac e Windows.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/face-shape/compare/</id>
@@ -72,28 +144,12 @@
     <summary>Premiere Proの小顔補正プラグインを、価格、MacとWindowsの対応、解析の手順、体験版の条件で比較しました。無料の火燵とBetterFace、有料のCosMake FaceやTotonoe Face Shapeなどを掲載しています。</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
-    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T23:24:34+09:00</updated>
-    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/face-shape/compare/</id>
     <title>Face Reshaping Plugins for Premiere Pro Compared (2027)</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/compare/"/>
     <published>2026-12-30T08:46:10+09:00</published>
     <updated>2026-12-31T22:00:51+09:00</updated>
     <summary>Face reshaping plugins for Premiere Pro by price, Mac or Windows and trial. Kotatsu and BetterFace are free; Super Retouch, Totonoe and others are paid.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/</id>
-    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
-    <published>2026-11-07T03:26:43+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/</id>
@@ -118,46 +174,6 @@
     <published>2026-12-07T15:05:46+09:00</published>
     <updated>2026-12-31T16:30:02+09:00</updated>
     <summary>Smooth skin in footage you already shot, on a computer. Free methods in Premiere Pro, After Effects and DaVinci Resolve, and a plugin for many cuts.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/zh-hans/</id>
-    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮插件（Mac／Windows，买断制，免费试用）</title>
-    <link rel="alternate" type="text/html" hreflang="zh-Hans" href="https://fukudafukuo.github.io/totonoe/zh-hans/"/>
-    <published>2026-12-07T11:19:31+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>适用于 Premiere Pro 和 After Effects 的磨皮插件。自动识别肤色，改善皮肤粗糙、泛红、油光和肤色不均，同时保留轮廓与质感。买断制，可免费试用，支持 Mac 和 Windows。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/zh-hant/</id>
-    <title>Totonoe Skin Retouch｜Premiere Pro／After Effects 磨皮外掛（Mac／Windows，買斷制，免費試用）</title>
-    <link rel="alternate" type="text/html" hreflang="zh-Hant" href="https://fukudafukuo.github.io/totonoe/zh-hant/"/>
-    <published>2026-12-07T11:19:31+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>適用於 Premiere Pro 和 After Effects 的磨皮外掛。自動辨識膚色，改善皮膚粗糙、泛紅、油光和膚色不均，同時保留輪廓與質感。買斷制，可免費試用，支援 Mac 和 Windows。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/de/</id>
-    <title>Totonoe Skin Retouch | Hautretusche-Plugin für Premiere Pro und After Effects (Einmalkauf, kostenlose Testversion)</title>
-    <link rel="alternate" type="text/html" hreflang="de" href="https://fukudafukuo.github.io/totonoe/de/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>Hautretusche-Plugin für Premiere Pro und After Effects. Erkennt Haut und gleicht Rötungen, Hautunebenheiten und Glanz aus. Einmalkauf, kostenlose Testversion, Mac und Windows.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/es/</id>
-    <title>Totonoe Skin Retouch | Plugin de retoque de piel para Premiere Pro y After Effects (pago único, versión de prueba gratuita)</title>
-    <link rel="alternate" type="text/html" hreflang="es" href="https://fukudafukuo.github.io/totonoe/es/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>Plugin de retoque de piel para Premiere Pro y After Effects. Detecta la piel y uniformiza el enrojecimiento, la aspereza y el brillo. Pago único, versión de prueba gratuita, Mac y Windows.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/pt-br/</id>
-    <title>Totonoe Skin Retouch | Plugin de retoque de pele para Premiere Pro e After Effects (compra única, versão de teste gratuita)</title>
-    <link rel="alternate" type="text/html" hreflang="pt-BR" href="https://fukudafukuo.github.io/totonoe/pt-br/"/>
-    <published>2026-12-07T15:23:58+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>Plugin de retoque de pele para Premiere Pro e After Effects. Detecta a pele e uniformiza vermelhidão, aspereza e brilho. Compra única, versão de teste gratuita, Mac e Windows.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/photoshop-skin-smoothing-not-working/</id>
@@ -366,22 +382,6 @@
     <published>2026-12-29T12:31:23+09:00</published>
     <updated>2026-12-31T09:28:56+09:00</updated>
     <summary>Batch retouch portraits in Photoshop with an action and File &gt; Automate &gt; Batch or Image Processor, and see why face edits need a different method.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/</id>
-    <title>肌補正プラグイン Totonoe Skin Retouch｜Premiere Pro・After Effects用（買い切り・無料体験版あり）</title>
-    <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/"/>
-    <published>2026-10-26T17:54:36+09:00</published>
-    <updated>2026-12-31T09:14:25+09:00</updated>
-    <summary>Premiere ProとAfter Effectsで使える肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整えます。MacとWindowsに対応、買い切り、無料体験版あり。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/guide/</id>
-    <title>Totonoe Skin Retouch User Guide (Premiere Pro &amp; AE)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/guide/"/>
-    <published>2026-11-07T03:32:26+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>User guide for Totonoe Skin Retouch: install on Mac and Windows, quick start, every parameter, log footage, multiple people and troubleshooting.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/</id>
