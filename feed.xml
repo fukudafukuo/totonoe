@@ -2,11 +2,107 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2027-01-01T15:27:20+09:00</updated>
+  <updated>2027-01-01T16:16:14+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/</id>
+    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
+    <published>2026-11-07T03:26:43+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/</id>
+    <title>How to Smooth Skin in Premiere Pro (Free Lumetri Steps + Plugin)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/"/>
+    <published>2026-11-08T21:07:24+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Smooth skin in Premiere Pro for free with Lumetri Color HSL Secondary and a negative Sharpen, with a video. Or use a plugin that selects the skin for you.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/beauty-box-alternative/</id>
+    <title>Cheaper Beauty Box Alternative for Premiere Pro &amp; AE ($65)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/beauty-box-alternative/"/>
+    <published>2026-11-08T23:31:01+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Looking for a cheaper Beauty Box Video alternative? Price, hosts, trial and features compared for Premiere Pro and After Effects, and when each one fits.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portraiture-alternative/</id>
+    <title>Portraiture Alternative for Premiere Pro &amp; After Effects</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portraiture-alternative/"/>
+    <published>2026-12-03T19:51:47+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>An Imagenomic Portraiture Video alternative for Premiere Pro and After Effects: price, OS, hosts, trial and features compared, and who each one suits.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/</id>
+    <title>Super Retouch vs Totonoe: Premiere Pro Skin Plugins</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/"/>
+    <published>2026-12-14T16:38:32+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Super Retouch and Totonoe Skin Retouch compared for Premiere Pro and After Effects: price, OS, host versions, face tracking, offline use and trial.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/retouch4me-alternative/</id>
+    <title>Retouch4me Alternative for Premiere Pro &amp; After Effects</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/retouch4me-alternative/"/>
+    <published>2026-12-03T19:58:10+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>A Retouch4me alternative for video: Totonoe Skin Retouch for Premiere Pro and After Effects compared on price, hosts, OS, demo and trial, and who each suits.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-smoothing-plugins/</id>
+    <title>Best Skin Smoothing Plugins for Premiere Pro Compared (2027)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-smoothing-plugins/"/>
+    <published>2026-12-03T20:14:49+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Best skin smoothing plugins for Premiere Pro and After Effects compared: price, license, OS, trial and who each suits. Prices checked in January 2027.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/</id>
+    <title>DaVinci Resolve Skin Smoothing Plugins Compared (2027)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/"/>
+    <published>2026-11-29T14:52:01+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>DaVinci Resolve skin smoothing plugins compared: 10 options with price, license, OS, free version of Resolve and trial. Includes Studio's Face Refinement and Beauty Box.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/</id>
+    <title>How to Smooth Skin in After Effects (Free Method + Plugin)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/"/>
+    <published>2026-11-09T10:46:01+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Smooth skin in After Effects for free with Bilateral Blur, a mask and mask tracking, step by step. Or use a skin retouch plugin that finds the skin for you.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/reduce-skin-shine-premiere-pro/</id>
+    <title>How to Remove Skin Shine in Premiere Pro (Free Lumetri + Plugin)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/reduce-skin-shine-premiere-pro/"/>
+    <published>2026-11-09T10:46:01+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Shiny forehead or oily skin on camera? Reduce shine in Premiere Pro for free with Lumetri HSL Secondary or a tracked mask, or use a plugin with De-Shine.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/keep-skin-texture-premiere-pro/</id>
+    <title>Skin Retouch Texture in Premiere Pro: Fix the Plastic Look</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/keep-skin-texture-premiere-pro/"/>
+    <published>2026-11-16T11:39:54+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>Retouched skin looks flat or plastic? See the causes, how to ease a negative Sharpen in Lumetri, and how Smoothing and Texture work in a retouch plugin.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/after-effects-skin-smoothing-plugins/</id>
+    <title>After Effects Skin Smoothing Plugins Compared (2027)</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/after-effects-skin-smoothing-plugins/"/>
+    <published>2026-12-03T20:14:49+09:00</published>
+    <updated>2027-01-01T16:16:14+09:00</updated>
+    <summary>After Effects skin smoothing and retouching plugins compared on price, license, OS and trial, plus the built-in method. Prices checked in January 2027.</summary>
+  </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/portrait/</id>
     <title>AIで人物をレタッチするPhotoshopプラグイン Totonoe Portrait（Mac専用・買い切り）</title>
@@ -30,14 +126,6 @@
     <published>2026-10-26T17:54:36+09:00</published>
     <updated>2027-01-01T15:27:20+09:00</updated>
     <summary>Premiere ProとAfter Effectsで使える肌補正（美肌・肌加工）プラグイン。肌の色を自動で検出し、輪郭と質感を残したまま、肌の粗さ・赤み・テカリ・色ムラを整えます。MacとWindowsに対応、買い切り、無料体験版あり。</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/</id>
-    <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/"/>
-    <published>2026-11-07T03:26:43+09:00</published>
-    <updated>2027-01-01T15:27:20+09:00</updated>
-    <summary>Skin smoothing plugin for Premiere Pro and After Effects. Evens out roughness, redness and shine, keeps pores. US$65 one-time, free trial, Mac and Windows.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/resolve/</id>
@@ -216,14 +304,6 @@
     <summary>Face reshaping plugins for Premiere Pro by price, Mac or Windows and trial. Kotatsu and BetterFace are free; Super Retouch, Totonoe and others are paid.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/</id>
-    <title>DaVinci Resolve Skin Smoothing Plugins Compared (2026)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/davinci-resolve-skin-smoothing-plugins/"/>
-    <published>2026-11-29T14:52:01+09:00</published>
-    <updated>2026-12-31T16:30:02+09:00</updated>
-    <summary>DaVinci Resolve skin smoothing plugins compared: 10 options with price, license, OS, free version of Resolve and trial. Includes Studio's Face Refinement and Beauty Box.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/</id>
     <title>How to Smooth Skin in Video: Premiere Pro, After Effects and DaVinci Resolve</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/how-to-smooth-skin-in-video/"/>
@@ -320,36 +400,12 @@
     <summary>Editing in Evoto is free, and a normal export uses one credit. How the 7-day trial with 50 credits works, what needs no credit, and your options after.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/</id>
-    <title>Super Retouch vs Totonoe: Premiere Pro Skin Plugins</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/super-retouch-alternative/"/>
-    <published>2026-12-14T16:38:32+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Super Retouch and Totonoe Skin Retouch compared for Premiere Pro and After Effects: price, OS, host versions, face tracking, offline use and trial.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-smoothing-plugins/</id>
-    <title>Best Skin Smoothing Plugins for Premiere Pro Compared (2026)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-smoothing-plugins/"/>
-    <published>2026-12-03T20:14:49+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>Best skin smoothing plugins for Premiere Pro and After Effects compared: price, license, OS, trial and who each suits. Prices checked in December 2026.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/track-mask-face-premiere-pro/</id>
     <title>How to Track a Mask on a Face in Premiere Pro (and After Effects)</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/track-mask-face-premiere-pro/"/>
     <published>2026-12-11T20:29:44+09:00</published>
     <updated>2026-12-31T09:28:57+09:00</updated>
     <summary>Make a mask follow a moving face in Premiere Pro and After Effects, correct only inside it with Lumetri Color, or skip masks with a skin-detecting plugin.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/after-effects-skin-smoothing-plugins/</id>
-    <title>After Effects Skin Smoothing Plugins Compared (2026)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/after-effects-skin-smoothing-plugins/"/>
-    <published>2026-12-03T20:14:49+09:00</published>
-    <updated>2026-12-31T09:28:57+09:00</updated>
-    <summary>After Effects skin smoothing and retouching plugins compared on price, license, OS and trial, plus the built-in method. Prices checked in December 2026.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-beauty-filter/</id>
@@ -424,14 +480,6 @@
     <summary>Batch retouch portraits in Photoshop with an action and File &gt; Automate &gt; Batch or Image Processor, and see why face edits need a different method.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/</id>
-    <title>How to Smooth Skin in Premiere Pro (Free Lumetri Steps + Plugin)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/premiere-pro-skin-retouch/"/>
-    <published>2026-11-08T21:07:24+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Smooth skin in Premiere Pro for free with Lumetri Color HSL Secondary and a negative Sharpen, with a video. Or use a plugin that selects the skin for you.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/premiere-pro-27-skin-retouch/</id>
     <title>How to Smooth Skin in Premiere Pro 27 (Color Mode, No Lumetri Panel)</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/premiere-pro-27-skin-retouch/"/>
@@ -440,52 +488,12 @@
     <summary>Premiere Pro 27 retired the Lumetri Color panel. Smooth skin with Color mode: HSL Mask, a second Adjust and a negative Texture, or use the Lumetri Color effect.</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/beauty-box-alternative/</id>
-    <title>Cheaper Beauty Box Alternative for Premiere Pro &amp; AE ($65)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/beauty-box-alternative/"/>
-    <published>2026-11-08T23:31:01+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Looking for a cheaper Beauty Box Video alternative? Price, hosts, trial and features compared for Premiere Pro and After Effects, and when each one fits.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portraiture-alternative/</id>
-    <title>Portraiture Alternative for Premiere Pro &amp; After Effects</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portraiture-alternative/"/>
-    <published>2026-12-03T19:51:47+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>An Imagenomic Portraiture Video alternative for Premiere Pro and After Effects: price, OS, hosts, trial and features compared, and who each one suits.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/smooth-skin-many-clips-premiere-pro/</id>
     <title>How to Smooth Skin Across Many Clips in Premiere Pro</title>
     <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/smooth-skin-many-clips-premiere-pro/"/>
     <published>2026-12-14T16:38:32+09:00</published>
     <updated>2026-12-31T09:03:17+09:00</updated>
     <summary>Smooth skin on many clips in Premiere Pro: Source clip effects, Paste Attributes or an adjustment layer, and how to avoid picking the skin again per cut.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/retouch4me-alternative/</id>
-    <title>Retouch4me Alternative for Premiere Pro &amp; After Effects</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/retouch4me-alternative/"/>
-    <published>2026-12-03T19:58:10+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>A Retouch4me alternative for video: Totonoe Skin Retouch for Premiere Pro and After Effects compared on price, hosts, OS, demo and trial, and who each suits.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/</id>
-    <title>How to Smooth Skin in After Effects (Free Method + Plugin)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/after-effects-skin-retouch/"/>
-    <published>2026-11-09T10:46:01+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Smooth skin in After Effects for free with Bilateral Blur, a mask and mask tracking, step by step. Or use a skin retouch plugin that finds the skin for you.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/reduce-skin-shine-premiere-pro/</id>
-    <title>How to Remove Skin Shine in Premiere Pro (Free Lumetri + Plugin)</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/reduce-skin-shine-premiere-pro/"/>
-    <published>2026-11-09T10:46:01+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Shiny forehead or oily skin on camera? Reduce shine in Premiere Pro for free with Lumetri HSL Secondary or a tracked mask, or use a plugin with De-Shine.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/brighten-face-premiere-pro/</id>
@@ -526,14 +534,6 @@
     <published>2026-11-13T19:27:33+09:00</published>
     <updated>2026-12-31T09:03:17+09:00</updated>
     <summary>Diagnose a flickering skin selection in Premiere Pro. Adjust Lumetri HSL Secondary or compare Temporal Stability in Totonoe Skin Retouch.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/keep-skin-texture-premiere-pro/</id>
-    <title>Skin Retouch Texture in Premiere Pro: Fix the Plastic Look</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/keep-skin-texture-premiere-pro/"/>
-    <published>2026-11-16T11:39:54+09:00</published>
-    <updated>2026-12-31T09:03:17+09:00</updated>
-    <summary>Retouched skin looks flat or plastic? See the causes, how to ease a negative Sharpen in Lumetri, and how Smoothing and Texture work in a retouch plugin.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/zh-hans/premiere-pro-skin-retouch/</id>
