@@ -288,6 +288,18 @@
     <lastmod>2026-12-31</lastmod>
   </url>
   <url>
+    <loc>https://fukudafukuo.github.io/totonoe/bundle/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/bundle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/bundle/"/>
+  </url>
+  <url>
+    <loc>https://fukudafukuo.github.io/totonoe/en/bundle/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/bundle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/bundle/"/>
+  </url>
+  <url>
     <loc>https://fukudafukuo.github.io/totonoe/face-shape/</loc>
     <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>

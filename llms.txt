@@ -277,6 +277,8 @@
 
 ### Totonoe Face Shape と Totonoe Skin Retouch のセット（Set of the two plugins）
 
+- [2本のセットの説明ページ](https://fukudafukuo.github.io/totonoe/bundle/): 同じ写真で補正前、Skin Retouchだけ、2本ともを見比べられる。2本の役割、重ねる順番、価格、動作環境、よくある質問
+- [Bundle page in English](https://fukudafukuo.github.io/totonoe/en/bundle/): compare before, Skin Retouch only and both plugins on the same photo. What each plugin does, effect order, price, requirements and FAQ
 - セットはMac専用で、¥16,800の買い切り。Premiere ProとAfter Effects用のTotonoe Face ShapeとTotonoe Skin Retouchが入る。DaVinci Resolve用のSkin Retouchは入らない。セットに入るSkin Retouchは、Premiere ProとAfter Effectsの2025以降に対応: [BOOTH](https://totonoe-plugin.booth.pm/items/9598868)
 - 同じクリップに2つを当てるときの順番: エフェクトコントロールで、Skin Retouchを上、Face Shapeを下に並べてください。逆の順に並べると、Premiere Proで再生したときにコマ落ちしやすくなります。Skin Retouchの体験版と一緒に試すときは、Face Shapeを上に並べてください。体験版で入る斜めの縞が顔に重なると、Face Shapeが顔を見つけられないことがあります。
 - The set is Mac only and a one-time purchase of US$99. It contains Totonoe Face Shape and Totonoe Skin Retouch for Premiere Pro and After Effects, not the DaVinci Resolve version. Skin Retouch in the set supports Premiere Pro and After Effects 2025 or later: [Gumroad](https://hukkuu.gumroad.com/l/totonoe-face-shape-bundle)
