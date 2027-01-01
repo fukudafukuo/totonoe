@@ -85,7 +85,7 @@
 - What Totonoe Skin Retouch does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version. Face reshaping is in the separate product Totonoe Face Shape (Mac only)
 - Support: if you got the trial or the full version on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
 - Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
-- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.2 (December 2026). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
+- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.3 (January 2027). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
 
 - [DaVinci Resolve用の肌補正プラグインと無料体験版](https://fukudafukuo.github.io/totonoe/resolve/): Mac用、Premiere Pro／After Effects版とは別売り。
 
