@@ -2,11 +2,35 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://fukudafukuo.github.io/totonoe/feed.xml</id>
   <title>Totonoe</title>
-  <updated>2027-01-02T16:38:38+09:00</updated>
+  <updated>2027-01-02T18:20:33+09:00</updated>
   <link rel="self" type="application/atom+xml" href="https://fukudafukuo.github.io/totonoe/feed.xml"/>
   <link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
   <link rel="alternate" type="text/html" href="https://fukudafukuo.github.io/totonoe/"/>
   <author><name>Totonoe</name></author>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/</id>
+    <title>How to Remove Flyaway and Stray Hairs in Photoshop</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2027-01-02T18:20:33+09:00</updated>
+    <summary>How to remove flyaway and stray hairs in Photoshop: Spot Healing or Remove tool on plain backgrounds, Clone Stamp in Lighten or Darken mode near hair.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/bundle/</id>
+    <title>Skin Retouch + Face Shape Bundle for Premiere Pro &amp; After Effects | Totonoe</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/bundle/"/>
+    <published>2027-01-01T14:49:31+09:00</published>
+    <updated>2027-01-02T18:20:33+09:00</updated>
+    <summary>Two plugins for Premiere Pro and After Effects: Totonoe Skin Retouch for skin and Totonoe Face Shape for face shape, dark circles and teeth. Use both on one clip. Mac only, one-time purchase, US$99.</summary>
+  </entry>
+  <entry>
+    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
+    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
+    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
+    <published>2026-12-29T12:31:23+09:00</published>
+    <updated>2027-01-02T18:20:33+09:00</updated>
+    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
+  </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/</id>
     <title>Skin Smoothing Plugin for Premiere Pro &amp; After Effects | Totonoe</title>
@@ -152,14 +176,6 @@
     <summary>Premiere ProとAfter Effects用の、肌補正プラグインTotonoe Skin Retouchと小顔補正プラグインTotonoe Face Shapeのセット。同じクリップに2本を当てて、肌と顔の形を整えます。Mac専用、¥16,800の買い切り。</summary>
   </entry>
   <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/bundle/</id>
-    <title>Skin Retouch + Face Shape Bundle for Premiere Pro &amp; After Effects | Totonoe</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/bundle/"/>
-    <published>2027-01-01T14:49:31+09:00</published>
-    <updated>2027-01-01T15:27:20+09:00</updated>
-    <summary>Two plugins for Premiere Pro and After Effects: Totonoe Skin Retouch for skin and Totonoe Face Shape for face shape, dark circles and teeth. Use both on one clip. Mac only, one-time purchase, US$99.</summary>
-  </entry>
-  <entry>
     <id>https://fukudafukuo.github.io/totonoe/face-shape/</id>
     <title>動画の小顔補正プラグイン｜Premiere Pro・AE用 Totonoe Face Shape</title>
     <link rel="alternate" type="text/html" hreflang="ja" href="https://fukudafukuo.github.io/totonoe/face-shape/"/>
@@ -230,14 +246,6 @@
     <published>2026-12-29T12:31:23+09:00</published>
     <updated>2027-01-01T14:34:07+09:00</updated>
     <summary>Premiere Pro has no built-in face slimming tool. Learn the After Effects Liquify method with face tracking, where it breaks, and how a plugin handles many cuts.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/</id>
-    <title>How to Whiten Teeth in Premiere Pro: Mask Steps and a Plugin</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2027-01-01T14:34:07+09:00</updated>
-    <summary>Whiten teeth in Premiere Pro by masking the mouth and lowering yellow, with steps for versions 26 and 27. For many talking shots, see how a plugin does it.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/guide/</id>
@@ -430,14 +438,6 @@
     <published>2026-12-29T12:41:39+09:00</published>
     <updated>2026-12-31T09:28:56+09:00</updated>
     <summary>How to install Totonoe Portrait in Photoshop on a Mac, retouch a photo and save it as a PSD, what every slider changes, and what to do if something goes wrong.</summary>
-  </entry>
-  <entry>
-    <id>https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/</id>
-    <title>How to Remove Flyaway and Stray Hairs in Photoshop</title>
-    <link rel="alternate" type="text/html" hreflang="en" href="https://fukudafukuo.github.io/totonoe/en/portrait/remove-flyaway-hair-photoshop/"/>
-    <published>2026-12-29T12:31:23+09:00</published>
-    <updated>2026-12-31T09:28:56+09:00</updated>
-    <summary>How to remove flyaway and stray hairs in Photoshop: Spot Healing or Remove tool on plain backgrounds, Clone Stamp in Lighten or Darken mode near hair.</summary>
   </entry>
   <entry>
     <id>https://fukudafukuo.github.io/totonoe/en/portrait/change-hair-color-photoshop/</id>

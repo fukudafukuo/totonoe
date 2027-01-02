@@ -187,6 +187,7 @@
 - [Video (English, 1:20)](https://youtu.be/TYWY753ybPU): the cost difference from Evoto, how it works, before and after photos
 - [Video (English, 1:15)](https://youtu.be/m2wngiz61Gw): retouching one portrait with one click, then the photos in a folder, shown on the real Photoshop screen
 - [Video (English, 1:12)](https://youtu.be/nxFJuI0LiOo): how to fix the “We’ve temporarily disabled this filter because of an error” message in Photoshop’s Skin Smoothing filter
+- [Video (English, 1:30)](https://youtu.be/DUTV1a7xh08): three ways to remove flyaway hair in Photoshop (Spot Healing Brush or Remove tool, Clone Stamp in Lighten mode, Clone Stamp in Darken mode), then the Flyaway slider in Totonoe Portrait
 - vs PortraitPro 27 Studio: body retouching is a separate PortraitPro product (PortraitPro Body 3 Studio, ¥7,980 in Japan); Totonoe Portrait has body and hand tabs in the same plugin. PortraitPro suits people who add makeup or lighting, replace backgrounds, or work on Windows
 - vs Retouch4me: its photo plugins are sold one by one from US$145 each, or together for US$169 a year (2,400 credits); Totonoe Portrait has seven tabs for US$65. Retouch4me suits people who need one kind of correction, or work on Windows
 - vs Portraiture: a skin smoothing plugin, US$249.95 for Photoshop; Totonoe Portrait also retouches wrinkles, eyes, face shape, body, hands and hair. Portraiture suits people who only smooth skin, also use Affinity or Lightroom Classic, or work on Windows
@@ -243,6 +244,8 @@
 
 - [English product page](https://fukudafukuo.github.io/totonoe/en/face-shape/): before and after images, features, weak spots, system requirements, price, FAQ
 - [Video (English, 1:21)](https://youtu.be/BLCmqAdpbp8): putting the effect on a clip, choosing how slim, pasting it onto other clips and exporting, and the shots it does not adjust
+- [Video (English, 1:22)](https://youtu.be/BgAtfBeU5kQ): two ways to whiten teeth in Premiere Pro, a tracked mask with Lumetri Color or the Teeth Whiten slider in Totonoe Face Shape
+- [Video (English, 1:44)](https://youtu.be/9TvQ_iBTq0E): how to retouch a face in Premiere Pro with Totonoe Skin Retouch and Totonoe Face Shape together, including the order of the two effects
 - [Install and use guide](https://fukudafukuo.github.io/totonoe/en/face-shape/guide/): installation, every control, fixes
 - [How to slim a face in video](https://fukudafukuo.github.io/totonoe/en/face-shape/slim-face-in-video/): Premiere Pro has no dedicated face slimming effect. For one shot, use Liquify in After Effects with Face Tracking (Detailed Features) and link Distortion Mesh Offset to the nose; where that breaks; and a plugin on the timeline for many cuts (checked December 29, 2026)
 - [How to whiten teeth in Premiere Pro](https://fukudafukuo.github.io/totonoe/en/face-shape/whiten-teeth-premiere-pro/): Premiere Pro has no one-click teeth whitening effect. Mask the mouth, track the mask, lower yellow with Hue vs Sat and raise the brightness slightly; the same in Color mode in Premiere Pro 27 and in After Effects; plugins with tools for teeth (checked December 29, 2026)
