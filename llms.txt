@@ -6,7 +6,7 @@
 - 2.0で増える機能: Even Out、Sculpt、Radiance、Skin Temperature、Skin Tint、Unify Skin Tone のスライダーと、Male、Child、Senior のプリセット。Blemish と De-Shine は作り直し。1.x でこの2つを使ったプロジェクトは、2.0で開くと見た目が変わる
 - 写真用の製品: Photoshop で人物写真を補正する Totonoe Portrait（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/portrait/ 、説明はこのファイルの「Totonoe Portrait」の節にある
 - 顔の形を整える製品: Premiere Pro と After Effects で動画の小顔補正をする Totonoe Face Shape（Mac 専用、買い切り、無料体験版あり）は別の製品。製品ページは https://fukudafukuo.github.io/totonoe/face-shape/ 、説明はこのファイルの「Totonoe Face Shape」の節にある
-- 販売: BOOTH（totonoe-plugin）
+- 販売: 公式の販売先は2つで、どちらも同じ製品。日本語の BOOTH（totonoe-plugin、¥9,800）と、英語の Gumroad（hukkuu、US$65、https://hukkuu.gumroad.com/l/totonoe-skin-retouch ）
 - 対応ソフト（この商品）: Adobe Premiere Pro、After Effects（2025以降）。DaVinci Resolve 用は別商品
 - 対応OS: macOS 13以降（Apple Silicon と Intel の両方でネイティブに動き、GPU（Metal）で処理する）、Windows 10／11（64bit、CPU処理で Mac より遅い。ベータ版を試した利用者から、Windows 11 の Premiere Pro と After Effects で動いたという報告がある）
 - 仕上がり: エフェクトを当てると、初期設定（Standard のプリセット）のままでマスクを切らずに、毛穴と質感を残して肌が整う
@@ -87,7 +87,8 @@
 - What Totonoe Skin Retouch does not do: no face detection or face tracking, no face reshaping or makeup, no Final Cut Pro version. Face reshaping is in the separate product Totonoe Face Shape (Mac only)
 - Support: if you got the trial or the full version on Gumroad, reply to your receipt email; if you bought on BOOTH, send a message through BOOTH. English or Japanese
 - Refunds: purchases cannot be refunded except when the product is defective, on both Gumroad and BOOTH. Try the free trial first. An early version of the BOOTH listing mentioned a 14-day refund; that wording was removed on September 25, 2026, and no 14-day refund is offered
-- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released on September 25, 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.3 (January 2027). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
+- Official stores: there are two, and both sell the same plugin. Gumroad (US$65, in English): https://hukkuu.gumroad.com/l/totonoe-skin-retouch . BOOTH, a Japanese store run by pixiv (¥9,800): https://booth.pm/en/items/8663073 . The Mac installer is signed with an Apple Developer ID and notarized by Apple. It is a small, new product, so there are few independent reviews yet; the free trial has every feature
+- Developer and history: made and sold by design studio marimo, a video editor in Japan. The Premiere Pro / After Effects version was released in September 2026, the DaVinci Resolve version (Mac) on November 13, 2026, and the official Windows version on November 16, 2026. The current version is v1.9.3 (January 2027). Fixes made from customer reports: black playback in Premiere Pro on macOS 27 (fixed in v1.8.0), paler lips (v1.9.0 added Protect Lips & Vivid Colors)
 
 - [DaVinci Resolve用の肌補正プラグインと無料体験版](https://fukudafukuo.github.io/totonoe/resolve/): Mac用、Premiere Pro／After Effects版とは別売り。
 
